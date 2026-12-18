@@ -1,0 +1,1522 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latihan CBT Obsgyn</title>
+<meta name="claude:search" content="Kuis latihan pilihan ganda CBT stase obstetri dan ginekologi dengan lima soal per halaman. Pengguna memilih jawaban, melihat opsi benar hijau dan salah merah, lalu membuka pembahasan dengan rujukan buku teks dan pedoman. Tampilan pita ungu tua bergaris kisi seperti kertas CTG dengan peta jawaban per soal.">
+<meta name="description" content="Latihan soal CBT obstetri dan ginekologi dengan pembahasan dan rujukan.">
+<meta name="theme-color" content="#4B1232">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234B1232'/%3E%3Cpath d='M6 40h10l5-14 7 26 7-34 6 22h17' fill='none' stroke='%23F6C6DC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Plan: pita ungu tua bergaris kisi ala kertas CTG; isi putih bersih; teks soal serif (Literata), UI sans (Plus Jakarta Sans). */
+:root{--bg:#fff;--ink:#2B1224;--mute:#6C5763;--line:#EADDE4;--plum:#7B1F4E;--on-plum:#fff;--band:#4B1232;--band-ink:#FBEFF5;--ok:#13794A;--ok-bg:#E3F3E9;--bad:#BF2530;--bad-bg:#FCE8E8;--warn:#865600;--warn-bg:#FFF0CC;--fix-bg:#F6E5EF;--soft:#FAF5F8}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#160E13;--ink:#F4E9EF;--mute:#BBA5B1;--line:#3B2834;--plum:#EB93BF;--on-plum:#2B0E1E;--band:#2A0B1C;--band-ink:#F7E5EE;--ok:#62D293;--ok-bg:#11301F;--bad:#FF8A84;--bad-bg:#3B1517;--warn:#F4C45E;--warn-bg:#342607;--fix-bg:#3A1A2C;--soft:#1E141A}}
+:root[data-theme=dark]{--bg:#160E13;--ink:#F4E9EF;--mute:#BBA5B1;--line:#3B2834;--plum:#EB93BF;--on-plum:#2B0E1E;--band:#2A0B1C;--band-ink:#F7E5EE;--ok:#62D293;--ok-bg:#11301F;--bad:#FF8A84;--bad-bg:#3B1517;--warn:#F4C45E;--warn-bg:#342607;--fix-bg:#3A1A2C;--soft:#1E141A}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--plum);outline-offset:2px}
+.wrap{max-width:780px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.band{background-color:var(--band);color:var(--band-ink);background-image:linear-gradient(rgba(246,150,196,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(246,150,196,.16) 1px,transparent 1px),linear-gradient(rgba(246,150,196,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(246,150,196,.07) 1px,transparent 1px);background-size:40px 40px,40px 40px,8px 8px,8px 8px;padding:34px 0 26px}
+.band h1{font:800 clamp(32px,6vw,46px)/1.05 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.01em}
+.band p{margin:0;max-width:60ch;opacity:.9}
+.mapbox{margin:18px 0 14px}
+.mapbox summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-weight:700;list-style:none}
+.mapbox summary::-webkit-details-marker{display:none}
+.mapbox summary::before{content:"+";font-size:20px;width:1em}
+.mapbox[open] summary::before{content:"–"}
+.mapbox summary span{font-weight:400;opacity:.8}
+.map{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 4px;padding:0;list-style:none}
+@media (max-width:600px){.map button{width:31px;height:34px;font-size:12px}}
+.map button{width:34px;height:40px;border:1px solid rgba(246,198,220,.45);background:rgba(255,255,255,.04);border-radius:3px;font-size:13px;font-weight:700;color:var(--band-ink);position:relative;padding:0}
+.map button.sel{border:2px solid #F6C6DC;background:rgba(246,198,220,.18)}
+.map button.ok{background:#2E9E63;border-color:#2E9E63;color:#fff}
+.map button.bad{background:#D8434B;border-color:#D8434B;color:#fff}
+.map button.na{background:repeating-linear-gradient(45deg,rgba(255,255,255,.28) 0 4px,transparent 4px 8px);border-color:#c9b6c1}
+.map button.flag::after{content:"";position:absolute;top:3px;right:3px;width:6px;height:6px;border-radius:50%;background:#FFD36B}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline}
+.stat b{font-size:28px;font-weight:800;margin-right:6px}
+.stat span{opacity:.85}
+.bar{height:8px;background:rgba(255,255,255,.14);border-radius:4px;margin-top:14px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#F6C6DC;transition:width .3s}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;margin-top:12px;opacity:.85}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+</style>
+<header class="band">
+  <div class="wrap">
+    <h1>Latihan CBT Obsgyn</h1>
+    <p id="sub">Stase obstetri dan ginekologi. 104 soal dari file sumber (nomor 85–90 kosong di file). Kunci dikerjakan ulang, dan setiap soal punya pembahasan beserta rujukannya.</p>
+    <details class="mapbox" id="mapbox" open><summary>Peta jawaban <span id="mapcount"></span></summary><ul class="map" id="map" aria-label="Peta jawaban, klik nomor untuk membuka soal"></ul></details>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="sBenar">0</b><span>benar</span></div>
+      <div class="stat"><b id="sJawab">0</b><span>dijawab</span></div>
+      <div class="stat"><b id="sPersen">0%</b><span>skor dari yang dijawab</span></div>
+    </div>
+    <div class="bar" role="progressbar" aria-label="Soal yang sudah dinilai" aria-valuemin="0" aria-valuemax="100" id="barWrap"><i id="bar"></i></div>
+    <div class="legend"><span style="--c:#2E9E63">benar</span><span style="--c:#D8434B">salah</span><span style="--c:#F6C6DC">dipilih, belum diperiksa</span><span style="--c:#FFD36B">kunci dikoreksi, perlu verifikasi, atau soal tidak lengkap</span><span style="--c:repeating-linear-gradient(45deg,#9a8a93 0 3px,transparent 3px 6px)">tidak ada kunci pasti (tidak dinilai)</span></div>
+  </div>
+</header>
+
+<style>
+.tools{padding:22px 0 6px;display:grid;gap:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row>.lab{font-size:14px;color:var(--mute);margin-right:4px;min-width:3.6em}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:transparent;padding:0 16px;min-height:44px;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--plum);color:var(--on-plum)}
+.chip{border:1px solid var(--line);background:transparent;border-radius:22px;padding:0 14px;min-height:44px;font-size:15px}
+.chip[aria-pressed=true]{border-color:var(--plum);background:var(--fix-bg);font-weight:700}
+.chip small{color:var(--mute);margin-left:4px;font-size:13px}
+.act{border:1px solid var(--line);background:var(--soft);border-radius:8px;padding:0 16px;min-height:44px;font-weight:600}
+.act.main{background:var(--plum);border-color:var(--plum);color:var(--on-plum)}
+.act.danger{border-color:var(--bad);color:var(--bad);background:transparent}
+.confirm{display:none;border:1px solid var(--bad);background:var(--bad-bg);border-radius:8px;padding:12px 14px;gap:10px;align-items:center;flex-wrap:wrap}
+.confirm.on{display:flex}
+.note{font-size:14px;color:var(--mute);margin:0}
+.note:empty{display:none}
+.modehint{font-size:14px;color:var(--mute);margin:-4px 0 0}
+</style>
+<main class="wrap">
+  <section class="tools" aria-label="Pengaturan kuis">
+    <div class="row"><span class="lab">Mode</span>
+      <div class="seg" role="group" aria-label="Mode penilaian">
+        <button type="button" id="mLangsung" data-mode="langsung" aria-pressed="true">Langsung</button>
+        <button type="button" id="mHalaman" data-mode="halaman" aria-pressed="false">Per halaman</button>
+      </div>
+    </div>
+    <p class="modehint" id="modeHint">Jawaban langsung dinilai saat opsi diklik.</p>
+    <div class="row" id="chips" role="group" aria-label="Filter soal"><span class="lab">Tampilkan</span></div>
+    <div class="row">
+      <button type="button" class="act" id="btnUlang">Ulang yang salah</button>
+      <button type="button" class="act danger" id="btnReset">Reset</button>
+    </div>
+    <div class="confirm" id="confirm" role="alert">
+      <span>Hapus semua jawaban dan mulai dari awal?</span>
+      <button type="button" class="act danger" id="yesReset">Ya, hapus semua</button>
+      <button type="button" class="act" id="noReset">Batal</button>
+    </div>
+    <p class="note" id="msg" aria-live="polite"></p>
+  </section>
+
+<style>
+.qs{display:block}
+.q{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:4px 14px;padding:26px 0;border-top:1px solid var(--line)}
+.q .no{font:600 30px/1 Literata,Georgia,serif;color:var(--plum);padding-top:2px}
+.topic{font-size:13px;color:var(--mute);margin:0 0 6px}
+.stem{font:17px/1.7 Literata,Georgia,serif;margin:0 0 14px;max-width:68ch}
+.opts{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.opt{width:100%;display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:12px;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:9px 12px;min-height:48px}
+.opt .l{width:30px;height:30px;border-radius:6px;display:grid;place-items:center;font-weight:800;font-size:14px;background:var(--soft);border:1px solid var(--line);text-transform:uppercase}
+.opt .tag{font-size:13px;font-weight:700}
+.opt:hover{border-color:var(--plum)}
+.opt.pick{border:2px solid var(--plum);background:var(--fix-bg)}
+.opt.pick .l{background:var(--plum);color:var(--on-plum);border-color:var(--plum)}
+.opt.right{border:2px solid var(--ok);background:var(--ok-bg)}
+.opt.right .l{background:var(--ok);color:var(--bg);border-color:var(--ok)}
+.opt.right .tag{color:var(--ok)}
+.opt.wrong{border:2px solid var(--bad);background:var(--bad-bg)}
+.opt.wrong .l{background:var(--bad);color:var(--bg);border-color:var(--bad)}
+.opt.wrong .tag{color:var(--bad)}
+.opt.chosen{border:2px dashed var(--mute)}
+.opt.done{cursor:default}
+.opt.done:not(.right):not(.wrong){opacity:.72}
+.fb{margin:12px 0 0;font-weight:700}
+.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}.fb.skip{color:var(--mute)}
+.badge{display:inline-block;font-size:13px;font-weight:700;border-radius:4px;padding:2px 8px;margin:10px 8px 0 0}
+.badge.dikoreksi{background:var(--fix-bg);color:var(--plum)}
+.badge.verifikasi,.badge.tidak{background:var(--warn-bg);color:var(--warn)}
+</style>
+  <section id="qs" class="qs" aria-label="Daftar soal"></section>
+
+<style>
+.pb{margin-top:14px;border:1px solid var(--line);border-radius:8px;background:var(--soft)}
+.pb summary{cursor:pointer;padding:0 14px;min-height:46px;display:flex;align-items:center;font-weight:700;list-style:none}
+.pb summary::-webkit-details-marker{display:none}
+.pb summary::before{content:"+";width:1.2em;font-size:20px;color:var(--plum)}
+.pb[open] summary::before{content:"–"}
+.pbody{padding:2px 16px 16px;font:16px/1.7 Literata,Georgia,serif}
+.pbody h4{font:700 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--plum);margin:18px 0 6px}
+.pbody p{margin:0 0 8px}
+.pbody ul{margin:0;padding-left:1.2em}
+.pbody li{margin:0 0 6px}
+.keyline{font:15px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;display:grid;gap:2px;margin-top:10px}
+.calc{border-left:3px solid var(--plum);padding:4px 0 4px 12px;margin:4px 0 8px}
+.stnote{background:var(--warn-bg);border-radius:6px;padding:10px 12px;margin:8px 0}
+.stnote.dikoreksi{background:var(--fix-bg)}
+.stnote.ok{background:var(--bg);border:1px solid var(--line)}
+.fb.na{color:var(--mute)}
+.refs li{font-size:15px}
+.refs .k{font:700 12px/1 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--mute);margin-right:6px}
+.refs a{color:var(--plum);font-weight:600;white-space:nowrap}
+.check{margin:6px 0 0;padding:18px 0;border-top:1px solid var(--line);display:none;gap:10px;align-items:center;flex-wrap:wrap}
+.check.on{display:flex}
+@media (max-width:560px){.q{grid-template-columns:minmax(0,1fr)}.q .no{font-size:24px}.stem{font-size:16.5px}}
+</style>
+  <div class="check" id="check">
+    <button type="button" class="act main" id="btnCheck">Periksa jawaban halaman ini</button>
+    <span class="note" id="checkNote"></span>
+  </div>
+
+<style>
+.pager{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;padding:18px 0 34px;border-top:1px solid var(--line)}
+.pager button{min-width:44px;min-height:44px;border:1px solid var(--line);background:transparent;border-radius:8px;font-weight:600;padding:0 12px}
+.pager button[aria-current=page]{background:var(--plum);color:var(--on-plum);border-color:var(--plum)}
+.pager button:disabled{opacity:.4;cursor:default}
+.empty{padding:36px 0;text-align:center;color:var(--mute)}
+</style>
+  <nav class="pager" id="pager" aria-label="Halaman soal"></nav>
+</main>
+
+<style>
+.foot{border-top:1px solid var(--line);background:var(--soft);padding:26px 0 40px;font-size:14px;color:var(--mute)}
+.foot p{margin:0 0 8px;max-width:72ch}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <p>Kunci jawaban dikerjakan ulang dari soal mentah, lalu dicocokkan dengan buku teks dan pedoman yang disebut di setiap pembahasan. Soal berstatus <b>kunci dikoreksi</b> atau <b>perlu verifikasi</b> berarti ada keraguan yang dijelaskan; tidak ada jaminan semua kunci pasti benar.</p>
+    <p>Ejaan stem dirapikan tanpa mengubah isi klinis, dan nama orang atau fasilitas di stem asli dihapus. Nomor halaman Berek dan Beckmann mengikuti nomor halaman file PDF e-book karena file tersebut tidak memuat nomor halaman cetak. <i>Obstetri Patologi</i> edisi 4 di folder berupa hasil pindaian; isinya dibaca dengan OCR dan nomor halaman cetaknya dicocokkan dengan halaman awal setiap bab.</p><p>Soal yang tidak punya kunci pasti (49, 51, 56) tetap bisa dijawab, tetapi tidak dihitung dalam skor. Nomor 47 dan 62, serta 94 dan 108, adalah soal kembar di file sumber.</p>
+    <p>Progres jawaban hanya tersimpan di browser perangkat ini.</p>
+  </div>
+</footer>
+
+<script>
+{
+/* ===== Data soal. Tambah soal baru dengan menyalin satu objek dan menambahkannya ke array ini. =====
+   status: "ok" | "dikoreksi" | "verifikasi" | "tidak"   key = kunci final, src = kunci di file sumber
+   refs: k = jenis sumber, t = teks (HTML), u = tautan (opsional) */
+/* ===== Penulis rujukan (dipakai di data soal) ===== */
+const W = (bab, judul, hlm) => ({k:"E-book", t:`<i>Williams Obstetrics</i>, ed. 26 (2022), Bab ${bab} <i>${judul}</i>, hlm. ${hlm}.`});
+const OP = (bab, judul, hlm) => ({k:"E-book lokal", t:`Pribadi A, Permadi W, Krisnadi SR, Erfiandi F (ed.). <i>Obstetri Patologi</i>, ed. 4. Sagung Seto bekerja sama dengan Dept. Obgin FK Unpad/RSHS, 2021. Bab ${bab} ${judul}, hlm. ${hlm}.`});
+const BK = (bab, judul, hlm) => ({k:"E-book", t:`Berek JS. <i>Berek &amp; Novak's Gynecology Essentials</i> (2020), Bab ${bab} <i>${judul}</i>, hlm. PDF ${hlm}.`});
+const BL = (bab, judul, hlm) => ({k:"E-book", t:`Casanova R dkk. <i>Beckmann and Ling's Obstetrics and Gynecology</i>, ed. 8 (2019), Bab ${bab} <i>${judul}</i>, hlm. PDF ${hlm}.`});
+const SY = (bab, judul, hlm) => ({k:"E-book", t:`Symonds I, Arulkumaran S. <i>Essential Obstetrics and Gynaecology</i>, ed. 6 (2020), Bab ${bab} <i>${judul}</i>, hlm. ${hlm}.`});
+const BS = (bab, judul, hlm) => ({k:"Kemenkes", t:`<i>Buku Saku Pelayanan Kesehatan Ibu di Fasilitas Kesehatan Dasar dan Rujukan</i>, ed. 1 (Kemenkes RI, 2013), bab ${bab} ${judul}, hlm. ${hlm}.`});
+const PN = (hlm) => ({k:"PNPK", t:`KMK HK.01.07/MENKES/701/2026 tentang PNPK Tata Laksana Hipertensi dalam Kehamilan, hlm. ${hlm}.`});
+const PPK = (judul, hlm) => ({k:"PPK RS", t:`PPK Obsgyn 2024 (Yayasan Badan Wakaf Sultan Agung), ${judul}, hlm. ${hlm}. Pedoman tingkat rumah sakit, bukan nasional.`});
+const BSDM = (hlm, isi) => ({k:"E-book lokal", t:`Nurinasari H dkk. <i>Buku Saku Dokter Muda Obstetri dan Ginekologi</i>. RS Universitas Sebelas Maret, 2020, hlm. ${hlm} (${isi}).`});
+const WEB = (k, t, u) => ({k, t, u});
+
+const B0 = [
+{
+n:1, topic:"Obstetri · Persalinan preterm",
+stem:`Wanita 25 tahun G1P0A0, usia kehamilan 25 minggu, janin dalam keadaan sehat. Datang ke IGD dengan sesak napas disertai mengi sejak 1 jam yang lalu. Keluhan ini muncul setiap bulan sejak hamil. Pemeriksaan fisik: <i>wheezing</i> dan ekspirasi memanjang. Dokter obsgyn memperkirakan akan terjadi persalinan dini. Obat apa yang diberikan untuk mencegah efek buruk persalinan dini ini?`,
+opts:[["a","Deksametason"],["b","Prednison"],["c","Metilprednisolon"],["d","Hidrokortison"],["e","Mometason furoat"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Yang ingin dicegah adalah komplikasi prematuritas pada bayi: sindrom distres napas, perdarahan intraventrikular, enterokolitis nekrotikans, dan kematian neonatal. Intervensinya adalah kortikosteroid antenatal untuk pematangan paru janin. Satu siklus diberikan bila persalinan diperkirakan terjadi dalam 7 hari pada usia kehamilan 24–34 minggu; usia 25 minggu masuk rentang ini.</p><p>Hanya deksametason dan betametason yang dipakai untuk indikasi ini, dan keduanya dinilai setara dalam efek pematangan paru. Betametason tidak ada di pilihan, jadi jawabannya deksametason.</p><p>Asma ibu tetap ditangani tersendiri (bronkodilator, kortikosteroid sistemik bila eksaserbasi); soal hanya menanyakan pencegahan dampak persalinan preterm.</p>`,
+calc:`Deksametason 6 mg IM tiap 12 jam × 4 dosis = 24 mg total.<br>Alternatif: betametason 12 mg IM tiap 24 jam × 2 dosis = 24 mg total.<br>Keduanya sesuai rekomendasi WHO 2022 (total 24 mg dalam dosis terbagi). Dosis pertama tetap diberikan walaupun siklus mungkin tidak selesai sebelum bayi lahir.`,
+others:{b:"Kortikosteroid sistemik untuk eksaserbasi asma ibu; sebagian besar diinaktivasi enzim 11β-HSD2 plasenta sehingga tidak dipakai untuk pematangan paru janin.",c:"Alasan sama dengan prednison: efektif untuk asma ibu, bukan regimen pematangan paru yang direkomendasikan.",d:"Hidrokortison (kortisol) juga dimetabolisme plasenta; dipakai untuk asma berat atau krisis adrenal ibu.",e:"Kortikosteroid inhalasi/topikal untuk kontrol asma jangka panjang; tidak berefek sistemik pada paru janin."},
+refs:[{k:"E-book",t:"<i>Williams Obstetrics</i>, ed. 26 (2022), Bab 45 <i>Preterm Birth</i>, hlm. 802 (subbab <i>Corticosteroid Therapy</i> dan <i>Agent Selection</i>)."},{k:"WHO",t:"<i>WHO recommendations on antenatal corticosteroids for improving preterm birth outcomes</i> (2022).",u:"https://www.who.int/publications/i/item/9789240057296"}]
+},
+{
+n:2, topic:"Obstetri · Penyakit trofoblas gestasional",
+stem:`Perempuan 27 tahun, menikah 1 tahun, terlambat haid 3 bulan. Keluar darah sedikit-sedikit sejak 2 hari disertai perut kram. Mual-muntah hebat. TD 110/90 mmHg, nadi 120×/menit, tinggi fundus uteri 1 jari di bawah pusat. Balotemen (–), DJJ (–), <i>plano test</i> (+), albumin urin +2. Diagnosis yang paling mungkin?`,
+opts:[["a","Abortus iminens"],["b","Hiperemesis gravidarum"],["c","Inpartu"],["d","Preeklampsia berat"],["e","Mola hidatidosa"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>Semua temuan mengarah ke mola komplet. Amenore baru 12 minggu, tetapi fundus sudah 1 jari di bawah pusat, kira-kira setara kehamilan 20–24 minggu: uterus lebih besar dari usia kehamilan. Ada perdarahan bercak intermiten, hiperemesis, dan balotemen serta DJJ negatif karena tidak ada janin.</p><p>Diastolik 90 mmHg dengan proteinuria +2 sebelum 20 minggu adalah petunjuk kuat: hipertensi dengan proteinuria sebelum 20 minggu sangat mengarah ke mola, dan Williams mencatat preeklampsia berat relatif sering pada mola lanjut. Takikardia 120×/menit bisa mencerminkan efek tirotropik hCG atau perdarahan.</p><p>Williams mencatat pada mola: uterus tumbuh melebihi usia kehamilan dan lebih lunak, DJJ tidak ada pada mola komplet, mual-muntah bisa berat, dan USG menunjukkan gambaran <i>snowstorm</i>. Konfirmasi dengan USG dan β-hCG kuantitatif (biasanya jauh di atas nilai sesuai usia kehamilan).</p>`,
+calc:"",
+others:{a:"Pada abortus iminens uterus sesuai usia kehamilan dan janin hidup (DJJ dan balotemen positif).",b:"Mual-muntah memang hebat, tetapi hiperemesis tidak membesarkan uterus, menghilangkan DJJ, atau menimbulkan proteinuria; di sini hiperemesis adalah gejala mola.",c:"Usia 12 minggu bukan persalinan; tidak ada his teratur atau pembukaan serviks.",d:"Preeklampsia didiagnosis pada usia ≥20 minggu dan TD 110/90 bukan hipertensi berat; hipertensi dengan proteinuria sebelum 20 minggu justru petunjuk mola."},
+refs:[{k:"E-book",t:"<i>Williams Obstetrics</i>, ed. 26 (2022), Bab 13 <i>Gestational Trophoblastic Disease</i>, hlm. 237–238 (<i>Clinical Findings</i>, <i>Diagnosis</i>)."},OP(4,"Penyakit Trofoblas Gestasional","100 (gambaran klinis) dan 105 (penyulit: perdarahan, preeklamsia, hipertiroidisme)"),{k:"FIGO",t:"Ngan HYS dkk. <i>Diagnosis and management of gestational trophoblastic disease: 2021 update</i>. FIGO Cancer Report 2021, Int J Gynecol Obstet 155 Suppl 1:86–93.",u:"https://doi.org/10.1002/ijgo.13877"}]
+},
+{
+n:3, topic:"Obstetri · Preeklampsia dan HELLP",
+stem:`Perempuan 19 tahun G1P0A0, hamil 9 bulan, datang ke kamar bersalin. TD 170/100 mmHg, nadi 94×/menit, RR 20×/menit, TFU 32 cm, DJJ 12-12-13, his 2×/10'/30". Laboratorium: Hb 14 g/dL, trombosit 53.000/µL, SGOT 250 U/L, SGPT 208 U/L, PPT 12 detik, APTT 20 detik, albumin urin +4. Tindakan pertama yang paling tepat?`,
+opts:[["a","Pemeriksaan dalam"],["b","Pemberian MgSO<sub>4</sub>"],["c","Pemberian nifedipin 3×10 mg"],["d","Perawatan konservatif"],["e","Seksio sesarea"]],
+key:"b", src:"b", status:"ok", note:"",
+why:`<p>Diagnosis: preeklampsia dengan gambaran berat (sistolik ≥160 mmHg, trombosit <100.000/µL, transaminase lebih dari dua kali normal) disertai sindrom HELLP parsial. Menurut kriteria Mississippi di PNPK, trombosit <100.000 dan SGOT ≥70 terpenuhi, sedangkan hemolisis belum dapat dinilai karena LDH dan bilirubin tidak diperiksa.</p><p>Prioritas pertama adalah mencegah eklampsia dengan MgSO<sub>4</sub>, bersamaan dengan antihipertensi akut karena TD ≥160/110. Setelah ibu stabil, kehamilan aterm diakhiri. Cara persalinan mengikuti indikasi obstetri dan kondisi serviks; PNPK tidak mewajibkan seksio sesarea.</p>`,
+calc:`<b>DJJ 12-12-13</b>: 12 + 12 + 13 = 37 denyut per 15 detik → 37 × 4 = 148×/menit (normal).<br><b>MgSO<sub>4</sub> loading</b> (PNPK Tabel 2): 4 g IV dalam 100 mL NaCl 0,9% selama 20 menit. MgSO<sub>4</sub> 40% = 0,4 g/mL, jadi 4 g = 10 mL larutan 40% (atau 20 mL larutan 20%).<br><b>Rumatan</b>: 1 g/jam IV, atau 5 g IM di satu bokong tiap 4 jam, sampai 24 jam pascapersalinan atau 24 jam setelah kejang terakhir (mana yang lebih lambat).<br><b>Cek tetesan</b>: PNPK menulis 28 tetes/menit dalam 500 mL NaCl 0,9%. Angka ini cocok bila 6 g MgSO<sub>4</sub> dilarutkan dalam 500 mL dan set infus makro 20 tetes/mL: 6 g ÷ 500 mL = 0,012 g/mL → 1 g/jam = 83,3 mL/jam → 83,3 × 20 ÷ 60 = 27,8 ≈ 28 tetes/menit. (PNPK tidak menulis 6 g; PPK Obsgyn 2024 YBW Sultan Agung hlm. 18 menulis 6 g MgSO<sub>4</sub> 40% = 15 mL dalam 500 mL RL, 28 tetes/menit selama 6 jam, cocok dengan hitungan ini. Asumsi set makro 20 tetes/mL dari penyusun.)<br><b>Antihipertensi akut</b>: nifedipin <i>immediate release</i> 10–20 mg oral, dinaikkan bertahap tiap 20 menit bila perlu, maksimal 50 mg/hari; target TD <160/110 mmHg.`,
+others:{a:"Diperlukan untuk menilai serviks dan merencanakan persalinan, tetapi dilakukan setelah ibu distabilkan; tidak mencegah kejang.",c:"Antihipertensi memang wajib, tetapi 3×10 mg adalah pola rumatan. Krisis hipertensi memakai nifedipin IR 10–20 mg yang diulang tiap 20 menit, dan antihipertensi tidak mencegah eklampsia.",d:"Manajemen ekspektatif hanya untuk usia <34 minggu dengan ibu dan janin stabil; pada aterm dengan HELLP kehamilan diakhiri.",e:"Terminasi adalah tujuan akhir, tetapi bukan tindakan pertama dan bukan otomatis SC; pervaginam boleh bila ibu stabil dan syarat induksi terpenuhi."},
+refs:[{k:"PNPK",t:"KMK HK.01.07/MENKES/701/2026 tentang PNPK Tata Laksana Hipertensi dalam Kehamilan: hlm. 9 (kriteria preeklampsia berat), 32 (Tabel 2 dosis MgSO<sub>4</sub>), 38 (antihipertensi akut), 46 (terminasi), 55–56 dan 60 (sindrom HELLP). File di folder OBSGYN."},{k:"PPK RS",t:"PPK Obsgyn 2024 (Yayasan Badan Wakaf Sultan Agung), PPK Pre Eklampsi, hlm. 18 (hlm. PDF 20): cara pemberian dosis awal dan rumatan MgSO<sub>4</sub>."},{k:"ISSHP",t:"Magee LA dkk. <i>The 2021 ISSHP classification, diagnosis &amp; management recommendations for international practice</i>. Pregnancy Hypertens 2022;27:148–169.",u:"https://doi.org/10.1016/j.preghy.2021.09.008"}]
+},
+{
+n:4, topic:"Ginekologi · Amenore",
+stem:`Remaja 15 tahun datang ke klinik karena belum pernah mendapat haid. TB 155 cm, BB 50 kg. Payudara dan rambut pubis tumbuh normal. Diagnosis awal yang paling mungkin?`,
+opts:[["a","Amenore primer"],["b","Amenore sekunder"],["c","Amenore tersier"],["d","Gravid"],["e","Kelainan kromosom"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Amenore primer adalah tidak pernah haid pada usia 15 tahun dengan ciri seks sekunder normal, atau pada usia 13 tahun tanpa ciri seks sekunder. Pasien memenuhi kriteria pertama. Diagnosis ini adalah titik awal evaluasi penyebab.</p><p>Langkah pertama evaluasi tetap menyingkirkan kehamilan dengan β-hCG, lalu pemeriksaan genitalia (himen imperforata, septum vagina, agenesis Müller), prolaktin, TSH, serta FSH dan estradiol.</p>`,
+calc:`IMT = 50 ÷ (1,55)² = 50 ÷ 2,40 = 20,8 kg/m² (normal), sehingga amenore akibat berat badan sangat rendah kurang mungkin.`,
+others:{b:"Amenore sekunder berarti haid berhenti ≥3 bulan (siklus teratur) atau ≥6 bulan (siklus tak teratur) pada orang yang sudah pernah haid.",c:"Istilah \"amenore tersier\" tidak ada dalam klasifikasi baku.",d:"Kehamilan adalah penyebab yang harus disingkirkan lebih dulu, bukan diagnosis awal tanpa data tes kehamilan.",e:"Kelainan kromosom adalah etiologi, bukan diagnosis awal; dengan payudara dan rambut pubis normal, sindrom Turner atau insensitivitas androgen kurang mungkin."},
+refs:[{k:"E-book",t:"Berek JS. <i>Berek &amp; Novak's Gynecology Essentials</i> (2020), Bab 34 <i>Amenorrhea</i>, <i>Key Points</i> 1 dan 4 (hlm. PDF 1524)."},{k:"ASRM",t:"Practice Committee ASRM. <i>Current evaluation of amenorrhea: a committee opinion</i>. Fertil Steril 2024;122:52–61.",u:"https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea/"}]
+},
+{
+n:5, topic:"Obstetri · Abortus",
+stem:`Wanita 25 tahun belum menikah, terlambat haid 10 minggu, <i>plano test</i> (+), perdarahan per vaginam sejak 2 minggu. Satu minggu sebelumnya pasien datang ke dukun bayi dan diberi ramuan untuk diminum dan dimasukkan ke vagina. Beberapa hari ini perdarahan makin banyak dan berbau. Apa diagnosisnya?`,
+opts:[["a","Abortus iminens"],["b","Abortus insipiens"],["c","Abortus inkomplet"],["d","Abortus spontan"],["e","Abortus septik"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>Ada manipulasi nonmedis (ramuan intravagina dari dukun), lalu perdarahan makin banyak dan berbau busuk. Ini tanda infeksi pada hasil konsepsi dan endometrium. Williams memakai istilah <i>septic abortion</i> untuk jenis abortus apa pun yang disertai infeksi, dengan temuan klasik demam, nyeri perut bawah, nyeri tekan uterus, dan duh vagina berbau.</p><p>Tata laksana: nilai tanda syok dan sepsis, antibiotik spektrum luas segera, lalu evakuasi sisa konsepsi.</p><p><b>Catatan istilah:</b> buku ajar Indonesia sering membedakan abortus infeksiosus (infeksi terbatas di genitalia) dari abortus septik (infeksi menyebar sistemik). Stem tidak memberi suhu atau tanda vital, sehingga derajatnya belum bisa dipastikan, tetapi \"AB septik\" adalah satu-satunya opsi yang mencakup infeksi.</p>`,
+calc:`Antibiotik untuk dugaan sepsis/abortus dengan komplikasi (Buku Saku Kemenkes 2013), diberikan sampai bebas demam 48 jam: ampisilin 2 g IV/IM lalu 1 g tiap 6 jam + gentamisin 5 mg/kgBB IV tiap 24 jam + metronidazol 500 mg IV tiap 8 jam.<br>Contoh bila BB 50 kg (BB tidak disebut di soal): gentamisin 5 × 50 = 250 mg IV sekali sehari.`,
+others:{a:"Abortus iminens: perdarahan sedikit, serviks tertutup, uterus sesuai usia kehamilan, tanpa tanda infeksi.",b:"Abortus insipiens: serviks terbuka tanpa ekspulsi jaringan; tidak menjelaskan perdarahan berbau.",c:"Sisa konsepsi mungkin memang ada, tetapi opsi ini mengabaikan infeksi yang menentukan tata laksana.",d:"Ada riwayat ramuan dari dukun, jadi abortus ini diprovokasi, bukan spontan."},
+refs:[{k:"E-book",t:"<i>Williams Obstetrics</i>, ed. 26 (2022), Bab 11 <i>First- and Second-Trimester Pregnancy Loss</i>, hlm. 198 (nomenklatur) dan 203 (<i>Septic Abortion</i>)."},OP(1,"Abortus","15–16 (abortus febrilis/septik: demam, lokia berbau, nyeri perut bawah; antibiotik IV sampai 48 jam bebas demam)"),{k:"Kemenkes",t:"<i>Buku Saku Pelayanan Kesehatan Ibu di Fasilitas Kesehatan Dasar dan Rujukan</i>, edisi pertama 2013, bab 4.2 Abortus, hlm. 84–85 (Tabel 4.2.1 dan regimen antibiotik). File di folder OBSGYN."}]
+},
+{
+n:6, topic:"Ginekologi · AUB (PALM-COEIN)",
+stem:`Wanita 35 tahun P2002. Perdarahan 2 minggu, setiap hari ganti 5–6 pembalut, dismenore (+). Tampak anemis, TD 120/70 mmHg. Teraba massa di abdomen setinggi 1 jari di bawah pusat, padat, tegas, mobile. Flek (+), portio tertutup licin, korpus uteri antefleksi sebesar kehamilan 18–20 minggu, <i>plano test</i> (–). Kemungkinan diagnosis?`,
+opts:[["a","Karsinoma serviks"],["b","Karsinoma endometrium"],["c","Polip serviks"],["d","Mioma uteri"],["e","Mioma geburt"]],
+key:"d", src:"d", status:"ok", note:"",
+why:`<p>Uterus membesar, padat, tegas, dan mobile setara 18–20 minggu tanpa kehamilan, disertai perdarahan banyak sampai anemis: penyebab struktural AUB-L (leiomioma) dalam klasifikasi PALM-COEIN. Ganti pembalut 5–6 kali per hari memenuhi kriteria anamnesis PPK (lebih dari 5 kali per hari).</p><p>Portio licin dan tertutup menyingkirkan lesi serviks maupun mioma yang lahir melalui ostium. Mioma submukosa dan intramural sering menyebabkan <i>heavy menstrual bleeding</i> dan anemia.</p><p>Dismenore dengan uterus membesar juga bisa adenomiosis (AUB-A), tetapi pembesarannya biasanya difus dan jarang mencapai 18–20 minggu; opsi ini juga tidak tersedia. Konfirmasi dengan USG.</p>`,
+calc:"",
+others:{a:"Portio licin tanpa lesi; karsinoma serviks khas dengan perdarahan kontak dan lesi eksofitik atau ulkus.",b:"Lebih khas pada usia pascamenopause atau ≥45 tahun dengan pajanan estrogen; uterus jarang sebesar 18–20 minggu.",c:"Polip serviks tampak sebagai massa bertangkai di ostium saat inspekulo dan tidak membesarkan uterus.",e:"Mioma geburt adalah mioma submukosa bertangkai yang lahir melalui serviks, sehingga ostium terbuka dan massa terlihat di kanalis atau vagina; di sini portio tertutup."},
+refs:[{k:"E-book",t:"Symonds I, Arulkumaran S. <i>Essential Obstetrics and Gynaecology</i>, ed. 6 (2020), Bab 16 <i>Gynaecological disorders</i>, hlm. 246 (gejala fibroid, prolaps mioma submukosa melalui serviks)."},{k:"E-book",t:"Berek JS. <i>Berek &amp; Novak's Gynecology Essentials</i> (2020), Bab 11 <i>Uterine Fibroids</i>, subbab <i>Abnormal Bleeding</i> (hlm. PDF 387)."},{k:"PPK RS",t:"PPK Obsgyn 2024 (Yayasan Badan Wakaf Sultan Agung), PPK Mioma Uteri, hlm. 6–7 (hlm. PDF 8–9). Pedoman tingkat rumah sakit, bukan nasional."},{k:"FIGO",t:"Munro MG dkk. <i>The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes of AUB: 2018 revisions</i>. Int J Gynecol Obstet 2018;143:393–408.",u:"https://doi.org/10.1002/ijgo.12666"}]
+},
+{
+n:7, topic:"Neonatologi · Distres napas",
+stem:`Bayi baru lahir tampak merintih, napas cuping hidung, retraksi subkostal (+), dan sianosis (+) segera setelah lahir. Ketuban pecah 36 jam sebelum persalinan pervaginam, warna jernih. Diagnosis yang paling tepat?`,
+opts:[["a","<i>Hyaline membrane disease</i>"],["b","Asfiksia berat"],["c","Sindrom aspirasi mekonium"],["d","Bronkopneumonia"],["e","<i>Transient tachypnea of the newborn</i>"]],
+key:"d", src:"a", status:"dikoreksi",
+note:`Kunci file (HMD) hanya masuk akal bila bayi prematur, padahal stem tidak menyebut usia gestasi. Satu-satunya data pembeda adalah ketuban pecah 36 jam, yang mengarah ke infeksi. Tingkat keyakinan: sedang. Bila soal asli menyebut bayi prematur (misalnya 30 minggu), jawaban bisa kembali ke HMD; cocokkan dengan bank soal aslinya.`,
+why:`<p>Merintih, napas cuping hidung, retraksi, dan sianosis adalah tanda distres napas yang tidak spesifik. Pembedanya ada di data perinatal: ketuban pecah 36 jam (melewati ambang ≥18 jam) adalah faktor risiko utama infeksi awitan dini (Williams Tabel 67-2).</p><p>Sepsis atau pneumonia awitan dini sering tampil sebagai distres napas, apnea, dan hipotensi dalam 6–12 jam pertama, dan harus dibedakan dari sindrom distres napas akibat defisiensi surfaktan. Pada bayi cukup bulan, penyebab distres napas tersering adalah TTN, aspirasi mekonium, pneumonia, dan pneumotoraks, sedangkan RDS jarang.</p><p>\"Bronkopneumonia\" di sini dibaca sebagai pneumonia neonatal awitan dini (kongenital). Tata laksana: kultur darah, antibiotik empiris (ampisilin + gentamisin), dukungan napas.</p>`,
+calc:"Lama ketuban pecah 36 jam ≥ ambang 18 jam → faktor risiko infeksi awitan dini terpenuhi.",
+others:{a:"HMD terjadi karena defisiensi surfaktan pada bayi prematur; di bayi cukup bulan jarang, dan stem tidak menyebut prematuritas.",b:"Asfiksia berat membutuhkan bukti gagal transisi saat lahir (APGAR rendah, apnea atau bradikardia, asidosis); bayi ini bernapas dengan usaha meningkat.",c:"Aspirasi mekonium mensyaratkan air ketuban bercampur mekonium; di sini ketuban jernih.",e:"TTN berisiko pada SC tanpa persalinan dan usia <39 minggu, ringan, dan merupakan diagnosis eksklusi; ketuban pecah lama mengharuskan infeksi disingkirkan lebih dulu."},
+refs:[{k:"E-book",t:"<i>Williams Obstetrics</i>, ed. 26 (2022), Bab 33 <i>Complications of the Term Newborn</i>, hlm. 599 (<i>Respiratory Distress</i>, TTN)."},{k:"E-book",t:"<i>Williams Obstetrics</i>, ed. 26 (2022), Bab 67 <i>Infectious Diseases</i>, hlm. 1194 (GBS awitan dini, Tabel 67-2: ketuban pecah ≥18 jam)."},{k:"AAP",t:"Puopolo KM dkk. <i>Management of neonates born at ≥35 0/7 weeks' gestation with suspected or proven early-onset bacterial sepsis</i>. Pediatrics 2018;142:e20182894.",u:"https://doi.org/10.1542/peds.2018-2894"}]
+},
+{
+n:8, topic:"Onkologi ginekologi · Tumor ovarium",
+stem:`Perempuan 45 tahun datang dengan keluhan sesak napas. SGOT dan SGPT normal. Foto toraks: cairan di pleura. USG abdomen: tumor pada ovarium kanan, asites (+). Apa diagnosisnya?`,
+opts:[["a","Sindrom Kartagener"],["b","Sindrom Eisenmenger"],["c","Sindrom Meigs"],["d","Sindrom Lesch-Nyhan"],["e","Sindrom Kallmann"]],
+key:"c", src:"c", status:"ok", note:"",
+why:`<p>Trias tumor ovarium jinak (klasiknya fibroma), asites, dan efusi pleura (biasanya kanan) disebut sindrom Meigs. Fungsi hati normal membantu menyingkirkan asites akibat sirosis.</p><p><b>Catatan klinis:</b> diagnosis Meigs baru pasti bila histologi tumor jinak dan efusi menghilang setelah tumor diangkat. Pada wanita 45 tahun dengan massa ovarium, asites, dan efusi pleura, keganasan ovarium wajib disingkirkan dulu (CA-125, sitologi cairan asites dan pleura).</p>`,
+calc:"",
+others:{a:"Diskinesia silia primer dengan situs inversus, sinusitis, dan bronkiektasis; tidak berkaitan dengan tumor ovarium.",b:"Pirau jantung kiri-ke-kanan yang berbalik akibat hipertensi pulmonal; tidak menimbulkan asites dengan tumor ovarium.",d:"Defisiensi enzim HGPRT terkait-X pada anak laki-laki, dengan hiperurisemia dan mutilasi diri.",e:"Hipogonadisme hipogonadotropik dengan anosmia; menyebabkan amenore primer, bukan massa ovarium."},
+refs:[{k:"E-book",t:"Casanova R dkk. <i>Beckmann and Ling's Obstetrics and Gynecology</i>, ed. 8 (2019), Bab 50 <i>Ovarian and Adnexal Disease</i>, subbab <i>Benign Stromal Cell Neoplasms</i>, hlm. 420 menurut indeks buku (hlm. PDF 1016)."}]
+},
+{
+n:9, topic:"Ginekologi anak · Pubertas",
+stem:`Anak perempuan 8 tahun datang ke praktik dokter umum diantar ibunya karena keluar darah dari alat kelamin. Riwayat trauma genital disangkal. Pada pemeriksaan didapatkan tanda kelamin sekunder. Apa diagnosisnya?`,
+opts:[["a","<i>Premenstrual bleeding</i>"],["b","Menarke"],["c","Pubertas prekoks"],["d","Pubertas tarda"],["e","Klimakterium"]],
+key:"c", src:"c", status:"ok", note:"",
+why:`<p>Perdarahan vagina disertai ciri seks sekunder pada anak 8 tahun tanpa trauma berarti pubertas datang terlalu dini. Batas tradisional pubertas prekoks pada anak perempuan adalah awitan tanda pubertas sebelum usia 8 tahun. Berek mencatat pedoman yang lebih baru memakai batas <7 tahun (kulit putih) dan <6 tahun (Afrika-Amerika).</p><p>Karena ciri seks sekunder sudah lengkap sampai terjadi perdarahan pada usia 8 tahun, awitan pubertasnya hampir pasti lebih awal dari 8 tahun. Evaluasi: usia tulang, LH, FSH, estradiol, USG pelvis, lalu bedakan tipe sentral (bergantung GnRH) dari perifer (misalnya tumor sel granulosa atau kista ovarium).</p><p><b>Catatan klinis:</b> perdarahan genital pada anak tetap menuntut kewaspadaan terhadap trauma atau kekerasan seksual walaupun disangkal.</p>`,
+calc:"",
+others:{a:"Bukan istilah diagnosis baku untuk perdarahan genital anak.",b:"Menarke adalah peristiwa haid pertama, bukan diagnosis; yang menjadi masalah adalah waktunya yang terlalu dini.",d:"Pubertas tarda adalah kebalikannya: tidak ada tanda pubertas pada usia yang seharusnya (perempuan sekitar 13 tahun).",e:"Klimakterium adalah masa transisi menjelang menopause pada usia dewasa."},
+refs:[{k:"E-book",t:"Berek JS. <i>Berek &amp; Novak's Gynecology Essentials</i> (2020), Bab 8 <i>Puberty</i>: definisi pubertas prekoks (hlm. PDF 274) dan diagnosis banding perdarahan vagina prapubertas (hlm. PDF 303)."}]
+},
+{
+n:10, topic:"Genetika · Kelainan kromosom seks",
+stem:`Anak laki-laki 8 tahun datang ke RS diantar orang tua karena tunagrahita. Pemeriksaan fisik: fenotip laki-laki dengan ciri perempuan (suara tinggi, pertumbuhan payudara), testis kecil, genitalia eksterna tampak normal. Analisis semen tidak ditemukan sperma. Kariotip: tambahan kromosom seks X sehingga 47,XXY (2n + 1, trisomi kromosom seks). Apa diagnosisnya?`,
+opts:[["a","Sindrom Klinefelter"],["b","Sindrom Patau"],["c","Sindrom Edwards"],["d","Sindrom \"Down X\""]],
+key:"a", src:"a", status:"ok",
+note:"",
+why:`<p>Kariotip 47,XXY adalah definisi sindrom Klinefelter, kelainan kromosom seks tersering (sekitar 1 dari 700 bayi laki-laki). Cirinya: disgenesis gonad (testis kecil, azoospermia), virilisasi tidak sempurna, ginekomastia, tubuh tinggi, serta IQ rata-rata sampai rata-rata bawah dengan keterlambatan bahasa.</p><p><b>Catatan stem:</b> soal ini tidak konsisten secara klinis. Anak 8 tahun belum pubertas, sehingga analisis semen tidak lazim dan ginekomastia biasanya baru muncul saat pubertas; Williams menyebut perkembangan prapubertas penderita normal. Kunci tidak terpengaruh karena kariotip sudah diberikan.</p>`,
+calc:"",
+others:{b:"Sindrom Patau adalah trisomi 13 (autosom) dengan celah bibir-langit, polidaktili, dan holoprosensefali.",c:"Sindrom Edwards adalah trisomi 18 dengan jari tumpang tindih, <i>rocker-bottom feet</i>, dan kelainan jantung.",d:"Tidak ada entitas \"Down X\"; sindrom Down adalah trisomi 21 autosom."},
+refs:[{k:"E-book",t:"<i>Williams Obstetrics</i>, ed. 26 (2022), Bab 16 <i>Genetics</i>, hlm. 314 (47,XXY — Klinefelter)."}]
+}
+];
+
+const B1 = [
+{
+n:11, topic:"Obstetri · Perdarahan pascasalin",
+stem:`Perempuan 20 tahun dirujuk bidan ke IGD karena perdarahan pascapersalinan sejak 2 jam yang lalu. Setelah plasenta lahir, tampak benjolan merah di vagina dan perdarahan banyak. KU lemah, TD 70/50 mmHg, nadi 136×/menit teraba lemah, RR 26×/menit. Inspeksi: benjolan yang keluar dari vagina berpermukaan kasar berwarna merah. Apa diagnosisnya?`,
+opts:[["a","Inversio uteri"],["b","Ruptur uteri"],["c","Mioma uteri"],["d","Ruptur vagina"],["e","Plasenta dupleks"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Massa merah berpermukaan kasar (endometrium) yang menonjol dari vagina segera setelah plasenta lahir, disertai perdarahan banyak dan syok, adalah gambaran inversio uteri komplit. Buku Saku Kemenkes menandai inversio dengan fundus tidak teraba pada palpasi abdomen, lumen vagina terisi massa, dan nyeri.</p><p>Williams menekankan tindakan serentak: panggil bantuan, siapkan darah, pasang dua jalur infus besar, lalu segera reposisi manual dengan mendorong fundus searah sumbu vagina. Bila plasenta masih melekat, reposisi dilakukan bersama plasentanya; relaksan uterus (terbutalin, nitrogliserin, atau MgSO<sub>4</sub>) dapat membantu. Setelah reposisi berhasil, berikan uterotonika.</p>`,
+calc:`Perkiraan perdarahan (Buku Saku Kemenkes, Tabel 4.7.1): sistolik <90 mmHg dengan nadi >120×/menit setara ±30% volume darah (±1.800 mL); sistolik <60–70 dengan nadi >140 setara ±50% (±3.000 mL). TD 70/50 dengan nadi 136 berada di antara keduanya, jadi kehilangan darah sekitar 1.800–3.000 mL. Kristaloid pengganti 2–3 kali jumlah kehilangan.<br>Dosis relaksan uterus (Williams): terbutalin 250 µg SK, nitrogliserin 50–100 µg IV, atau MgSO<sub>4</sub> 4 g IV.`,
+others:{b:"Ruptur uteri memberi nyeri hebat, his hilang, dan perdarahan intraabdominal; tidak ada massa endometrium di vagina.",c:"Mioma submukosa bisa lahir lewat serviks, tetapi tidak muncul mendadak setelah plasenta lahir dengan fundus yang hilang dan syok.",d:"Ruptur vagina adalah robekan dinding vagina, bukan massa yang menonjol.",e:"Plasenta dupleks adalah kelainan bentuk plasenta dan tidak menimbulkan massa berpermukaan endometrium."},
+refs:[W(42,"Obstetrical Hemorrhage","737–738 (Uterine Inversion)"),BS("4.7","Perdarahan Pascasalin","104 (Tabel 4.7.1 dan 4.7.2)"),OP(25,"Patologi Kala III dan IV","802 (reposisi manual dan operatif)")]
+},
+{
+n:12, topic:"Obstetri · Kehamilan ektopik",
+stem:`Perempuan 27 tahun datang ke IGD dengan nyeri hebat perut kanan bawah sejak 1 hari, disertai perdarahan jalan lahir berwarna coklat tua. Terlambat haid 2 bulan. KU lemah dan pucat, TD 90/70 mmHg, nadi 110×/menit, RR 24×/menit. Pemeriksaan ginekologis: uterus sebesar telur bebek, massa di adneksa kanan, kavum Douglas menonjol, nyeri goyang serviks. HCG (+). Apa diagnosisnya?`,
+opts:[["a","Abortus iminens"],["b","Abortus insipiens"],["c","Torsi kista ovarium"],["d","Penyakit radang panggul (PID)"],["e","Kehamilan ektopik terganggu (KET)"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>Trias klasik kehamilan ektopik adalah amenore, nyeri, dan perdarahan pervaginam. Pada pasien ini ada tambahan tanda ruptur: nyeri hebat, pucat dengan hipotensi dan takikardia, massa adneksa, kavum Douglas menonjol (darah di rongga pelvis), serta nyeri goyang serviks. HCG positif memastikan kehamilan.</p><p>Uterus yang sedikit membesar (sebesar telur bebek) sesuai dengan efek hormonal kehamilan ektopik. Tatalaksana KET dengan syok adalah resusitasi dan laparotomi atau laparoskopi segera.</p>`,
+calc:"",
+others:{a:"Pada abortus iminens uterus sesuai usia kehamilan, tidak ada massa adneksa, kavum Douglas tidak menonjol, dan tidak ada syok.",b:"Abortus insipiens ditandai ostium terbuka dengan perdarahan dari uterus, tanpa massa adneksa.",c:"Torsi kista memberi nyeri akut dan massa adneksa, tetapi tidak menjelaskan hCG positif dengan amenore, darah di kavum Douglas, dan syok hemoragik.",d:"PID ditandai demam, duh serviks, dan nyeri biasanya bilateral, dengan hCG negatif."},
+refs:[W(12,"Ectopic Pregnancy","221 (risiko dan manifestasi klinis)"),OP(3,"Kehamilan Ektopik","84–85 (faktor risiko, tanda dan gejala)")]
+},
+{
+n:13, topic:"Bedah · Tumor payudara (di luar obsgyn)",
+stem:`Perempuan 25 tahun datang ke praktik dokter umum karena benjolan sebesar kelereng di payudara kanan sejak 6 bulan, tidak nyeri. Pemeriksaan: massa 1×1 cm, kenyal, berbatas tegas, mudah digerakkan, tidak nyeri tekan. Apa diagnosisnya?`,
+opts:[["a","Tumor filodes"],["b","Penyakit fibrokistik"],["c","Karsinoma mamae"],["d","Papiloma intraduktal"],["e","Fibroadenoma mamae"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>Wanita muda dengan benjolan kecil, kenyal, berbatas tegas, sangat mudah digerakkan, dan tidak nyeri adalah gambaran khas fibroadenoma. Berek menyebut fibroadenoma sebagai tumor jinak payudara tersering dan tidak meningkatkan risiko kanker.</p><p>Evaluasi tetap memakai pemeriksaan tripel (klinis, pencitraan, dan bila perlu biopsi); pada usia muda pencitraan awal biasanya USG. Soal ini sebenarnya topik bedah payudara.</p>`,
+calc:"",
+others:{a:"Tumor filodes sulit dibedakan secara klinis, tetapi biasanya lebih besar dan pada usia lebih tua; dicurigai bila massa besar atau cepat membesar.",b:"Perubahan fibrokistik biasanya nyeri siklik, multipel, dan batasnya kurang tegas.",c:"Karsinoma umumnya keras, batas tidak tegas, terfiksasi, dan pada usia lebih tua.",d:"Papiloma intraduktal tampil sebagai duh puting berdarah unilateral dari satu duktus."},
+refs:[BK(19,"Benign Breast Disease","761 (fibroadenoma, tumor filodes) dan 765 (papiloma)")]
+},
+{
+n:14, topic:"Penyakit dalam · Tiroid (di luar obsgyn)",
+stem:`Perempuan 30 tahun mengeluh dada berdebar sejak 5 bulan, disertai sulit tidur. Pernah diare yang sembuh dengan obat sendiri. Sedang minum pil KB. TD 150/80 mmHg, nadi 120×/menit tidak teratur, RR 16×/menit. Ada benjolan di leher yang ikut bergerak saat menelan. Apa penyebab aritmianya?`,
+opts:[["a","Obat diare"],["b","Sering diare"],["c","Pil KB"],["d","Kurang tidur"],["e","Benjolan di leher"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>Benjolan leher yang ikut bergerak saat menelan adalah struma (kelenjar tiroid). Bersama berdebar, sulit tidur, diare, tekanan nadi lebar (150/80), dan nadi cepat tidak teratur, gambaran ini sesuai tirotoksikosis (misalnya penyakit Graves atau struma toksik). Hormon tiroid berlebih meningkatkan kepekaan jantung dan dapat memicu fibrilasi atrium.</p><p>Williams mencantumkan takikardia, tiromegali, eksoftalmus, dan sulit naik berat badan sebagai temuan tirotoksikosis; konfirmasi dengan TSH yang tertekan dan fT4 tinggi.</p>`,
+calc:"",
+others:{a:"Tidak ada data obat diare yang bersifat proaritmia.",b:"Diare adalah gejala tirotoksikosis, bukan penyebab aritmia.",c:"Pil KB dapat menaikkan tekanan darah, tetapi tidak menjelaskan struma dan aritmia.",d:"Sulit tidur juga gejala tirotoksikosis, bukan penyebab aritmia."},
+refs:[W(61,"Endocrine Disorders","1090–1091 (Hyperthyroidism)")]
+},
+{
+n:15, topic:"Epidemiologi · Bias penelitian",
+stem:`Peneliti melakukan studi kasus-kontrol tentang hubungan gangguan belajar pada anak usia sekolah dengan riwayat asfiksia berat saat lahir. Kasus diambil di RS, kontrol di masyarakat. Ternyata di masyarakat banyak anak dengan riwayat asfiksia berat yang tidak berumur panjang, sehingga proporsi riwayat asfiksia di masyarakat berbeda dengan di RS. Bias apa yang mungkin terjadi?`,
+opts:[["a","<i>Self-selection bias</i>"],["b","<i>Prevalence-incidence bias</i>"],["c","<i>Referral bias</i>"],["d","<i>Non-response bias</i>"],["e","<i>Differential loss to follow-up bias</i>"]],
+key:"b", src:"b", status:"ok", note:"",
+why:`<p>Bias prevalensi-insidensi (bias Neyman) muncul karena waktu pengambilan subjek: yang terekrut hanyalah penyintas, sedangkan kasus yang meninggal cepat tidak pernah masuk sampel. Di sini anak dengan asfiksia berat banyak yang meninggal sebelum usia sekolah, sehingga paparan pada kelompok yang diteliti tidak lagi mewakili populasi sumber.</p><p>Catalogue of Bias menyebut studi kasus-kontrol paling rentan terhadap bias ini.</p>`,
+calc:"",
+others:{a:"Self-selection: subjek sendiri memilih ikut karena alasan yang berkaitan dengan paparan atau luaran.",c:"Referral bias: rujukan ke RS memperkaya kasus tertentu; ada unsurnya, tetapi stem menekankan kematian dini (kelangsungan hidup selektif).",d:"Non-response: sebagian subjek tidak merespons undangan atau kuesioner.",e:"Loss to follow-up adalah bias kohort, saat subjek hilang secara berbeda antar kelompok selama pengamatan."},
+refs:[WEB("Catalogue of Bias","Prevalence-incidence (Neyman) bias. Oxford Centre for Evidence-Based Medicine.","https://catalogofbias.org/biases/prevalence-incidence-neyman-bias/")]
+},
+{
+n:16, topic:"Kesehatan masyarakat · Demografi",
+stem:`Dari data cakupan KIA puskesmas didapatkan angka kelahiran kasar (CBR) DIY sebesar 6,67. CBR dapat dipakai sebagai pedoman tetapi punya banyak kelemahan. Apa salah satu kelemahannya?`,
+opts:[["a","Terlalu sulit mencari datanya"],["b","Dalam penghitungan, penduduk perempuan dipisahkan dari laki-laki"],["c","Perempuan di atas 60 tahun tidak dihitung"],["d","Wanita dan anak-anak tidak diperhitungkan"],["e","Penghitungannya tidak memisahkan penduduk laki-laki dan perempuan"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>CBR = jumlah lahir hidup dalam satu tahun ÷ jumlah penduduk pertengahan tahun × 1.000. Penyebutnya adalah seluruh penduduk, termasuk laki-laki, anak, dan lansia yang tidak berisiko melahirkan. Karena tidak dipilah menurut jenis kelamin dan umur, CBR dipengaruhi struktur penduduk; ukuran yang lebih tepat adalah <i>general fertility rate</i> atau angka fertilitas menurut umur.</p>`,
+calc:`CBR 6,67 berarti 6,67 kelahiran hidup per 1.000 penduduk dalam satu tahun.`,
+others:{a:"Datanya justru mudah diperoleh (jumlah kelahiran dan jumlah penduduk); itulah kelebihan CBR.",b:"Justru sebaliknya: CBR tidak memisahkan laki-laki dan perempuan.",c:"Semua penduduk, termasuk perempuan di atas 60 tahun, masuk penyebut.",d:"Wanita dan anak-anak tetap dihitung dalam penyebut."},
+refs:[WEB("NJ DOH","Crude Birth Rate: definisi dan catatan teknis (populasi berisiko tidak terwakili oleh total penduduk).","https://www-doh.nj.gov/doh-shad/contentfile/sharedstatic/CrudeBirthRate.pdf"),WEB("UN Stats","Monthly Bulletin of Statistics: definisi crude birth rate.","https://unstats.un.org/unsd/mbs/ddform.aspx?getitem=71")]
+},
+{
+n:17, topic:"Obstetri · Perhitungan usia kehamilan",
+stem:`Wanita 20 tahun datang bersama suaminya ke poli kandungan karena tidak haid sejak 2 bulan. HPHT 19 Januari 2011. Berapa HPL menurut "rumus Johnson"?`,
+opts:[["a","26 November 2011"],["b","26 Oktober 2011"],["c","26 September 2011"],["d","26 Desember 2011"],["e","26 Januari 2012"]],
+key:"b", src:"b", status:"ok",
+note:`Stem salah menyebut rumus. HPL dihitung dengan rumus Naegele; rumus Johnson (Johnson-Toshach) dipakai untuk taksiran berat janin dari tinggi fundus. Jawaban tetap 26 Oktober 2011.`,
+why:`<p>Rumus Naegele (siklus 28 hari): hari pertama haid terakhir ditambah 7 hari, bulan dikurangi 3, tahun ditambah 1. Rumus Johnson yang disebut stem adalah rumus taksiran berat janin: (TFU − n) × 155, dengan n = 13, 12, atau 11 sesuai turunnya kepala.</p>`,
+calc:`Naegele: 19 + 7 = 26; Januari − 3 bulan = Oktober; tahun 2010 + 1 = 2011 → <b>26 Oktober 2011</b>.<br>Cek dengan 280 hari: sisa Januari 12 hari + Feb 28 + Mar 31 + Apr 30 + Mei 31 + Jun 30 + Jul 31 + Agu 31 + Sep 30 = 254 hari; 280 − 254 = 26 → 26 Oktober 2011 (cocok).`,
+others:{a:"Satu bulan lebih lambat dari hasil Naegele.",c:"Satu bulan lebih cepat dari hasil Naegele.",d:"Dua bulan lebih lambat.",e:"Hasil bila hanya menambah satu tahun dan 7 hari tanpa mengurangi 3 bulan."},
+refs:[W(10,"Prenatal Care","178 (Naegele rule)"),BSDM(124,"Lampiran 2: rumus Johnson untuk taksiran berat janin")]
+},
+{
+n:18, topic:"Obstetri · Penyakit trofoblas gestasional",
+stem:`G1P0A0 hamil 12 minggu dengan keluhan keluar darah dari vagina. TFU 2 jari di bawah pusat, balotemen (+). TD 140/90 mmHg, nadi 88×/menit. Pemeriksaan dalam: permukaan vagina licin, serviks tebal di belakang, tidak ada dilatasi, korpus uteri sebesar kepala bayi dan lunak. PP test (+), hCG 20.000. Kemungkinan diagnosis?`,
+opts:[["a","Abortus iminens"],["b","Abortus provokatus"],["c","Abortus insipiens"],["d","Mola hidatidosa"],["e","KET"]],
+key:"d", src:"d", status:"verifikasi",
+note:`Data stem saling bertentangan. Balotemen (+) mengisyaratkan ada janin, dan hCG 20.000 mIU/mL pada 12 minggu justru di bawah kisaran puncak kehamilan normal (50.000–100.000 sekitar hari ke-60–70), padahal mola komplit biasanya jauh lebih tinggi. Yang mendukung mola hanya uterus yang jauh lebih besar dari usia kehamilan dan hipertensi sebelum 20 minggu. Mola parsial atau kehamilan kembar juga mungkin; USG wajib.`,
+why:`<p>Uterus 2 jari di bawah pusat (sekitar ukuran 20 minggu) dan lunak pada amenore 12 minggu, perdarahan, dan TD 140/90 sebelum 20 minggu adalah petunjuk klasik mola hidatidosa. Obstetri Patologi menyebut uterus lebih besar dari usia kehamilan disertai perdarahan sebagai dasar dugaan mola, dengan preeklamsia sebagai penyulit dini.</p><p>Di antara opsi, mola paling cocok, tetapi lihat catatan status di atas.</p>`,
+calc:"",
+others:{a:"Abortus iminens tidak menjelaskan uterus yang jauh lebih besar dan hipertensi dini.",b:"Tidak ada riwayat tindakan untuk menggugurkan.",c:"Abortus insipiens ditandai serviks yang membuka; di sini tidak ada dilatasi.",e:"Pada KET uterus tidak sebesar ini dan kavum uteri kosong."},
+refs:[W(13,"Gestational Trophoblastic Disease","237–238"),W(5,"Implantation and Placental Development","97 (puncak hCG 50.000–100.000 mIU/mL pada hari 60–70)"),OP(4,"Penyakit Trofoblas Gestasional","100 dan 108 (kriteria risiko tinggi: β-hCG >100.000)")]
+},
+{
+n:19, topic:"Obstetri · Kesejahteraan janin",
+stem:`G2P0A1 hamil 34 minggu, kejang di rumah. Pemeriksaan: janin tunggal presentasi kepala, kontraksi uterus (+), belum ada dilatasi serviks, kepala di Hodge II, TBJ 2.200 g, NST nonreaktif. Apa diagnosisnya?`,
+opts:[["a","IUGR"],["b","Kecil masa kehamilan"],["c","Janin tumbuh lambat"],["d","KPD"],["e","<i>Fetal distress</i>"]],
+key:"e", src:"e", status:"ok",
+note:`Diagnosis utama ibu adalah eklampsia (tidak ada di opsi). Istilah <i>fetal distress</i> kini dianjurkan diganti "status janin tidak meyakinkan", dan NST nonreaktif saja belum memastikan gawat janin.`,
+why:`<p>Soal berfokus pada janin. NST nonreaktif (kurang dari 2 akselerasi dalam 20 menit) pada ibu yang baru kejang menandakan janin mungkin tertekan, sehingga di antara opsi yang ada, gawat janin paling sesuai. Langkah berikutnya: stabilisasi ibu (MgSO<sub>4</sub>, antihipertensi), evaluasi janin ulang, lalu terminasi karena eklampsia pada usia ≥34 minggu.</p><p>TBJ 2.200 g pada 34 minggu masih sesuai usia kehamilan, jadi opsi pertumbuhan terhambat tidak tepat.</p>`,
+calc:`Tabel Williams 47-1, usia 34 minggu: persentil 10 = 1.793 g, persentil 50 = 2.296 g. TBJ 2.200 g berada di antara keduanya → sesuai masa kehamilan.`,
+others:{a:"TBJ di atas persentil 10, jadi bukan pertumbuhan janin terhambat.",b:"Kecil masa kehamilan juga berarti di bawah persentil 10; tidak terpenuhi.",c:"Janin tumbuh lambat adalah sinonim PJT; tidak terpenuhi.",d:"Tidak ada data ketuban pecah."},
+refs:[W(47,"Fetal-Growth Disorders","824 (Tabel 47-1 persentil berat lahir)"),OP(21,"Kehamilan Lewat Waktu","699 (definisi NST reaktif dan nonreaktif)"),PN("54 (eklampsia ≥34 minggu: terminasi setelah ibu stabil)")]
+},
+{
+n:20, topic:"Obstetri · Perdarahan pascasalin",
+stem:`P2A0 hari ke-12 pascapersalinan datang dengan mules, nyeri perut bawah, dan perdarahan dari jalan lahir disertai gumpalan. Bayi lahir spontan 3.700 g, langsung menangis kuat. Pemeriksaan: pucat, nadi 112×/menit, TD 80/60 mmHg, TFU 3 jari di bawah pusat, lokia tidak berbau. Apa diagnosisnya?`,
+opts:[["a","Syok hipovolemik reversibel"],["b","Syok hipovolemik ireversibel"],["c","Atonia uteri"],["d","Ruptur serviks uteri"],["e","Rest/sisa plasenta (RSP)"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>Perdarahan pada hari ke-12 adalah perdarahan pascasalin sekunder (lambat), yaitu setelah 24 jam sampai 12 minggu. Uterus yang masih teraba 3 jari di bawah pusat menandakan subinvolusi. Buku Saku Kemenkes menulis bahwa perdarahan karena sisa plasenta dapat muncul 6–10 hari pascasalin disertai subinvolusi uterus; lokia yang tidak berbau membuat endometritis kurang mungkin.</p><p>Pasien juga syok (TD 80/60, nadi 112) yang harus diresusitasi segera, tetapi syok adalah akibat, bukan penyebab. Tatalaksana sisa plasenta: oksitosin, eksplorasi digital atau evakuasi (AVM atau kuretase), dan antibiotik profilaksis dosis tunggal.</p>`,
+calc:`Oksitosin (Buku Saku): 20–40 unit dalam 1.000 mL NaCl 0,9%/RL 60 tetes/menit + 10 unit IM, lalu 20 unit dalam 1.000 mL 40 tetes/menit sampai perdarahan berhenti. Antibiotik profilaksis: ampisilin 2 g IV + metronidazol 500 mg IV dosis tunggal.`,
+others:{a:"Syok memang ada dan harus diatasi, tetapi itu kondisi akibat perdarahan, bukan diagnosis penyebab.",b:"Pasien masih sadar dan responsif; tidak ada tanda kegagalan organ irreversibel, dan ini pun bukan diagnosis penyebab.",c:"Atonia uteri adalah penyebab perdarahan primer dalam 24 jam pertama.",d:"Robekan serviks berdarah segera setelah bayi lahir dengan darah segar, bukan pada hari ke-12."},
+refs:[BS("4.7","Perdarahan Pascasalin","101 (definisi primer dan sekunder), 104 (Tabel 4.7.2), 107 (tatalaksana sisa plasenta)"),OP(25,"Patologi Kala III dan IV","797 (perdarahan pascasalin lambat: endometritis atau sisa plasenta)")]
+},
+{
+n:21, topic:"Ginekologi · Massa adneksa",
+stem:`Pasien P0A0 datang kontrol kista. Ia didiagnosis kista diameter 5 cm sekitar 4 bulan yang lalu. Pada evaluasi USG sekarang kista sudah tidak ditemukan. Apa diagnosisnya?`,
+opts:[["a","Kista dermoid"],["b","Korpus luteum graviditas"],["c","Kista fungsional"],["d","Kista coklat"],["e","Polikistik ovarium"]],
+key:"c", src:"c", status:"ok", note:"",
+why:`<p>Kista yang menghilang sendiri dalam beberapa bulan adalah kista fungsional (kista folikel atau korpus luteum). Berek menyebut kista fungsional bersifat jinak, biasanya tanpa gejala, dan tidak memerlukan pembedahan. Neoplasma seperti dermoid atau endometrioma tidak menghilang sendiri.</p>`,
+calc:"",
+others:{a:"Dermoid (teratoma matur) adalah neoplasma yang menetap atau membesar.",b:"Korpus luteum graviditas hanya ada pada kehamilan; tidak ada data hamil.",d:"Endometrioma (kista coklat) menetap dan tidak hilang tanpa terapi.",e:"Ovarium polikistik berupa banyak folikel kecil di kedua ovarium, bukan kista tunggal 5 cm."},
+refs:[BK(10,"Adult Gynecology: Reproductive Years","355 (Nonneoplastic Ovarian Masses)"),BL(50,"Ovarian and Adnexal Disease","1014 (dermoid sebagai neoplasma)")]
+},
+{
+n:22, topic:"Obstetri · Keguguran berulang",
+stem:`Wanita 27 tahun keluar darah dari vagina sejak 4 hari, agak mulas, darah merah kehitaman. Tidak haid 3 bulan, tidak demam, belum periksa ke bidan atau dokter. Dua tahun lalu ia dua kali mengalami hal serupa, yaitu janin keluar tanpa disertai mulas dan kontraksi. Apa etiologinya?`,
+opts:[["a","Kelainan anatomi uterus"],["b","Riwayat operasi pada saluran reproduksi"],["c","Peradangan pada tuba"],["d","Infeksi saluran reproduksi"],["e","Hipertensi pada ibu"]],
+key:"a", src:"a", status:"ok",
+note:`Inkompetensi serviks bisa juga didapat setelah operasi serviks (misalnya konisasi), tetapi stem tidak menyebut riwayat operasi. Opsi "kelainan anatomi uterus" paling mencakup.`,
+why:`<p>Janin yang keluar tanpa mulas dan kontraksi, berulang, adalah pola klasik inkompetensi (insufisiensi) serviks: pembukaan serviks tanpa nyeri pada trimester II. Obstetri Patologi memasukkan inkompetensi serviks dalam faktor anatomi keguguran berulang, dan Buku Saku Kemenkes menggolongkannya sebagai defek anatomis.</p><p>Pada kehamilan berikutnya, serklase serviks dapat dipertimbangkan.</p>`,
+calc:"",
+others:{b:"Operasi serviks memang penyebab inkompetensi didapat, tetapi tidak ada riwayatnya di stem.",c:"Salpingitis meningkatkan risiko kehamilan ektopik dan infertilitas, bukan keguguran tanpa nyeri.",d:"Keguguran karena infeksi biasanya disertai demam dan nyeri, bukan pembukaan serviks tanpa nyeri yang berulang.",e:"Hipertensi tidak menyebabkan pola keguguran tanpa nyeri ini."},
+refs:[W(11,"First- and Second-Trimester Pregnancy Loss","205 (Cervical Insufficiency)"),OP(2,"Keguguran Berulang","31 (faktor anatomi, inkompetensi serviks)"),BS("4.2","Abortus","84 (faktor predisposisi)")]
+},
+{
+n:23, topic:"Obstetri · Distosia (power)",
+stem:`G1P0A0 27 tahun dalam fase aktif persalinan. Kontraksi uterus lemah, 1×/10 menit selama 25 detik. Dokter mencurigai distosia karena kehilangan his. Apa penyebabnya?`,
+opts:[["a","Inersia uteri"],["b","Tetania uteri"],["c","His inkoordinasi hiperaktif"],["d","Distosia servikalis"],["e","Inefisiensi normotonik"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Distosia karena kelainan tenaga (<i>power</i>) dengan kontraksi yang terkoordinasi tetapi lemah dan jarang disebut inersia uteri hipotonis. Obstetri Patologi menyebut tipe ini sering pada primigravida di fase aktif, dan pada puncak kontraksi dinding rahim masih dapat ditekan.</p>`,
+calc:`His adekuat menurut Buku Saku Kemenkes: ≥3 kali per 10 menit dengan durasi ≥40 detik. Pasien hanya 1 kali per 10 menit selama 25 detik → tidak adekuat.`,
+others:{b:"Tetania uteri adalah kontraksi terlalu kuat dan terus-menerus.",c:"His inkoordinasi (inersia hipertonis) ditandai tonus basal tinggi dan nyeri berlebihan.",d:"Distosia servikalis: serviks kaku tidak membuka walaupun his baik.",e:"Bukan istilah baku dalam klasifikasi distosia."},
+refs:[OP(22,"Patologi Kala I dan II","713–714 (inersia uteri hipotonis dan hipertonis)"),W(23,"Abnormal Labor","434 (hypotonic uterine dysfunction)"),BS("4.17","Persalinan Lama","138 (kriteria his tidak adekuat)")]
+},
+{
+n:24, topic:"Obstetri · Distosia (power)",
+stem:`G2P1A0 28 tahun dalam fase aktif persalinan, pembukaan serviks kurang dari 1 cm/jam. Kontraksi lemah dan tidak teratur. Pemeriksaan abdomen dan USG tidak menunjukkan kelainan jalan lahir maupun janin. Apa penyebabnya?`,
+opts:[["a","Disproporsi kepala panggul"],["b","Makrosomia janin"],["c","Inersia uteri"],["d","Tetania uteri"],["e","Janin letak lintang"]],
+key:"c", src:"c", status:"ok", note:"",
+why:`<p>Kemajuan pembukaan yang lambat dengan his lemah dan tidak teratur, sementara <i>passage</i> dan <i>passenger</i> normal, menunjukkan kelainan <i>power</i>, yaitu inersia uteri hipotonis. Tatalaksananya: bila ketuban utuh, pecahkan ketuban lebih dulu; bila tidak berhasil, berikan infus oksitosin dengan pemantauan ketat.</p>`,
+calc:`Dosis oksitosin (Obstetri Patologi): 5 IU dalam 500 mL glukosa 5%, mulai 10 tetes/menit, naik 10 tetes/menit tiap 30 menit sampai his adekuat, maksimal 60 tetes/menit (40 tetes/menit pada grande multipara).`,
+others:{a:"Disproporsi kepala panggul disingkirkan oleh pemeriksaan yang normal.",b:"Janin dinyatakan normal.",d:"Tetania uteri adalah his terlalu kuat, kebalikan dari kasus ini.",e:"Letak janin normal."},
+refs:[OP(22,"Patologi Kala I dan II","713–714"),BS("4.17","Persalinan Lama","137–138")]
+},
+{
+n:25, topic:"Obstetri · Distosia (passage)",
+stem:`G1P0A0 25 tahun hamil 38 minggu, fase aktif persalinan, dirujuk bidan karena partus tidak maju. Pemeriksaan dalam: konjugata vera 7 cm dan diameter transversa 10 cm. Apa etiologinya?`,
+opts:[["a","Pintu atas panggul sempit"],["b","Pintu tengah panggul sempit"],["c","Pintu bawah panggul sempit"],["d","Distosia serviks"],["e","Jaringan parut jalan lahir"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Pintu atas panggul dianggap sempit bila diameter anteroposterior (konjugata vera) &lt;10 cm atau diameter transversa &lt;12 cm. Kedua ukuran pasien di bawah batas. Dengan konjugata vera &lt;8,5 cm, panggul ini tergolong sempit absolut.</p>`,
+calc:`Konjugata vera 7 cm &lt; 10 cm dan &lt; 8,5 cm (batas absolut); diameter transversa 10 cm &lt; 12 cm.`,
+others:{b:"Pintu tengah dinilai dari jarak antarspina (sempit bila &lt;9 cm) atau jumlah diameter transversa dan sagitalis posterior ≤13,5 cm.",c:"Pintu bawah sempit bila jarak antartuber iskii &lt;8 cm.",d:"Distosia serviks adalah serviks kaku, bukan ukuran tulang panggul.",e:"Tidak ada data jaringan parut."},
+refs:[OP(22,"Patologi Kala I dan II","732–734 (kesempitan pintu atas, tengah, dan bawah panggul)"),W(23,"Abnormal Labor","438 (inlet contraction)")]
+},
+{
+n:26, topic:"Obstetri · Distosia (passage)",
+stem:`(Lanjutan soal 25) Bagaimana cara persalinan untuk kasus tersebut?`,
+opts:[["a","Seksio sesarea"],["b","Partus normal"],["c","Partus percobaan"],["d","Induksi dengan oksitosin"],["e","Induksi dengan misoprostol"]],
+key:"a", src:"a", status:"ok",
+note:`Stem asli menulis "mekanisme persalinan"; yang dimaksud adalah cara persalinan.`,
+why:`<p>Konjugata vera &lt;8,5 cm adalah panggul sempit absolut dan merupakan indikasi seksio sesarea primer. Persalinan percobaan hanya dilakukan pada panggul sempit relatif (konjugata vera 8,5–10 cm) dengan presentasi belakang kepala.</p>`,
+calc:`7 cm &lt; 8,5 cm → panggul sempit absolut → SC primer.`,
+others:{b:"Kepala tidak mungkin melewati pintu atas sesempit ini.",c:"Partus percobaan hanya untuk panggul sempit relatif.",d:"Induksi atau augmentasi dikontraindikasikan pada disproporsi absolut karena berisiko ruptur uteri.",e:"Alasan sama dengan induksi oksitosin."},
+refs:[OP(22,"Patologi Kala I dan II","733 (panggul sempit absolut dan relatif)"),PPK("PPK Cephalopelvic Disproportion","21 (terapi SCTP)")]
+},
+{
+n:27, topic:"Obstetri · Distosia (passage)",
+stem:`G1P0A0 24 tahun hamil 39 minggu dalam kala II, dicurigai disproporsi kepala panggul. Kontraksi baik, serviks lunak, presentasi kepala, ketuban sudah pecah. Dokter memutuskan partus percobaan. Partus percobaan dianggap gagal bila dalam … jam kepala tidak masuk panggul.`,
+opts:[["a","½ jam"],["b","1 jam"],["c","1½ jam"],["d","2 jam"],["e","2½ jam"]],
+key:"b", src:"d", status:"dikoreksi",
+note:`Kunci file 2 jam kemungkinan tertukar dengan batas kala II lama pada nulipara (2 jam). Kriteria gagal persalinan percobaan di Obstetri Patologi adalah 1 jam. Keyakinan tinggi untuk acuan lokal; pedoman internasional tidak lagi memakai istilah partus percobaan untuk panggul sempit.`,
+why:`<p>Obstetri Patologi menyebut persalinan percobaan dihentikan bila setelah pembukaan lengkap dan ketuban pecah, meskipun his cukup baik dan pimpinan persalinan berjalan baik, bagian kepala dengan diameter terbesar dalam 1 jam tetap tidak melewati pintu atas panggul. Kondisi stem persis seperti itu: kala II, ketuban pecah, his baik.</p><p>Kriteria penghentian lain: pembukaan tidak maju, keadaan ibu atau anak memburuk, lingkaran retraksi patologis, atau ekstraksi forsep/vakum gagal. Semua berujung seksio sesarea.</p>`,
+calc:"",
+others:{a:"Terlalu singkat untuk menilai turunnya kepala.",c:"Bukan batas yang dipakai.",d:"Dua jam adalah batas kala II lama pada nulipara (Buku Saku Kemenkes), bukan kriteria gagal persalinan percobaan.",e:"Bukan batas yang dipakai."},
+refs:[OP(22,"Patologi Kala I dan II","734 (kriteria penghentian persalinan percobaan)"),BS("4.17","Persalinan Lama","137 (batas kala II: 2 jam nulipara, 1 jam multipara)")]
+},
+{
+n:28, topic:"Obstetri · Persalinan lama",
+stem:`G1P0A0 24 tahun hamil 40 minggu dirujuk bidan dengan partus lama. Komplikasi paling berat yang dapat terjadi pada janin adalah…`,
+opts:[["a","Kaput suksedaneum"],["b","Molase derajat 3"],["c","Infeksi intrapartum"],["d","Kematian janin intrapartum"],["e","Edema"]],
+key:"d", src:"d", status:"ok", note:"",
+why:`<p>Persalinan lama atau macet menyebabkan hipoksia janin progresif, infeksi, dan trauma. Tanpa intervensi, akhir terberatnya adalah kematian janin intrapartum; pada ibu, ruptur uteri dan fistula.</p>`,
+calc:"",
+others:{a:"Kaput suksedaneum ringan dan hilang sendiri.",b:"Molase berat adalah tanda obstruksi, bukan komplikasi terberat.",c:"Infeksi intrapartum berat, tetapi dapat diobati dan tidak seberat kematian.",e:"Edema kepala atau jalan lahir ringan dan sementara."},
+refs:[WEB("PubMed","Obstructed labour. Clin Obstet Gynaecol 1982;9(3):625–40 (abstrak: anoksia, kematian janin, fistula, ruptur uteri).","https://pubmed.ncbi.nlm.nih.gov/7172577/"),BS("4.17","Persalinan Lama","137–138")]
+},
+{
+n:29, topic:"Obstetri · Tali pusat menumbung",
+stem:`G1P0A0 25 tahun hamil 33 minggu datang dengan kenceng-kenceng dan keluar lendir darah. Pemeriksaan dalam: ketuban sudah pecah, teraba tali pusat di jalan lahir, pembukaan 6 cm. Penanganan yang paling tepat?`,
+opts:[["a","SC segera"],["b","Tunggu dan amati"],["c","Persalinan pervaginam"],["d","Induksi oksitosin"],["e","Induksi misoprostol"]],
+key:"a", src:"a", status:"ok",
+note:`Jawaban berlaku bila janin hidup. Pastikan DJJ; bila janin sudah meninggal, persalinan pervaginam.`,
+why:`<p>Tali pusat menumbung dengan pembukaan belum lengkap membutuhkan persalinan segera melalui seksio sesarea. Obstetri Patologi menyebut persalinan pervaginam segera hanya mungkin bila pembukaan lengkap, bagian terendah sudah masuk panggul, dan tidak ada disproporsi; prognosis janin membaik dengan seksio sesarea.</p><p>Sambil menyiapkan operasi: naikkan bagian terendah janin dengan tangan di vagina, posisi <i>knee-chest</i> atau Trendelenburg, dan hindari memanipulasi tali pusat.</p>`,
+calc:"",
+others:{b:"Menunggu membiarkan kompresi tali pusat berlanjut sehingga janin asfiksia atau meninggal.",c:"Pembukaan baru 6 cm; persalinan pervaginam tidak bisa segera.",d:"Induksi memperkuat kontraksi dan memperberat kompresi tali pusat.",e:"Alasan sama dengan induksi oksitosin."},
+refs:[OP(7,"Kelainan Plasenta, Tali Pusat, Selaput Ketuban, dan Cairan Ketuban","234–235 (prolaps tali pusat)"),W(24,"Intrapartum Assessment","459 (Tabel 24-3: naikkan bagian terendah sambil menyiapkan persalinan segera)"),WEB("RCOG","Green-top Guideline No. 50: Umbilical Cord Prolapse (2014), halaman ringkasan NHS Wales WISDOM.","https://wisdom.nhs.wales/a-z-guidelines/a-z-guideline-general-links/rcog-links/umbilical-cord-prolapse-green-top-guideline-no-50-rcog1/")]
+},
+{
+n:30, topic:"Obstetri · Tali pusat menumbung",
+stem:`(Lanjutan soal 29) Terapi apa yang tepat diberikan?`,
+opts:[["a","Antibiotik profilaksis + kortikosteroid"],["b","Antibiotik profilaksis + tokolitik"],["c","Antibiotik profilaksis + induksi persalinan"],["d","Antibiotik profilaksis + SC segera"],["e","Antibiotik profilaksis saja"]],
+key:"d", src:"d", status:"ok", note:"",
+why:`<p>Tindakan definitifnya seksio sesarea segera. Antibiotik profilaksis diberikan karena seksio sesarea dan persalinan preterm dengan ketuban pecah; Williams mencantumkan persalinan &lt;37 minggu sebagai indikasi profilaksis GBS intrapartum bila status GBS tidak diketahui.</p>`,
+calc:"",
+others:{a:"Kortikosteroid antenatal tidak boleh menunda persalinan darurat; manfaat penuhnya butuh waktu.",b:"Tokolitik menunda persalinan padahal janin terancam kompresi tali pusat.",c:"Induksi memperberat kompresi dan tidak tepat pada pembukaan 6 cm dengan tali pusat menumbung.",e:"Antibiotik saja tidak mengatasi kompresi tali pusat."},
+refs:[OP(7,"Kelainan Plasenta, Tali Pusat, Selaput Ketuban, dan Cairan Ketuban","235"),W(67,"Infectious Diseases","1194 (Tabel 67-2: indikasi profilaksis GBS)")]
+}
+];
+
+const B2 = [
+{
+n:31, topic:"Obstetri · Ketuban pecah dini",
+stem:`G2P1A0 30 tahun (usia kehamilan tidak tertulis di file) datang dengan keluar cairan jernih banyak dari jalan lahir. Belum ada kontraksi. Pemeriksaan dalam: pembukaan 2 cm. Dokter melakukan tes nitrazin. Bila cairan tersebut benar air ketuban, kertas berubah warna menjadi…`,
+opts:[["a","Merah"],["b","Biru"],["c","Kuning"],["d","Hijau"],["e","Merah muda"]],
+key:"b", src:"b", status:"ok",
+note:`Usia kehamilan tidak tertulis di stem; tidak memengaruhi jawaban.`,
+why:`<p>Air ketuban bersifat basa, sedangkan sekret vagina normal bersifat asam. Kertas nitrazin atau lakmus yang terkena air ketuban berubah menjadi biru. Obstetri Patologi menulis tes nitrazin pada cairan di forniks posterior memberi hasil positif "merah menjadi biru".</p><p>Hasil positif palsu dapat terjadi karena darah, semen, atau vaginosis bakterial, sehingga tes ini dikombinasikan dengan inspekulo (genangan cairan di forniks) dan USG.</p>`,
+calc:"",
+others:{a:"Merah adalah warna lakmus dalam suasana asam (sekret vagina normal).",c:"Kuning adalah warna awal kertas nitrazin yang belum berubah.",d:"Bukan perubahan warna nitrazin yang dipakai sebagai tanda air ketuban.",e:"Bukan perubahan warna nitrazin yang dipakai sebagai tanda air ketuban."},
+refs:[OP(19,"Ketuban Pecah Dini","673 (tes nitrazin)")]
+},
+{
+n:32, topic:"Ginekologi · Infeksi menular seksual",
+stem:`Wanita 35 tahun dengan massa multipel seperti kutil di vulva. Pemeriksaan mikroskopis lesi: penebalan epitel vulva dengan sel-sel koilosit. Apa diagnosisnya?`,
+opts:[["a","Vulvitis dengan infeksi HSV tipe 2"],["b","<i>Paget disease of the vulva</i>"],["c","Bartolinitis"],["d","<i>Vulvar intraepithelial neoplasia</i>"],["e","Kondiloma dengan infeksi HPV"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>Lesi multipel seperti kutil dengan epitel menebal dan koilosit (sel skuamosa dengan halo perinuklear akibat efek sitopatik HPV) adalah kondiloma akuminata. Beckmann menyebut kondiloma akuminata sebagai pertumbuhan lunak seperti daging akibat HPV, umumnya tipe risiko rendah 6 dan 11.</p>`,
+calc:"",
+others:{a:"Infeksi HSV memberi vesikel dan ulkus nyeri dengan sel raksasa berinti banyak, bukan massa seperti kutil.",b:"Penyakit Paget vulva tampil sebagai plak eritematosa seperti eksem dengan sel Paget.",c:"Bartolinitis adalah radang kelenjar Bartholin, bukan lesi seperti kutil.",d:"VIN ditandai atipia (displasia) epitel; stem hanya menyebut koilosit tanpa atipia."},
+refs:[BL(29,"Sexually Transmitted Infections","636 (Condyloma Acuminata)"),WEB("CDC","STI Treatment Guidelines 2021: Anogenital Warts.","https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm")]
+},
+{
+n:33, topic:"Ginekologi · Tumor ovarium (patologi)",
+stem:`Wanita 30 tahun dengan massa kistik 15 cm pada ovarium kiri. Mikroskopis: kista dibatasi epitel skuamosa dengan apendiks kulit, jaringan lemak, tulang rawan, dan jaringan usus. Apa diagnosisnya?`,
+opts:[["a","Kista epidermoid"],["b","Kista dermoid"],["c","Kistadenoma musinosum"],["d","Kistadenoma serosum"],["e","Polikistik ovarium"]],
+key:"b", src:"b", status:"ok", note:"",
+why:`<p>Jaringan dari ketiga lapisan germinal (ektoderm: kulit dan apendiksnya; mesoderm: lemak dan tulang rawan; endoderm: epitel usus) dalam satu kista adalah teratoma kistik matur atau kista dermoid. Beckmann menyebutnya tumor ovarium tersering pada semua usia, dengan median usia 30 tahun, dan unsur tersering berasal dari ektoderm.</p>`,
+calc:"",
+others:{a:"Kista epidermoid hanya dilapisi epitel skuamosa tanpa apendiks kulit dan jaringan lain.",c:"Kistadenoma musinosum dilapisi epitel kolumnar penghasil musin.",d:"Kistadenoma serosum dilapisi epitel mirip tuba (bersilia) berisi cairan jernih.",e:"Ovarium polikistik berupa banyak folikel kecil, bukan teratoma."},
+refs:[BL(50,"Ovarian and Adnexal Disease","1014–1015 (benign cystic teratoma)")]
+},
+{
+n:34, topic:"Ginekologi · AUB (PALM-COEIN)",
+stem:`Wanita 30 tahun dengan keluhan menometroragia. USG: massa padat intramural, berbatas tegas, diameter 15 cm. Mikroskopis: tumor mesenkimal yang terdiri atas sel leiomiosit (otot polos). Apa diagnosisnya?`,
+opts:[["a","Fibroma"],["b","Leiomioma"],["c","Adenomiosis"],["d","Nodul stroma endometrium"],["e","Polip endometrium"]],
+key:"b", src:"b", status:"ok", note:"",
+why:`<p>Tumor intramural berbatas tegas yang tersusun atas sel otot polos adalah leiomioma (mioma uteri), tumor jinak otot polos dari miometrium. Mioma intramural dan submukosa sering menyebabkan perdarahan haid banyak (AUB-L).</p>`,
+calc:"",
+others:{a:"Fibroma tersusun atas fibroblas dan umumnya berasal dari ovarium.",c:"Adenomiosis adalah kelenjar dan stroma endometrium di dalam miometrium, batasnya tidak tegas.",d:"Nodul stroma endometrium tersusun atas sel stroma endometrium, bukan otot polos.",e:"Polip endometrium berada di dalam kavum dan tersusun atas jaringan endometrium."},
+refs:[PPK("PPK Mioma Uteri","6 (definisi)"),SY(16,"Gynaecological disorders","246")]
+},
+{
+n:35, topic:"Obstetri · Anemia dalam kehamilan",
+stem:`G1P0A0 20 tahun hamil 26 minggu mengeluh sering pusing dan lemah. Riwayat hiperemesis gravidarum pada usia kehamilan 10 minggu. TD 100/60 mmHg, konjungtiva anemis, Hb 9,5 g/dL. Morfologi darah tepi: normositer normokromik. Apa diagnosisnya?`,
+opts:[["a","Anemia dimorfis"],["b","Anemia megaloblastik"],["c","Anemia defisiensi besi"],["d","Anemia hipoplastik"],["e","Anemia hemolitik"]],
+key:"a", src:"d", status:"dikoreksi",
+note:`Kunci file (hipoplastik) mungkin berasal dari buku ajar Indonesia lama yang menggambarkan anemia hipoplastik dengan darah tepi normositer normokrom. Buku itu (Sarwono) tidak ada di folder, jadi tidak bisa saya cek. Namun anemia hipoplastik/aplastik disertai penurunan sel darah lain dan sumsum hiposeluler, serta tidak diobati dengan besi dan folat, padahal kunci soal 36 adalah besi + asam folat. Keyakinan: sedang.`,
+why:`<p>Riwayat hiperemesis memberi petunjuk defisiensi nutrisi ganda, yaitu besi dan folat sekaligus. Campuran sel mikrositik (kurang besi) dan makrositik (kurang folat) membuat indeks rata-rata tampak normositer normokrom; pola campuran ini disebut anemia dimorfis. Studi pada ibu hamil di Sudan menemukan pola dimorfik sebagai pola tersering dan berkaitan dengan kadar besi dan folat yang rendah.</p><p>Anemia aplastik/hipoplastik menurut Williams dan Obstetri Patologi adalah kelainan berat dengan pansitopenia dan sumsum tulang hiposeluler; tidak ada data trombositopenia atau leukopenia di sini.</p>`,
+calc:`Batas anemia: Hb &lt;11 g/dL pada trimester I dan III, &lt;10,5 g/dL pada trimester II (Williams). Usia 26 minggu = trimester II; Hb 9,5 &lt; 10,5 → anemia.`,
+others:{b:"Anemia megaloblastik murni bersifat makrositik, bukan normositer.",c:"Anemia defisiensi besi murni bersifat mikrositik hipokrom.",d:"Hipoplastik/aplastik disertai pansitopenia dan sumsum hiposeluler; tidak ada datanya, dan terapinya bukan besi-folat (lihat catatan).",e:"Anemia hemolitik disertai tanda hemolisis (ikterus, retikulositosis, LDH tinggi) yang tidak disebut."},
+refs:[W(59,"Hematological Disorders","1048 (batas anemia), 1050 (megaloblastik), 1052 (aplastik dan hipoplastik)"),OP(12,"Anemia dan Kelainan Darah","342 dan 349 (anemia aplastik)"),WEB("AJLM 2019","Abusharib AB. Morphological patterns of anaemia among pregnant women from Sudan. Afr J Lab Med 2019;8(1):a743.","https://doi.org/10.4102/ajlm.v8i1.743")]
+},
+{
+n:36, topic:"Obstetri · Anemia dalam kehamilan",
+stem:`(Lanjutan soal 35) Apa terapi yang tepat?`,
+opts:[["a","Preparat besi dan asam folat per oral"],["b","Transfusi darah"],["c","Hanya preparat besi"],["d","Hanya asam folat"],["e","Preparat besi dan asam askorbat"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Defisiensi ganda besi dan folat diobati dengan keduanya per oral, ditambah perbaikan diet. Williams menyebut anemia defisiensi besi diobati dengan garam besi sederhana sekitar 200 mg besi elemental per hari; Obstetri Patologi menyebut asam folat 1 mg per hari sudah memberi respons hematologi yang baik pada anemia megaloblastik.</p>`,
+calc:`Terapi besi: ±200 mg besi elemental/hari per oral, dilanjutkan minimal 3 bulan setelah anemia teratasi (Obstetri Patologi). Asam folat 1 mg/hari. Pembanding profilaksis rutin (WHO, dikutip Williams): 30–60 mg besi elemental + 400 µg asam folat per hari.`,
+others:{b:"Hb 9,5 g/dL dengan hemodinamik stabil tidak memerlukan transfusi; Williams bahkan tidak mentransfusi pasien stabil dengan Hb sekitar 7 g/dL.",c:"Besi saja tidak mengoreksi defisiensi folat.",d:"Folat saja tidak mengoreksi defisiensi besi.",e:"Vitamin C membantu penyerapan besi tetapi tidak mengoreksi defisiensi folat."},
+refs:[W(59,"Hematological Disorders","1049–1050"),OP(12,"Anemia dan Kelainan Darah","345–347")]
+},
+{
+n:37, topic:"Ginekologi · Endometriosis",
+stem:`Wanita 30 tahun dengan massa kistik di ovarium kanan. Makroskopis: kista unilokular berisi massa kehitaman. Mikroskopis: kista dibatasi sel epitel kubik dengan banyak eritrofag. Apa diagnosisnya?`,
+opts:[["a","Kista folikel"],["b","Kista inklusi"],["c","Kista lutein"],["d","Kista endometriosis eksterna"],["e","Kista dermoid"]],
+key:"d", src:"d", status:"ok", note:"",
+why:`<p>Kista berisi darah lama berwarna coklat kehitaman ("kista coklat") dengan makrofag pemakan eritrosit/hemosiderin adalah endometrioma, yaitu endometriosis di luar uterus (eksterna). Beckmann menggambarkan kista berisi cairan merah tua atau coklat kaya hemosiderin sebagai <i>chocolate cyst</i>.</p>`,
+calc:"",
+others:{a:"Kista folikel berisi cairan jernih dan dilapisi sel granulosa.",b:"Kista inklusi kecil, berisi cairan jernih, dilapisi epitel permukaan ovarium.",c:"Kista teka lutein biasanya bilateral dan multipel, terkait hCG tinggi (mola, kehamilan ganda).",e:"Dermoid berisi rambut, sebum, dan jaringan tiga lapisan germinal."},
+refs:[BL(31,"Endometriosis","675")]
+},
+{
+n:38, topic:"Ginekologi · Infeksi genital",
+stem:`Perempuan 20 tahun dengan keputihan cukup banyak, putih seperti keju, agak cair, berbau asam, disertai gatal pada kemaluan. Pemeriksaan ginekologi: <i>cottage cheese</i>, eritema dan edema vulva. Pewarnaan Gram: sel ragi bertunas. Apa diagnosisnya?`,
+opts:[["a","Kandidiasis vulvovaginal"],["b","Infeksi genital nonspesifik"],["c","Gonore"],["d","Vaginosis bakterial"],["e","Trikomoniasis"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Duh putih kental seperti keju, gatal, eritema dan edema vulva, serta ragi bertunas pada pewarnaan Gram adalah kandidiasis vulvovaginal. Berek menekankan diagnosis ditegakkan bila elemen jamur terlihat pada mikroskopi atau kultur positif.</p>`,
+calc:"",
+others:{b:"Infeksi nonspesifik tidak menunjukkan ragi bertunas.",c:"Gonore memberi duh mukopurulen dari serviks dengan diplokokus Gram negatif intrasel.",d:"Vaginosis bakterial memberi duh abu-abu homogen berbau amis dengan <i>clue cells</i>, tanpa radang vulva.",e:"Trikomoniasis memberi duh kuning kehijauan berbusa dengan protozoa berflagel."},
+refs:[BK(15,"Genitourinary Infections and Sexually Transmitted Diseases","595")]
+},
+{
+n:39, topic:"Ginekologi · Infeksi genital",
+stem:`(Lanjutan soal 38) Apa terapi yang tepat?`,
+opts:[["a","Nistatin 1.000 U per hari"],["b","Flukonazol 150 mg, 2 dosis selang 72 jam"],["c","Klotrimazol krim 1% 5 g tiap malam selama 4 minggu"],["d","Amfoterisin B 10 mg tablet vagina dosis tunggal"],["e","Amoksisilin 3×250 mg selama 5 hari"]],
+key:"b", src:"c", status:"dikoreksi",
+note:`Eritema dan edema vulva menunjukkan gejala berat, sehingga kasus ini tergolong kandidiasis terkomplikasi. Bila penilai menganggapnya ringan-sedang, flukonazol 150 mg dosis tunggal atau klotrimazol 1% 7–14 hari sudah cukup, tetapi regimen klotrimazol 4 minggu (kunci file) tetap bukan regimen baku. Keyakinan: sedang-tinggi.`,
+why:`<p>CDC 2021 mendefinisikan VVC berat sebagai eritema vulva luas, edema, ekskoriasi, dan fisura, dengan terapi azol topikal 7–14 hari atau flukonazol 150 mg dua dosis berurutan (dosis kedua 72 jam setelah dosis pertama). Berek juga menyebut kandidiasis terkomplikasi mendapat manfaat dari dosis flukonazol tambahan 72 jam kemudian.</p><p>Opsi b persis sesuai regimen itu. Pasien tidak hamil, sehingga flukonazol oral boleh dipakai.</p>`,
+calc:`Flukonazol 150 mg pada hari 1, lalu 150 mg lagi pada hari 4 (72 jam kemudian); total 300 mg.<br>Pembanding: klotrimazol 1% 5 g intravagina selama 7–14 hari (Berek, Tabel 15-2).`,
+others:{a:"Dosis nistatin baku adalah tablet vagina 100.000 U selama 14 hari, bukan 1.000 U; nistatin juga kurang efektif dibanding azol.",c:"Klotrimazol 1% dipakai 7–14 hari; empat minggu tidak sesuai regimen baku mana pun.",d:"Amfoterisin B tablet vagina dosis tunggal bukan regimen VVC baku.",e:"Amoksisilin adalah antibiotik yang tidak membunuh jamur dan justru dapat memicu kandidiasis."},
+refs:[BK(15,"Genitourinary Infections and Sexually Transmitted Diseases","595–597 (Tabel 15-1 dan 15-2)"),WEB("CDC","STI Treatment Guidelines 2021: Vulvovaginal Candidiasis (severe VVC).","https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm")]
+},
+{
+n:40, topic:"Ginekologi · Infeksi genital",
+stem:`G1P0 25 tahun hamil 10 minggu dengan keluar cairan vagina kuning kehijauan, berbusa, berbau tidak enak, sedikit gatal. Pemeriksaan: labium eritematosa, edema, dan nyeri. Sediaan basah: parasit berbentuk ovoid. Apa diagnosisnya?`,
+opts:[["a","Klamidiasis"],["b","Kandidiasis vulvovaginal"],["c","Servisitis gonore"],["d","Vaginosis bakterial"],["e","Trikomoniasis vaginalis"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>Duh kuning kehijauan berbusa dan berbau dengan radang vulva, serta parasit ovoid (berflagel, bergerak) pada sediaan basah, adalah trikomoniasis. Berek menyebut trikomoniasis pada kehamilan berkaitan dengan ketuban pecah dini dan persalinan preterm, dan pasangan seksual harus diobati.</p>`,
+calc:"",
+others:{a:"Klamidia sering tanpa gejala atau memberi servisitis mukopurulen; tidak terlihat sebagai parasit pada sediaan basah.",b:"Kandidiasis memberi duh putih seperti keju dengan ragi atau pseudohifa.",c:"Gonore memberi duh mukopurulen dari serviks dengan diplokokus Gram negatif.",d:"Vaginosis bakterial memberi duh abu-abu homogen dengan <i>clue cells</i>, tanpa radang vulva."},
+refs:[BK(15,"Genitourinary Infections and Sexually Transmitted Diseases","593")]
+},
+{
+n:41, topic:"Obstetri · Nifas dan laktasi",
+stem:`P2A0 3 minggu pascapersalinan datang dengan nyeri payudara kanan disertai panas dingin dan demam. Ada retak/luka pada areola sehingga pasien berhenti menyusui. Tidak ada benjolan maupun tanda keganasan. Apa diagnosisnya?`,
+opts:[["a","Galaktokel"],["b","Mastitis"],["c","Pembendungan air susu"],["d","<i>Cracked nipple</i>"],["e","<i>Inverted nipple</i>"]],
+key:"b", src:"b", status:"ok", note:"",
+why:`<p>Payudara unilateral nyeri dengan demam dan menggigil pada minggu ke-3 pascasalin, dengan puting lecet sebagai pintu masuk kuman, adalah mastitis. Buku Saku Kemenkes menyebut mastitis paling sering pada minggu ke-3 dan ke-4 dengan puting lecet sebagai faktor predisposisi; Williams mencatat gejalanya jarang muncul sebelum akhir minggu pertama.</p><p>Tidak adanya massa berfluktuasi membuat abses kurang mungkin.</p>`,
+calc:"",
+others:{a:"Galaktokel adalah kista berisi ASI, berupa massa tanpa demam.",c:"Bendungan ASI terjadi hari ke-3 sampai ke-5, biasanya bilateral, tanpa demam tinggi.",d:"Puting retak adalah faktor risiko yang ada pada pasien, tetapi tidak menjelaskan demam dan radang payudara.",e:"Puting terbenam adalah kelainan anatomi, tidak menimbulkan demam."},
+refs:[BS("6.5","Mastitis","226"),W(37,"Puerperal Infection","659 (Breast Infections)")]
+},
+{
+n:42, topic:"Obstetri · Nifas dan laktasi",
+stem:`(Lanjutan soal 41) Apa pengobatan yang sesuai?`,
+opts:[["a","Terapi antimikroba 10–14 hari"],["b","Teruskan pemberian ASI"],["c","Terapi antimikroba intravena"],["d","Dietilstilbestrol per oral"],["e","Estradiol valerat 10 mg"]],
+key:"a", src:"a", status:"verifikasi",
+note:`Opsi b (teruskan pemberian ASI) juga benar dan merupakan bagian penting tatalaksana menurut Buku Saku Kemenkes dan Williams. Kunci a dipilih karena pertanyaan meminta "pengobatan" (terapi kausal). Ini cacat penulisan soal; kemungkinan penguji menerima a.`,
+why:`<p>Buku Saku Kemenkes: kloksasilin 500 mg per oral tiap 6 jam selama 10–14 hari, atau eritromisin 250 mg 3 kali sehari selama 10–14 hari; ibu didorong tetap menyusui, dimulai dari payudara yang sehat; kompres dingin dan parasetamol. Williams memakai dikloksasilin 500 mg 4 kali sehari sebagai terapi empiris dan mengutip data bahwa abses justru terjadi pada ibu yang berhenti menyusui.</p>`,
+calc:`Kloksasilin 500 mg × 4 kali/hari = 2 g/hari selama 10–14 hari.<br>Eritromisin 250 mg × 3 kali/hari selama 10–14 hari.<br>Parasetamol 3 × 500 mg per oral.`,
+others:{b:"Benar sebagai bagian tatalaksana, tetapi bukan obat yang mengatasi infeksi (lihat catatan status).",c:"Antimikroba intravena untuk kasus berat, abses, atau sepsis; pasien ini dapat diobati per oral.",d:"Dietilstilbestrol pernah dipakai menekan laktasi dan tidak dipakai lagi; menghentikan laktasi tidak dianjurkan.",e:"Estradiol valerat tidak berperan dalam terapi mastitis."},
+refs:[BS("6.5","Mastitis","226"),W(37,"Puerperal Infection","660 (Management)")]
+},
+{
+n:43, topic:"Obstetri · Anemia dalam kehamilan",
+stem:`G1P0A0 25 tahun hamil 2,5 bulan sering lelah. Laboratorium: Hb &lt;11 g/dL, Ht 33%, apusan darah tepi eritrosit makrositik normokrom, MCH dan MCHC normal. Pemeriksaan fisik: glositis dan kulit kasar. Apa terapinya?`,
+opts:[["a","Asam folat 1–5 mg/hari per oral"],["b","Tablet besi 80 mg/hari selama 6 bulan"],["c","Vitamin B12 2–3 tablet/hari"],["d","Transfusi darah profilaksis"]],
+key:"a", src:"a", status:"ok",
+note:`Dosis di sumber berbeda: Obstetri Patologi menyebut 1 mg/hari sudah cukup, Williams 5–15 mg/hari bersama besi. Opsi a tetap paling sesuai.`,
+why:`<p>Anemia makrositik dengan glositis pada kehamilan hampir selalu disebabkan defisiensi asam folat (anemia megaloblastik). Williams dan Obstetri Patologi sama-sama menyebut defisiensi folat sebagai penyebab hampir semua anemia megaloblastik dalam kehamilan, sedangkan anemia pernisiosa (B12) jarang karena umumnya muncul setelah usia 40 tahun.</p><p>Terapi mencakup asam folat oral, makanan bergizi, dan zat besi.</p>`,
+calc:"",
+others:{b:"Besi saja tidak mengatasi anemia makrositik karena defisiensi folat.",c:"Defisiensi B12 jarang pada usia ini dan tidak ada tanda neurologis; dosis \"2–3 tablet\" juga tidak jelas.",d:"Tidak ada indikasi transfusi; anemia ringan-sedang ini responsif terhadap folat."},
+refs:[OP(12,"Anemia dan Kelainan Darah","346–347"),W(59,"Hematological Disorders","1050 (Megaloblastic Anemia)")]
+},
+{
+n:44, topic:"Obstetri · Obat dalam kehamilan",
+stem:`Ibu hamil 30 minggu didiagnosis akne vulgaris. Obat berikut yang tidak boleh diberikan karena bersifat teratogenik adalah…`,
+opts:[["a","Tretinoin topikal"],["b","Benzoil peroksida"],["c","Klindamisin"],["d","Eritromisin"],["e","Isotretinoin"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>Isotretinoin (asam 13-cis-retinoat), isomer vitamin A untuk akne nodular berat, adalah teratogen kuat. Williams mencatat paparan trimester pertama berkaitan dengan angka keguguran tinggi dan hingga sepertiga bayi mengalami malformasi; di AS penggunaannya diatur program iPLEDGE.</p>`,
+calc:"",
+others:{a:"Bentuk topikal dengan paparan sistemik kecil; bukan teratogen yang dimaksud soal.",b:"Topikal dan dianggap aman untuk akne pada kehamilan.",c:"Antibiotik yang dapat dipakai pada kehamilan.",d:"Antibiotik makrolida yang dapat dipakai pada kehamilan."},
+refs:[W(8,"Teratology, Teratogens, and Fetotoxic Agents","155 (Isotretinoin)")]
+},
+{
+n:45, topic:"Onkologi ginekologi · Perdarahan pascamenopause",
+stem:`P7A2 72 tahun, menopause 20 tahun yang lalu, keluar darah dari jalan lahir sejak 3 bulan, merah terang seperti air cucian daging. Pemeriksaan ginekologi: serviks erosi. Sondase uterus 8 cm. Apa diagnosisnya?`,
+opts:[["a","Karsinoma serviks"],["b","Koriokarsinoma"],["c","Karsinoma endometrium"],["d","Karsinoma ovarium"],["e","Mioma uteri"]],
+key:"a", src:"a", status:"ok",
+note:`Perdarahan pascamenopause secara umum lebih sering disebabkan atrofi dan karsinoma endometrium (Berek, Tabel 10-13). Kunci serviks didukung multiparitas tinggi, serviks erosi pada usia 72 tahun, dan duh "seperti air cucian daging" yang khas di buku ajar Indonesia. Tetap lakukan biopsi serviks dan evaluasi endometrium.`,
+why:`<p>Berek menyebut perdarahan pervaginam sebagai gejala tersering karsinoma serviks, baik pascasenggama, tidak teratur, maupun pascamenopause, dan stadium lanjut dapat disertai duh berbau. Paritas tinggi dan lesi tampak di serviks mengarahkan ke serviks. Sondase 8 cm pada rahim pascamenopause yang semestinya kecil dapat terjadi bila tumor menyumbat kanalis sehingga terbentuk hematometra atau piometra.</p>`,
+calc:"",
+others:{b:"Koriokarsinoma terjadi setelah suatu kehamilan atau mola dengan hCG tinggi; tidak mungkin 20 tahun setelah menopause tanpa kehamilan.",c:"Diagnosis banding utama (lihat catatan); faktor risiko klasiknya nuliparitas dan paparan estrogen, sedangkan temuan di serviks mengarah ke serviks.",d:"Karsinoma ovarium umumnya tampil sebagai massa adneksa dan asites, jarang dengan perdarahan.",e:"Mioma mengecil setelah menopause dan jarang menjadi penyebab perdarahan baru."},
+refs:[BK(10,"Adult Gynecology: Reproductive Years","369 (Tabel 10-13 penyebab perdarahan pascamenopause)"),BK(38,"Cervical and Vaginal Cancer","1809 (gejala)")]
+},
+{
+n:46, topic:"Obstetri · Penyakit trofoblas gestasional",
+stem:`G1P0A0 25 tahun, usia kehamilan 4 minggu (sesuai file), mengalami perdarahan pervaginam dan pembesaran uterus melebihi normal. USG: gambaran badai salju. Apa diagnosisnya?`,
+opts:[["a","Hamil kembar"],["b","Mola hidatidosa"],["c","Abortus iminens"],["d","Abortus komplit"],["e","KET"]],
+key:"b", src:"b", status:"ok",
+note:`"4 minggu" kemungkinan salah ketik; pembesaran uterus dan gambaran badai salju tidak lazim sedini itu. Jawaban tidak berubah.`,
+why:`<p>Gambaran USG badai salju (<i>snowstorm</i>), yaitu massa ekogenik dengan banyak rongga kistik kecil tanpa janin, disertai perdarahan dan uterus lebih besar dari usia kehamilan, adalah mola hidatidosa komplit.</p>`,
+calc:"",
+others:{a:"Kehamilan kembar terlihat sebagai dua kantung atau dua janin, bukan badai salju.",c:"Abortus iminens memperlihatkan kantung gestasi dan janin intrauterin normal.",d:"Pada abortus komplit uterus mengecil dan kavum kosong.",e:"Pada KET kavum uteri kosong dan massa berada di adneksa."},
+refs:[W(13,"Gestational Trophoblastic Disease","238 (gambaran snowstorm)"),OP(4,"Penyakit Trofoblas Gestasional","100")]
+},
+{
+n:47, topic:"Obstetri · Partograf dan persalinan lama",
+stem:`G4P2A1 hamil 38 minggu datang dengan kenceng-kenceng teratur. TD normal, janin tunggal, presentasi normal, DJJ normal, kontraksi uterus setiap 4 menit. Pemeriksaan dalam: pembukaan 4 cm, ketuban belum pecah, kepala masuk panggul. Empat jam kemudian hasil pemeriksaan masih sama. Apa diagnosisnya? (Sama dengan soal 62.)`,
+opts:[["a","Persalinan prematur"],["b","Persalinan posterm"],["c","Persalinan tidak maju"],["d","Persalinan imatur"],["e","Semua salah"]],
+key:"c", src:"c", status:"ok",
+note:`Jawaban ini mengikuti partograf WHO lama yang dipakai Kemenkes (fase aktif mulai 4 cm). Menurut ACOG/SMFM (dikutip Williams) fase aktif baru dimulai pada 6 cm, sehingga pasien ini masih fase laten dan 4 jam tanpa kemajuan belum dianggap macet. Untuk ujian nasional, gunakan acuan partograf.`,
+why:`<p>Buku Saku Kemenkes mendiagnosis distosia kala I fase aktif bila grafik pembukaan pada partograf berada di antara garis waspada dan garis bertindak, atau memotong garis bertindak. Dengan his sekitar tiap 4 menit (kurang dari 3 kali per 10 menit) dan tanpa kemajuan selama 4 jam, kasus ini termasuk persalinan tidak maju karena tenaga yang kurang.</p>`,
+calc:`Masuk pada pembukaan 4 cm (jam 0) di garis waspada. Garis bertindak sejajar 4 jam di sebelah kanannya. Jam ke-4 masih 4 cm → titik tepat di garis bertindak.<br>His tiap 4 menit ≈ 10 ÷ 4 = 2,5 kali per 10 menit (&lt;3 kali) → tidak adekuat.`,
+others:{a:"Usia 38 minggu sudah aterm.",b:"Posterm berarti ≥42 minggu.",d:"Istilah untuk persalinan jauh sebelum aterm; usia kehamilan di sini 38 minggu.",e:"Tidak tepat karena opsi c sesuai acuan partograf."},
+refs:[BS("4.17","Persalinan Lama","137 (diagnosis distosia fase aktif dengan partograf)"),W(23,"Abnormal Labor","436 (ambang fase aktif 6 cm)")]
+},
+{
+n:48, topic:"Obstetri · Partograf dan persalinan lama",
+stem:`(Lanjutan soal 47) Tindakan pada pasien tersebut adalah…`,
+opts:[["a","Diberikan tokolitik"],["b","Diberikan uterotonika untuk akselerasi persalinan"],["c","Akhiri dengan SC"],["d","Vakum ekstraksi untuk mempercepat persalinan"],["e","Tunggu sampai pembukaan lengkap"]],
+key:"b", src:"b", status:"ok", note:"",
+why:`<p>Masalahnya ada pada tenaga (his tidak adekuat), sedangkan janin dan jalan lahir normal dan kepala sudah masuk panggul. Buku Saku Kemenkes menganjurkan augmentasi dengan oksitosin dan/atau amniotomi bila ada gangguan <i>power</i>, setelah memastikan tidak ada masalah <i>passenger</i> atau <i>passage</i>. Obstetri Patologi menganjurkan amniotomi lebih dulu bila ketuban utuh, lalu oksitosin. Amniotomi tidak ada di opsi, jadi pilihan terbaik adalah uterotonika.</p>`,
+calc:`Oksitosin (Obstetri Patologi): 5 IU dalam 500 mL glukosa 5%, mulai 10 tetes/menit, naik 10 tetes/menit tiap 30 menit, maksimal 60 tetes/menit.`,
+others:{a:"Tokolitik menghentikan kontraksi, kebalikan dari yang dibutuhkan.",c:"Belum ada indikasi seksio; augmentasi belum dicoba.",d:"Vakum hanya boleh pada pembukaan lengkap.",e:"Menunggu membiarkan persalinan macet berlanjut."},
+refs:[BS("4.17","Persalinan Lama","138"),OP(22,"Patologi Kala I dan II","714")]
+},
+{
+n:49, topic:"Obstetri · Infeksi dalam kehamilan",
+stem:`A 26-year-old primigravida presents at 31 weeks' gestation with a vesicular rash. She is a schoolteacher and was exposed to a child with chickenpox in the first trimester; serology then showed she was non-immune, and VZV vaccine was not given because it is a live attenuated vaccine. She was exposed again and now has a 2-day history of vesicular rash. What are the implications of primary VZV infection for the mother or fetus?`,
+opts:[["a","Cardiac malformation"],["b","Abortus"],["c","Omphalocele"],["d","Siamese fetus"]],
+key:null, src:"c", status:"tidak",
+note:`Tidak ada opsi yang benar. Kemungkinan opsi asli (misalnya pneumonia varisela pada ibu) hilang saat soal disalin. Kunci file (omfalokel) tidak didukung sumber mana pun. Soal ini tidak dihitung dalam skor.`,
+why:`<p>Implikasi infeksi primer VZV pada kehamilan:</p><ul><li><b>Ibu:</b> pneumonia varisela, yang menurut Williams terjadi pada sekitar 2,5% gravida terinfeksi dan bisa berat. Ibu yang dirawat diberi asiklovir intravena.</li><li><b>Janin:</b> sindrom varisela kongenital bila infeksi terjadi pada paruh pertama kehamilan (minggu 8–20 menurut Obstetri Patologi): korioretinitis, mikroftalmia, atrofi korteks serebri, PJT, hidronefrosis, hipoplasia ekstremitas, dan lesi kulit sikatrikal. Pada 31 minggu risikonya sangat kecil.</li><li><b>Neonatus:</b> varisela neonatal bila ibu terinfeksi menjelang persalinan.</li></ul>`,
+calc:`Asiklovir IV (Williams): 10–15 mg/kgBB tiap 8 jam sampai bebas demam. Contoh BB 60 kg: 600–900 mg tiap 8 jam.`,
+others:{a:"Kelainan jantung tidak termasuk gambaran sindrom varisela kongenital.",b:"Abortus adalah istilah untuk usia &lt;20 minggu; pasien 31 minggu.",c:"Omfalokel tidak berkaitan dengan VZV.",d:"Kembar siam adalah kelainan pembelahan embrio, tidak berkaitan dengan infeksi."},
+refs:[W(67,"Infectious Diseases","1186 (Varicella-Zoster Virus)"),OP(17,"Infeksi dalam Kehamilan, Bagian 6 Varicella Zoster","542")]
+},
+{
+n:50, topic:"Onkologi ginekologi · Tumor ovarium",
+stem:`A 22-year-old nulliparous woman with menorrhagia has an endometrial biopsy showing cystic hyperplasia. A 7–8 cm adnexal mass is palpable; transvaginal ultrasound shows a complex mass with solid and cystic components. Which ovarian malignancy is associated with excess estrogen secretion that could cause menorrhagia and cystic hyperplasia?`,
+opts:[["a","<i>Granulosa cell tumor</i>"],["b","<i>Dysgerminoma</i>"],["c","<i>Clear cell carcinoma</i>"],["d","<i>Androblastoma</i>"],["e","<i>Brenner tumor</i>"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Tumor sel granulosa (tumor stroma korda seks) menghasilkan estrogen. Estrogen berlebih menyebabkan hiperplasia endometrium dan perdarahan abnormal; pada anak dapat memicu pubertas prekoks, dan pada pascamenopause perdarahan. Beckmann menyebut tumor sel granulosa-teka menghasilkan komponen estrogen dan memiliki potensi ganas.</p>`,
+calc:"",
+others:{b:"Disgerminoma adalah tumor sel germinal yang tidak menghasilkan estrogen (penandanya LDH).",c:"Karsinoma sel jernih adalah tumor epitel yang terkait endometriosis, bukan penghasil estrogen.",d:"Androblastoma (tumor Sertoli-Leydig) menghasilkan androgen sehingga menyebabkan virilisasi.",e:"Tumor Brenner adalah tumor epitel transisional yang umumnya jinak dan tidak fungsional."},
+refs:[BL(50,"Ovarian and Adnexal Disease","1016 (Benign Stromal Cell Neoplasms)")]
+},
+{
+n:51, topic:"Obstetri · Abortus",
+stem:`A 28-year-old G2P1A0 presents with vaginal bleeding. She has a normal 28-day cycle; the first day of her last menstrual period was January 30, 2009. The cervix remains … (kata hilang di file), and there is no tenderness over the tube or in the pouch of Douglas on pelvic examination. Diagnosis?`,
+opts:[["a","<i>Incomplete miscarriage</i>"],["b","<i>Complete miscarriage</i>"],["c","<i>Threatened miscarriage</i>"],["d","<i>Ectopic pregnancy</i>"],["e","<i>Carneous mole</i>"]],
+key:null, src:"b", status:"tidak",
+note:`Kata kunci stem hilang ("the cervix remains …"), tanggal pemeriksaan tidak ada sehingga usia kehamilan tidak bisa dihitung, dan tidak ada data jaringan keluar, ukuran uterus, atau USG. Tanpa data itu, abortus iminens dan komplit tidak bisa dibedakan. Kunci file (komplit) tidak bisa diverifikasi. Soal ini tidak dihitung dalam skor.`,
+why:`<p>Cara membedakan bila data lengkap:</p><ul><li><b>Iminens:</b> serviks tertutup, uterus sesuai usia kehamilan, janin hidup.</li><li><b>Komplit:</b> serviks tertutup, uterus lebih kecil, riwayat jaringan keluar lengkap, kavum kosong. Obstetri Patologi menegaskan abortus komplit hanya dapat dipastikan bila jaringan teridentifikasi dan USG sebelumnya pernah menunjukkan kehamilan intrauterin.</li><li><b>Inkomplit:</b> serviks terbuka dengan sisa jaringan.</li><li><b>Ektopik:</b> kurang mungkin karena tidak ada nyeri tekan adneksa dan kavum Douglas.</li><li><b>Mola karneosa:</b> abortus tertahan yang berisi bekuan darah.</li></ul>`,
+calc:"",
+others:{a:"Butuh serviks terbuka dengan sisa jaringan; data tidak ada.",b:"Butuh bukti jaringan keluar lengkap dan kavum kosong; data tidak ada.",c:"Butuh bukti janin hidup dan uterus sesuai usia; data tidak ada.",d:"Kurang mungkin tanpa nyeri adneksa dan kavum Douglas.",e:"Butuh bukti abortus tertahan; data tidak ada."},
+refs:[OP(1,"Abortus","9 (abortus iminens) dan 13 (abortus komplit)")]
+},
+{
+n:52, topic:"Obstetri · Perdarahan pascasalin",
+stem:`P2A2 20 tahun pascapersalinan, namun sejak 1 jam yang lalu plasenta belum lahir. Perdarahan banyak berwarna merah tua. Keadaan lemah, TD 90/50 mmHg, nadi 140×/menit, suhu 38°C, RR 24×/menit, berkeringat dingin, urin sedikit dan pekat. TFU setinggi pusat, kontraksi lemah. Hb 6 g/dL. Apa penanganan pertama?`,
+opts:[["a","Antibiotik adekuat"],["b","Tampon vagina"],["c","Plasenta manual"],["d","Tirah baring"],["e","Infus cairan"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>Pasien dalam syok hemoragik (hipotensi, nadi 140, keringat dingin, oliguria, Hb 6). Prioritas pertama adalah resusitasi: pasang dua jalur infus besar, berikan kristaloid, dan siapkan transfusi. Plasenta manual untuk retensio plasenta dilakukan setelah resusitasi dimulai, disertai antibiotik profilaksis.</p>`,
+calc:`Buku Saku Kemenkes, Tabel 4.7.1: sistolik &lt;90 mmHg dengan nadi &gt;120×/menit setara ±30% volume darah (±1.800 mL) dengan kristaloid pengganti 3.500–5.500 mL. Nadi sudah 140 sehingga kehilangan bisa lebih besar.<br>Antibiotik profilaksis retensio plasenta: ampisilin 2 g IV + metronidazol 500 mg IV dosis tunggal.`,
+others:{a:"Antibiotik diperlukan, tetapi bukan langkah pertama pada syok.",b:"Tampon vagina tidak menghentikan perdarahan dari tempat implantasi plasenta.",c:"Plasenta manual dilakukan setelah resusitasi berjalan.",d:"Tirah baring tidak mengatasi syok."},
+refs:[BS("4.7","Perdarahan Pascasalin","104 (Tabel 4.7.1) dan 107 (retensio plasenta)")]
+},
+{
+n:53, topic:"Urologi · Tumor prostat (di luar obsgyn)",
+stem:`Laki-laki 70 tahun dengan keluhan pinggang (boyok) pegal. Foto rontgen: fokus metastasis pada vertebra lumbal. Colok dubur: prostat membesar dan bernodul. Kadar PSA sangat tinggi. Apa diagnosisnya?`,
+opts:[["a","Adenokarsinoma prostat"],["b","Prostatitis akut"],["c","Prostatitis kronis"],["d","Hiperplasia kelenjar nodular"],["e","PIN derajat tinggi"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Prostat bernodul pada colok dubur, PSA sangat tinggi, dan metastasis tulang vertebra pada laki-laki usia lanjut adalah adenokarsinoma prostat. MSD Manual menyebut kanker prostat umumnya adenokarsinoma dan metastasisnya ke tulang bersifat osteoblastik, sering di panggul, iga, dan korpus vertebra.</p>`,
+calc:"",
+others:{b:"Prostatitis akut memberi demam dan prostat yang sangat nyeri tekan, tanpa metastasis.",c:"Prostatitis kronis memberi nyeri panggul berulang, tanpa metastasis.",d:"Hiperplasia prostat jinak membesar rata dan kenyal, tidak bermetastasis.",e:"PIN adalah lesi prakanker dan tidak bermetastasis."},
+refs:[WEB("MSD Manual","Prostate Cancer (Professional Version).","https://www.msdmanuals.com/professional/genitourinary-disorders/genitourinary-cancers/prostate-cancer")]
+},
+{
+n:54, topic:"Ginekologi · Amenore",
+stem:`P0A0 usia 15 tahun dengan nyeri perut yang dirasakan setiap bulan. Ciri seks sekunder normal. Belum pernah menstruasi. Diagnosis yang paling tepat?`,
+opts:[["a","Disgenesis ovarium"],["b","Hiperprolaktinemia"],["c","Himen imperforata"],["d","<i>Premature ovarian failure</i>"],["e","Sindrom Kallmann"]],
+key:"c", src:"c", status:"ok", note:"",
+why:`<p>Belum haid dengan ciri seks sekunder normal tetapi nyeri perut siklik menandakan haid sebenarnya terjadi namun darahnya tertahan (kriptomenore). Berek menyebut himen imperforata sebagai kelainan anatomi tunggal tersering pada pubertas yang menghalangi keluarnya darah haid. Pemeriksaan menemukan himen menonjol kebiruan (hematokolpos); terapinya himenotomi.</p>`,
+calc:"",
+others:{a:"Disgenesis ovarium (misalnya Turner) menyebabkan ciri seks sekunder tidak berkembang dan tanpa nyeri siklik.",b:"Hiperprolaktinemia menyebabkan amenore tanpa nyeri siklik, sering dengan galaktore.",d:"Insufisiensi ovarium menyebabkan hipoestrogen tanpa siklus nyeri.",e:"Kallmann: hipogonadisme hipogonadotropik dengan anosmia; pubertas tidak terjadi."},
+refs:[BK(8,"Puberty","280"),BK(34,"Amenorrhea","1524")]
+},
+{
+n:55, topic:"Obstetri · Kehamilan lewat waktu",
+stem:`G1P0A0 hamil 41 minggu. Janin tunggal presentasi kepala, DJJ 120×/menit, belum ada kontraksi maupun pembukaan serviks. Oligohidramnion (+), NST nonreaktif, TBJ 2.200 g. Apa tindakannya?`,
+opts:[["a","Kehamilan dilanjutkan sampai 42 minggu"],["b","SC"],["c","Induksi oksitosin"],["d","Induksi misoprostol"],["e","(opsi kosong di file)"]],
+key:"b", src:"b", status:"tidak",
+note:`Opsi e kosong di file. Selain itu, tanpa skor Bishop atau uji tambahan (profil biofisik, CST), sebagian klinisi akan menginduksi dengan pemantauan ketat. SC dipilih karena gabungan PJT berat, oligohidramnion, dan NST nonreaktif membuat janin kemungkinan tidak tahan persalinan.`,
+why:`<p>Pada 41 minggu dengan oligohidramnion, NST nonreaktif, dan TBJ jauh di bawah persentil 5, janin terancam dan kehamilan harus diakhiri. Serviks belum matang dan belum ada kontraksi; induksi memerlukan pematangan serviks yang lama dengan kontraksi yang dapat memperburuk janin yang sudah tertekan. Karena itu seksio sesarea adalah pilihan paling aman di antara opsi yang ada.</p><p>Buku Saku Kemenkes menganjurkan NST dan penilaian cairan amnion pada 41–42 minggu, serta tawaran induksi mulai 41 minggu bila kondisi janin baik.</p>`,
+calc:`Tabel Williams 47-1, usia 41 minggu: persentil 5 = 2.934 g, persentil 10 = 3.082 g. TBJ 2.200 g jauh di bawah persentil 5 → PJT berat.<br>NST nonreaktif: kurang dari 2 akselerasi dalam 20 menit.`,
+others:{a:"Melanjutkan kehamilan berbahaya dengan oligohidramnion dan NST nonreaktif.",c:"Serviks belum matang; oksitosin tanpa pematangan cenderung gagal dan membebani janin.",d:"Misoprostol mematangkan serviks tetapi berisiko kontraksi berlebihan pada janin yang sudah tertekan.",e:"Opsi ini kosong di file sumber."},
+refs:[BS("4.12","Kehamilan Lewat Waktu","126–127"),OP(21,"Kehamilan Lewat Waktu","699–701"),W(47,"Fetal-Growth Disorders","824 (Tabel 47-1)")]
+},
+{
+n:56, topic:"Obstetri · Kesejahteraan janin",
+stem:`(Awal stem hilang di file) … kepala turun di bidang Hodge III. Taksiran berat janin 2.500 g. Apa diagnosisnya?`,
+opts:[["a","IUGR"],["b","Kecil masa kehamilan"],["c","Janin tumbuh lambat"],["d","KPD"],["e","<i>Fetal distress</i>"]],
+key:null, src:"e", status:"tidak",
+note:`Awal stem hilang: usia kehamilan, hasil NST, dan data lain tidak ada. TBJ 2.500 g tidak bisa dinilai tanpa usia kehamilan. Bila soal ini kembaran soal 19, jawabannya mengikuti soal 19 (gawat janin), tetapi itu hanya dugaan. Soal ini tidak dihitung dalam skor.`,
+why:`<p>Penilaian berat janin selalu memerlukan usia kehamilan. Sebagai contoh, TBJ 2.500 g berada di atas persentil 10 pada 36 minggu, tetapi di bawah persentil 10 pada 38 minggu. Diagnosis gawat janin memerlukan data DJJ atau NST yang tidak ada di stem.</p>`,
+calc:`Tabel Williams 47-1: persentil 10 pada 36 minggu = 2.270 g; pada 37 minggu = 2.500 g; pada 38 minggu = 2.706 g.`,
+others:{a:"Tergantung usia kehamilan yang tidak diketahui.",b:"Tergantung usia kehamilan yang tidak diketahui.",c:"Tergantung usia kehamilan yang tidak diketahui.",d:"Tidak ada data ketuban.",e:"Tidak ada data DJJ atau NST di bagian stem yang tersisa."},
+refs:[W(47,"Fetal-Growth Disorders","824 (Tabel 47-1)")]
+},
+{
+n:57, topic:"Obstetri · Infeksi TORCH",
+stem:`(Awal stem terpotong) … usia kehamilan 6 minggu memeriksakan titer antibodi TORCH di laboratorium klinik. Hasil: IgM toksoplasma (+), IgG toksoplasma (–). Interpretasinya?`,
+opts:[["a","Infeksi akut"],["b","Reinfeksi"],["c","Infeksi kronis"],["d","Tidak terinfeksi"],["e","Infeksi subakut"]],
+key:"a", src:"a", status:"ok",
+note:`Awal stem terpotong tetapi tidak memengaruhi jawaban. IgM tunggal bisa positif palsu, sehingga harus dikonfirmasi.`,
+why:`<p>Obstetri Patologi menjelaskan IgM spesifik toksoplasma muncul dalam satu minggu setelah infeksi, sedangkan IgG menyusul sekitar dua minggu kemudian. IgM positif dengan IgG negatif berarti infeksi akut yang sangat dini, sebelum IgG terbentuk, atau IgM positif palsu. Karena diagnosis tidak bisa ditegakkan hanya dari IgM, pemeriksaan diulang 2–3 minggu kemudian untuk melihat serokonversi IgG; terapi tidak perlu menunggu konfirmasi.</p>`,
+calc:"",
+others:{b:"Reinfeksi sangat jarang dan memerlukan IgG positif sebelumnya.",c:"Infeksi lampau atau kronis berpola IgG positif dengan IgM negatif.",d:"Tidak terinfeksi berpola IgM dan IgG keduanya negatif.",e:"Bukan kategori interpretasi serologi yang baku."},
+refs:[OP(17,"Infeksi dalam Kehamilan, Bagian 1 Toksoplasmosis","472–473 (diagnosis serologi)")]
+},
+{
+n:58, topic:"Obstetri · Infeksi TORCH",
+stem:`(Lanjutan soal 57) Dua bulan kemudian, setelah terapi, diperiksa ulang dengan hasil IgM toksoplasma (+) dan IgG toksoplasma (+). Interpretasinya?`,
+opts:[["a","Mungkin infeksi baru"],["b","Mungkin infeksi kronis"],["c","Mungkin reinfeksi"],["d","Mungkin subakut"],["e","Mungkin infeksi laten"]],
+key:"a", src:"b", status:"dikoreksi",
+note:`Kunci file (infeksi kronis) bertentangan dengan prinsip serokonversi. IgG yang berubah dari negatif menjadi positif membuktikan infeksi primer yang baru, didapat saat hamil. Pemeriksaan aviditas IgG tidak diperlukan karena serokonversi sudah terdokumentasi. Keyakinan: tinggi.`,
+why:`<p>Obstetri Patologi menyebut serokonversi (IgM dan IgG berubah dari negatif menjadi positif) selama kehamilan menunjukkan infeksi primer. IgM dapat bertahan berbulan-bulan sehingga masih positif setelah terapi. Pola ini mengonfirmasi bahwa IgM pada soal 57 bukan positif palsu, dan ibu memerlukan evaluasi infeksi janin (USG, pertimbangkan amniosentesis).</p>`,
+calc:"",
+others:{b:"Infeksi kronis atau lampau berpola IgG positif dengan IgM negatif, dan IgG sudah positif sejak awal.",c:"Reinfeksi memerlukan IgG positif sebelum episode ini; di sini IgG awalnya negatif.",d:"Bukan kategori interpretasi serologi yang baku.",e:"Infeksi laten adalah infeksi lama dengan IgG positif saja."},
+refs:[OP(17,"Infeksi dalam Kehamilan, Bagian 1 Toksoplasmosis","472–473")]
+},
+{
+n:59, topic:"Obstetri · Kehamilan ektopik",
+stem:`Ibu 30 tahun P2A2, akseptor AKDR sejak 3 tahun. Delapan bulan terakhir mengeluh nyeri perut bawah, leukore, dan menometroragia; AKDR lalu dicabut karena ingin punya anak. Sekarang terlambat haid 2 minggu disertai perdarahan pervaginam dan keluar sedikit jaringan. Keadaan umum lemah, nyeri perut hebat, tanda cairan bebas tidak jelas. TD tidak tercatat, nadi 140×/menit, suhu 36,8°C, RR 28×/menit. Pemeriksaan dalam: fluksus, uterus sukar dievaluasi, kavum Douglas menonjol dan nyeri. Apa diagnosisnya?`,
+opts:[["a","Abortus iminens"],["b","Abortus insipiens + PID"],["c","Abses ovarium yang pecah"],["d","KET"],["e","PID kronis yang kambuh"]],
+key:"d", src:"c", status:"dikoreksi",
+note:`Kunci file (abses ovarium pecah) kurang cocok karena pasien tidak demam (36,8°C) dan ada terlambat haid. Konfirmasi tetap memerlukan hCG yang tidak disebut di stem. Keyakinan: sedang-tinggi.`,
+why:`<p>Terlambat haid, perdarahan dengan sedikit jaringan (bisa berupa desidua), nyeri perut hebat, syok (nadi 140, napas cepat) tanpa demam, dan kavum Douglas yang menonjol dan nyeri adalah gambaran KET dengan hemoperitoneum. Riwayat infeksi panggul selama memakai AKDR adalah faktor risiko utama karena merusak tuba.</p><p>Williams menyebut infeksi tuba sebelumnya dan kegagalan AKDR sebagai faktor risiko kehamilan ektopik; Obstetri Patologi (Tabel 3.1) mencantumkan IUD dan infeksi genital sebelumnya.</p>`,
+calc:"",
+others:{a:"Abortus iminens tidak menimbulkan syok dan kavum Douglas menonjol.",b:"Tidak menjelaskan kavum Douglas menonjol dan syok tanpa demam.",c:"Abses tubo-ovarium yang pecah biasanya demam tinggi dengan tanda sepsis; suhu normal dan terlambat haid lebih cocok KET.",e:"PID kronis kambuh tidak menimbulkan syok hemoragik dan terlambat haid."},
+refs:[W(12,"Ectopic Pregnancy","221 (risiko dan manifestasi klinis)"),OP(3,"Kehamilan Ektopik","84–85 (Tabel 3.1, tanda dan gejala)")]
+},
+{
+n:60, topic:"Obstetri · Kehamilan ektopik",
+stem:`(Lanjutan soal 59) Apa faktor predisposisi yang paling tepat?`,
+opts:[["a","Multiparitas"],["b","Umur 30 tahun"],["c","Ekstraksi AKDR"],["d","Pernah akseptor KB (AKDR)"],["e","Terlambat haid"]],
+key:"d", src:"d", status:"ok",
+note:`Jawaban paling tepat sebenarnya "riwayat infeksi panggul (PID)", yang tidak tersedia di opsi. Opsi d dipilih karena PID pasien terjadi selama pemakaian AKDR.`,
+why:`<p>Faktor risiko KET adalah kerusakan tuba, terutama akibat infeksi panggul sebelumnya. Pada pasien ini PID terjadi selama memakai AKDR, sehingga opsi "pernah akseptor KB (AKDR)" paling mewakili. Obstetri Patologi (Tabel 3.1) mencantumkan IUD dan infeksi genital sebelumnya sebagai faktor risiko.</p>`,
+calc:"",
+others:{a:"Multiparitas bukan faktor risiko utama kehamilan ektopik.",b:"Risiko baru meningkat bermakna pada usia di atas 40 tahun (Obstetri Patologi).",c:"Pencabutan AKDR sendiri tidak merusak tuba.",e:"Terlambat haid adalah gejala, bukan faktor predisposisi."},
+refs:[OP(3,"Kehamilan Ektopik","83–84"),W(12,"Ectopic Pregnancy","221")]
+}
+];
+
+const BS_HEG = {k:"Kemenkes", t:"<i>Buku Saku Pelayanan Kesehatan Ibu di Fasilitas Kesehatan Dasar dan Rujukan</i>, ed. 1 (Kemenkes RI, 2013), Mual dan muntah / hiperemesis gravidarum, hlm. 82."};
+const WHO_ANC = {k:"WHO", t:"<i>WHO recommendations on antenatal care for a positive pregnancy experience</i> (2016), rekomendasi E.7: minimal 8 kontak; trimester III pada 30, 34, 36, 38, dan 40 minggu. File di folder OBSGYN."};
+const KEMENKES_ANC = {k:"Kemenkes", t:"<i>Pedoman Pelayanan Antenatal Terpadu</i> (Kemenkes RI, 2020): ANC minimal 6 kali (2 kali trimester I, 1 kali trimester II, 3 kali trimester III). File di folder OBSGYN."};
+const B3 = [
+{
+n:61, topic:"Obstetri · Preeklampsia",
+stem:`G4P3A0 hamil 30 minggu datang dengan nyeri ulu hati. TD 140/80 mmHg, janin tunggal presentasi kepala, DJJ normal, belum inpartu, TBJ 850 g. Lab: Hb dan leukosit normal, trombositopenia (+), fungsi ginjal dan hati normal, proteinuria +1. Diagnosis yang paling tepat?`,
+opts:[["a","Demam berdarah"],["b","Anemia hemolitik"],["c","Kehamilan normal"],["d","Preeklampsia ringan"],["e","Preeklampsia berat"]],
+key:"e", src:"d", status:"dikoreksi",
+note:`Trombositopenia dan nyeri ulu hati adalah gambaran berat menurut PNPK, sehingga diagnosisnya bukan preeklampsia ringan. "Trombositopenia (+)" diasumsikan &lt;100.000/µL sesuai definisi PNPK. Istilah "preeklampsia ringan" juga sudah diganti "preeklampsia tanpa gambaran berat". Keyakinan: tinggi.`,
+why:`<p>Hipertensi (sistolik 140 mmHg) dengan proteinuria setelah 20 minggu adalah preeklampsia. PNPK HDK 2026 menggolongkannya "dengan gambaran berat" bila ada salah satu tanda, antara lain trombosit &lt;100.000/µL atau nyeri perut kanan atas/epigastrium yang menetap. Pasien punya keduanya.</p><p>TBJ 850 g pada 30 minggu juga di bawah persentil 5, menandakan pertumbuhan janin terhambat.</p>`,
+calc:`Tabel Williams 47-1, usia 30 minggu: persentil 5 = 952 g, persentil 10 = 1.068 g. TBJ 850 g &lt; persentil 5 → PJT.`,
+others:{a:"Demam berdarah disertai demam dan hemokonsentrasi, dan tidak menjelaskan hipertensi dengan proteinuria.",b:"Hb normal, jadi bukan anemia hemolitik.",c:"Hipertensi, proteinuria, dan trombositopenia tidak normal.",d:"Sudah ada gambaran berat (trombositopenia dan nyeri epigastrium)."},
+refs:[PN("9–10 (kriteria preeklampsia dan gambaran berat)"),W(47,"Fetal-Growth Disorders","824 (Tabel 47-1)")]
+},
+{
+n:62, topic:"Obstetri · Partograf dan persalinan lama",
+stem:`Ibu hamil 38 minggu G4P2A1 datang ke klinik dengan kenceng-kenceng teratur. TD normal, janin tunggal presentasi kepala, DJJ normal, kontraksi uterus tiap 4 menit. Pemeriksaan dalam: pembukaan 4 cm, ketuban belum pecah, kepala sudah masuk panggul. Empat jam kemudian semua hasil pemeriksaan masih sama. Diagnosis yang paling tepat? (Duplikat soal 47.)`,
+opts:[["a","Persalinan prematur"],["b","Persalinan posterm"],["c","Persalinan tidak maju"],["d","Persalinan imatur"],["e","Semua salah"]],
+key:"c", src:"c", status:"ok",
+note:`Duplikat soal 47. Jawaban mengikuti partograf yang dipakai Kemenkes (fase aktif mulai 4 cm); menurut ACOG/SMFM fase aktif mulai 6 cm sehingga kasus ini masih fase laten.`,
+why:`<p>Pada partograf, masuk dengan pembukaan 4 cm dan tetap 4 cm setelah 4 jam berarti grafik mencapai garis bertindak, yaitu distosia kala I fase aktif (persalinan tidak maju). His tiap 4 menit (kurang dari 3 kali per 10 menit) menunjukkan masalah tenaga.</p>`,
+calc:`Garis bertindak berada 4 jam di kanan garis waspada; jam ke-4 masih 4 cm → tepat di garis bertindak. His 10 ÷ 4 = 2,5 kali per 10 menit (&lt;3).`,
+others:{a:"Usia 38 minggu sudah aterm.",b:"Posterm berarti ≥42 minggu.",d:"Istilah untuk persalinan jauh sebelum aterm.",e:"Tidak tepat karena opsi c sesuai acuan partograf."},
+refs:[BS("4.17","Persalinan Lama","137"),W(23,"Abnormal Labor","436")]
+},
+{
+n:63, topic:"Obstetri · Kehamilan ektopik",
+stem:`G1P0A0 dengan nyeri perut bawah yang makin sering dan makin sakit, disertai perdarahan terus-menerus berwarna hitam yang muncul segera setelah pasien berhenti menstruasi. USG: kavum uteri kosong dan massa di kanan uterus. Apa diagnosisnya?`,
+opts:[["a","KET"],["b","Infeksi pelvis"],["c","Abortus iminens"],["d","Tumor ovarium"],["e","Abortus habitualis"]],
+key:"a", src:"a", status:"ok",
+note:`Kalimat "perdarahan muncul segera setelah berhenti menstruasi" ambigu; kemungkinan maksudnya setelah terlambat haid. Konfirmasi dengan β-hCG.`,
+why:`<p>Pasien hamil (G1) dengan nyeri perut bawah progresif, perdarahan kehitaman, kavum uteri kosong, dan massa adneksa: gambaran kehamilan ektopik. Williams menjelaskan bahwa bila kadar β-hCG sudah di atas zona diskriminasi tetapi kantung gestasi intrauterin tidak terlihat, kehamilan ektopik harus dipikirkan.</p>`,
+calc:"",
+others:{b:"Infeksi pelvis disertai demam dan nyeri biasanya bilateral, tanpa tanda kehamilan.",c:"Abortus iminens memperlihatkan kantung gestasi di dalam uterus.",d:"Tumor ovarium tidak menjelaskan kehamilan dengan kavum kosong dan perdarahan.",e:"Abortus habitualis adalah keguguran spontan tiga kali berturut-turut atau lebih."},
+refs:[W(12,"Ectopic Pregnancy","221–222"),OP(3,"Kehamilan Ektopik","85–87")]
+},
+{
+n:64, topic:"Obstetri · Penyakit trofoblas gestasional",
+stem:`G2P0A1 hamil 13 minggu datang ke RSUD dengan flek-flek dari jalan lahir sejak 2 hari. Tidak ada riwayat keluar jaringan. Terdiagnosis hamil sejak 8 minggu yang lalu. Riwayat trauma disangkal. TFU 2 jari di bawah pusat. Apa diagnosisnya?`,
+opts:[["a","Abortus iminens"],["b","Abortus insipiens"],["c","<i>Missed abortion</i>"],["d","Mola hidatidosa"],["e","KET"]],
+key:"d", src:"d", status:"ok",
+note:`Data DJJ, balotemen, dan hCG tidak disebut. Kehamilan kembar atau mioma bersama kehamilan juga bisa membuat uterus besar; konfirmasi dengan USG (soal 65).`,
+why:`<p>Pada usia 13 minggu, fundus seharusnya baru sedikit di atas simfisis. Fundus 2 jari di bawah pusat berarti uterus jauh lebih besar dari usia kehamilan. Obstetri Patologi menyebut uterus yang lebih besar dari usia kehamilan disertai perdarahan pervaginam sebagai dasar dugaan mola hidatidosa.</p>`,
+calc:"",
+others:{a:"Pada abortus iminens uterus sesuai usia kehamilan.",b:"Abortus insipiens ditandai serviks yang membuka.",c:"Pada <i>missed abortion</i> uterus lebih kecil dari usia kehamilan.",e:"Pada KET uterus tidak membesar sebesar ini."},
+refs:[OP(4,"Penyakit Trofoblas Gestasional","100"),W(13,"Gestational Trophoblastic Disease","237")]
+},
+{
+n:65, topic:"Obstetri · Penyakit trofoblas gestasional",
+stem:`(Lanjutan soal 64) Pemeriksaan penunjang yang disarankan?`,
+opts:[["a","Rontgen pelvis"],["b","Pemeriksaan ginekologis"],["c","USG"],["d","Pemasangan laminaria"],["e","Kuretase diagnostik"]],
+key:"c", src:"c", status:"ok", note:"",
+why:`<p>Williams menyebut USG sebagai andalan diagnosis penyakit trofoblas: mola komplit tampak sebagai massa ekogenik dengan banyak rongga kistik tanpa janin (badai salju). USG juga membedakan mola dari kehamilan kembar, mioma, atau abortus. Pemeriksaan β-hCG kuantitatif melengkapinya.</p>`,
+calc:"",
+others:{a:"Rontgen memberi radiasi dan tidak menilai isi kavum uteri.",b:"Pemeriksaan ginekologis perlu, tetapi tidak memastikan isi uterus.",d:"Laminaria adalah alat dilatasi serviks sebelum evakuasi, bukan pemeriksaan penunjang.",e:"Kuretase adalah tindakan terapi setelah diagnosis, bukan pemeriksaan awal."},
+refs:[W(13,"Gestational Trophoblastic Disease","238 (Sonography)"),OP(4,"Penyakit Trofoblas Gestasional","100–103")]
+},
+{
+n:66, topic:"Obstetri · Abortus",
+stem:`G2P0A1 datang ke RSUD dalam keadaan kesakitan, nyeri perut bawah disertai perdarahan dari jalan lahir dengan sedikit gumpalan darah. Pemeriksaan dalam: ostium uteri eksternum tertutup. Apa diagnosisnya?`,
+opts:[["a","Abortus iminens"],["b","Abortus insipiens"],["c","<i>Missed abortion</i>"],["d","Mola hidatidosa"],["e","Abortus inkomplet"]],
+key:"a", src:"a", status:"ok",
+note:`Nyeri yang digambarkan cukup berat dan data ukuran uterus atau USG tidak ada. Dari opsi yang ada, abortus iminens tetap paling sesuai karena ostium tertutup.`,
+why:`<p>Ostium tertutup menyingkirkan abortus insipiens dan inkomplit (keduanya dengan ostium terbuka). Obstetri Patologi mendefinisikan abortus iminens sebagai perdarahan pervaginam pada kehamilan &lt;20 minggu dengan ostium tertutup dan uterus sesuai usia kehamilan, dapat disertai nyeri perut bawah seperti saat haid.</p>`,
+calc:"",
+others:{b:"Abortus insipiens: ostium terbuka, ketuban bisa teraba.",c:"<i>Missed abortion</i>: janin sudah mati, biasanya tanpa nyeri dan uterus lebih kecil.",d:"Mola: uterus lebih besar dari usia kehamilan; datanya tidak ada.",e:"Abortus inkomplet: ostium terbuka dengan sisa jaringan."},
+refs:[OP(1,"Abortus","9–11"),BS("4.2","Abortus","85 (Tabel 4.2.1)")]
+},
+{
+n:67, topic:"Obstetri · Abortus",
+stem:`(Lanjutan soal 66) Apa yang harus diperhatikan dalam penanganan kasus tersebut?`,
+opts:[["a","Kehamilan dapat dipertahankan"],["b","Janin berkembang baik"],["c","Risiko perdarahan"],["d","Memerlukan tindakan operatif"],["e","Kehamilan berikutnya akan mengalami hal serupa"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Obstetri Patologi menyebut abortus iminens sebagai keguguran yang masih mengancam dan masih ada harapan untuk dipertahankan. Tatalaksananya ekspektatif: istirahat, hindari aktivitas berat dan hubungan seksual, analgetik bila nyeri, dan evaluasi USG.</p>`,
+calc:"",
+others:{b:"Kondisi janin belum diketahui; perlu dinilai dengan USG.",c:"Perdarahan perlu dipantau, tetapi bukan prinsip utama penanganan iminens.",d:"Iminens tidak memerlukan tindakan operatif.",e:"Abortus iminens tidak berarti kehamilan berikutnya akan sama."},
+refs:[OP(1,"Abortus","9–10 (definisi dan tatalaksana ekspektatif)")]
+},
+{
+n:68, topic:"Obstetri · Hiperemesis gravidarum",
+stem:`G2P0A1 hamil 13 minggu datang ke RSUD dengan mual muntah lebih dari 10 kali sehari. Terdiagnosis hamil sejak 8 minggu yang lalu. TFU 3 jari di atas simfisis pubis. Apa diagnosisnya?`,
+opts:[["a","Gastritis akut pada kehamilan"],["b","Hiperemesis gravidarum"],["c","Emesis gravidarum"],["d","Obstruksi usus"],["e","Hiperasiditas"]],
+key:"b", src:"b", status:"ok",
+note:`Diagnosis pasti memerlukan tanda dehidrasi, ketonuria, gangguan elektrolit, atau penurunan berat badan, yang tidak disebut di stem.`,
+why:`<p>Muntah lebih dari 10 kali sehari pada kehamilan muda melampaui mual-muntah biasa. Buku Saku Kemenkes menyebut keadaan dengan gangguan asam-basa, elektrolit, dan ketosis akibat muntah berat sebagai hiperemesis gravidarum.</p>`,
+calc:"",
+others:{a:"Gastritis didominasi nyeri epigastrium, bukan muntah berat berkaitan kehamilan.",c:"Emesis gravidarum ringan dan tidak mengganggu aktivitas.",d:"Obstruksi usus disertai distensi dan tidak bisa buang air besar atau flatus.",e:"Bukan diagnosis yang dapat menjelaskan muntah sehebat ini."},
+refs:[BS_HEG,OP(5,"Hiperemesis Gravidarum","137–142")]
+},
+{
+n:69, topic:"Obstetri · Hiperemesis gravidarum",
+stem:`(Lanjutan soal 68) Apa yang kemungkinan didapatkan dari hasil USG?`,
+opts:[["a","KET"],["b","Gemeli"],["c","Apendisitis pada kehamilan"],["d","Kehamilan dengan mioma uteri"],["e","Adneksitis pada kehamilan"]],
+key:"b", src:"b", status:"ok",
+note:`TFU 3 jari di atas simfisis pada 13 minggu tidak menunjukkan uterus yang besar; jawaban berdasar faktor risiko hiperemesis, bukan temuan pemeriksaan.`,
+why:`<p>Hiperemesis berkaitan dengan kadar hCG tinggi. Obstetri Patologi mencantumkan kehamilan ganda dan penyakit trofoblas sebagai faktor risiko hiperemesis gravidarum. Dari opsi yang ada, gemeli paling sesuai.</p>`,
+calc:"",
+others:{a:"KET tidak cocok dengan uterus yang teraba sesuai kehamilan intrauterin.",c:"Apendisitis memberi nyeri kanan bawah dan demam, bukan faktor hiperemesis.",d:"Mioma tidak berkaitan dengan hiperemesis.",e:"Adneksitis memberi nyeri dan demam."},
+refs:[OP(5,"Hiperemesis Gravidarum","142 (faktor risiko)")]
+},
+{
+n:70, topic:"Obstetri · Hipertensi dalam kehamilan",
+stem:`G3P1A1 hamil 27 minggu datang diantar suami dengan pusing dan tegang di tengkuk sejak 1 hari. Pada kehamilan pertama terdiagnosis hipertensi pada usia 34 minggu. Sebagai dokter jaga, pemeriksaan pertama yang harus segera dilakukan?`,
+opts:[["a","Pasang infus"],["b","Pasang oksigen"],["c","Cek tanda vital"],["d","Injeksi MgSO<sub>4</sub>"],["e","Pemeriksaan proteinuria"]],
+key:"c", src:"c", status:"ok", note:"",
+why:`<p>Keluhan pusing dan tegang tengkuk pada ibu dengan riwayat hipertensi kehamilan harus dinilai dulu dengan mengukur tekanan darah dan tanda vital lain. Seluruh diagnosis hipertensi dalam kehamilan di PNPK berangkat dari pengukuran tekanan darah; proteinuria dan laboratorium menyusul, dan MgSO<sub>4</sub> diberikan bila terbukti preeklampsia berat atau eklampsia.</p>`,
+calc:"",
+others:{a:"Infus dipasang bila ada indikasi setelah penilaian awal.",b:"Oksigen bila ada indikasi; pasien tidak sesak.",d:"MgSO<sub>4</sub> diberikan setelah diagnosis preeklampsia berat atau eklampsia ditegakkan.",e:"Proteinuria diperiksa setelah tekanan darah terbukti tinggi."},
+refs:[PN("9 (klasifikasi berdasarkan pengukuran tekanan darah)")]
+},
+{
+n:71, topic:"Obstetri · Hipertensi dalam kehamilan",
+stem:`(Lanjutan soal 70) Komplikasi yang dapat terjadi?`,
+opts:[["a","Diabetes melitus gestasional"],["b","Sindrom HELLP"],["c","Sindrom nefrotik pada kehamilan"],["d","Edema anasarka"],["e","Bronkitis"]],
+key:"b", src:"b", status:"ok", note:"",
+why:`<p>Riwayat hipertensi pada kehamilan sebelumnya meningkatkan risiko preeklampsia berulang. Salah satu komplikasinya adalah sindrom HELLP, yang menurut PNPK merupakan varian berat preeklampsia dan terjadi pada 10–20% kasus preeklampsia berat.</p>`,
+calc:"",
+others:{a:"DMG tidak berkaitan langsung dengan hipertensi dalam kehamilan.",c:"Sindrom nefrotik bukan komplikasi khas preeklampsia.",d:"Edema tidak lagi menjadi kriteria dan bukan komplikasi berbahaya utama.",e:"Bronkitis tidak berkaitan."},
+refs:[PN("55 (sindrom HELLP)")]
+},
+{
+n:72, topic:"Obstetri · Hipertensi dalam kehamilan",
+stem:`Perempuan 35 tahun G1P0A0 hamil 33 minggu ANC di puskesmas. TD 150/90 mmHg; tekanan darah tinggi sejak 3 tahun yang lalu. Proteinuria (+). Apa diagnosisnya?`,
+opts:[["a","Hipertensi pada kehamilan"],["b","Preeklampsia ringan"],["c","Preeklampsia berat"],["d","<i>Superimposed</i> preeklampsia"],["e","<i>Impending</i> eklampsia"]],
+key:"d", src:"d", status:"ok", note:"",
+why:`<p>Hipertensi sejak sebelum hamil adalah hipertensi kronis. Bila kemudian muncul proteinuria atau tanda preeklampsia, PNPK menamakannya <i>superimposed</i> preeklampsia pada hipertensi kronis.</p>`,
+calc:"",
+others:{a:"Tidak menjelaskan proteinuria.",b:"Istilah lama, dan mengabaikan hipertensi kronis yang sudah ada.",c:"TD 150/90 tanpa tanda gambaran berat lain.",e:"<i>Impending</i> eklampsia memerlukan gejala neurologis atau nyeri epigastrium."},
+refs:[PN("10 (definisi superimposed preeklampsia)"),OP(11,"Hipertensi dalam Kehamilan","323")]
+},
+{
+n:73, topic:"Obstetri · Hipertensi dalam kehamilan",
+stem:`(Lanjutan soal 72) Apa penyulit yang mungkin muncul?`,
+opts:[["a","IUGR"],["b","Diabetes melitus gestasional"],["c","Janin besar"],["d","Disproporsi kepala panggul"],["e","Partus tak maju"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Hipertensi kronis dan preeklampsia menurunkan perfusi uteroplasenta sehingga pertumbuhan janin terhambat. PNPK menganjurkan pemantauan pertumbuhan janin (TFU dan USG) pada ibu berisiko preeklampsia.</p>`,
+calc:"",
+others:{b:"DMG tidak disebabkan hipertensi.",c:"Hipertensi justru cenderung menghambat pertumbuhan janin.",d:"Tidak berkaitan dengan hipertensi.",e:"Tidak berkaitan langsung dengan hipertensi."},
+refs:[PN("33 (pemantauan pertumbuhan janin pada ibu berisiko preeklampsia)")]
+},
+{
+n:74, topic:"Obstetri · Pelayanan antenatal",
+stem:`G1P0A0 hamil 33 minggu ANC di puskesmas. Pada pemeriksaan Leopold 3 tidak teraba bagian janin. Bagaimana saran ANC untuk pasien?`,
+opts:[["a","Kontrol 2 kali dalam 1 minggu"],["b","Kontrol 1 kali seminggu"],["c","Kontrol tiap 10 hari"],["d","Kontrol 2 minggu sekali"],["e","Kontrol 1 bulan sekali"]],
+key:"d", src:"d", status:"ok",
+note:`Pedoman Kemenkes 2020 menetapkan jumlah minimal kunjungan (6 kali), bukan interval. Jawaban mengikuti jadwal klasik Williams. Letak lintang pada 33 minggu belum mengubah jadwal; letak dinilai ulang menjelang aterm.`,
+why:`<p>Williams menyebut jadwal kunjungan tradisional: tiap 4 minggu sampai 28 minggu, tiap 2 minggu sampai 36 minggu, lalu tiap minggu. Usia 33 minggu masuk periode tiap 2 minggu. Model WHO 2016 juga menempatkan kontak trimester III pada 30, 34, 36, 38, dan 40 minggu.</p>`,
+calc:"",
+others:{a:"Dua kali seminggu tidak diperlukan tanpa komplikasi berat.",b:"Kontrol mingguan dimulai setelah 36 minggu.",c:"Bukan interval baku.",e:"Kontrol bulanan hanya sampai 28 minggu."},
+refs:[W(10,"Prenatal Care","181 (jadwal kunjungan)"),WHO_ANC,KEMENKES_ANC]
+},
+{
+n:75, topic:"Obstetri · Malpresentasi",
+stem:`(Lanjutan soal 74) Apa saran untuk pengakhiran kehamilannya?`,
+opts:[["a","Terminasi pervaginam"],["b","Terminasi SC"],["c","Melakukan posisi <i>knee-chest</i>"],["d","Dilakukan versi luar"],["e","Dilakukan versi dalam saat persalinan"]],
+key:"b", src:"b", status:"ok",
+note:`Pada 33 minggu letak masih dapat berubah spontan. Versi luar dapat dicoba menjelang aterm bila syarat terpenuhi; bila letak lintang menetap saat persalinan, persalinan dengan SC.`,
+why:`<p>Janin hidup aterm dalam letak lintang tidak dapat lahir pervaginam. Williams menyebut persalinan aktif dengan letak lintang umumnya memerlukan seksio sesarea, dan Obstetri Patologi juga menganjurkan seksio pada letak lintang dengan plasenta previa atau tali pusat menumbung. Versi luar adalah upaya mengubah letak, bukan cara mengakhiri kehamilan.</p>`,
+calc:"",
+others:{a:"Letak lintang hidup aterm tidak bisa lahir pervaginam.",c:"Posisi <i>knee-chest</i> adalah latihan posisi dengan bukti lemah, bukan cara mengakhiri kehamilan.",d:"Versi luar mengubah letak dan dapat dicoba lebih dulu (lihat catatan), tetapi bukan cara persalinan.",e:"Versi dalam berisiko ruptur uteri dan hanya dipakai pada keadaan khusus seperti janin kedua gemeli."},
+refs:[W(23,"Abnormal Labor","442 (Transverse lie, Management)"),OP(24,"Persalinan Letak Lintang","789–791")]
+},
+{
+n:76, topic:"Obstetri · Kehamilan multifetus",
+stem:`G1P0A0 hamil 28 minggu ANC di puskesmas. Pada palpasi didapatkan lebih dari 2 bagian besar janin. Diagnosis yang paling tepat?`,
+opts:[["a","Presentasi bokong murni"],["b","Presentasi bokong tidak sempurna sehingga salah satu kaki teraba"],["c","Letak lintang"],["d","Gemeli"],["e","Janin besar"]],
+key:"d", src:"d", status:"ok", note:"",
+why:`<p>Janin tunggal hanya memiliki dua bagian besar (kepala dan bokong). Obstetri Patologi menyebut Leopold pada kehamilan multifetus dapat menemukan dua kepala atau setidaknya empat bagian besar janin, yang membedakannya dari uterus besar karena polihidramnion atau makrosomia.</p>`,
+calc:"",
+others:{a:"Presentasi bokong tetap dua bagian besar.",b:"Tetap dua bagian besar.",c:"Letak lintang juga dua bagian besar, di kiri dan kanan.",e:"Janin besar tetap dua bagian besar."},
+refs:[OP(10,"Kehamilan Multifetus","283 (diagnosis)")]
+},
+{
+n:77, topic:"Obstetri · Kehamilan multifetus",
+stem:`(Lanjutan soal 76) Komplikasi apa yang dapat muncul selama kehamilan?`,
+opts:[["a","Keguguran"],["b","Persalinan prematur"],["c","Partus presipitatus"],["d","Distosia bahu"],["e","Panggul sempit"]],
+key:"b", src:"b", status:"ok", note:"",
+why:`<p>Komplikasi utama kehamilan multifetus adalah persalinan preterm dengan segala konsekuensinya, selain ketuban pecah dini, gangguan presentasi, dan tali pusat menumbung (Obstetri Patologi).</p>`,
+calc:"",
+others:{a:"Abortus memang lebih sering pada kehamilan multifetus, tetapi pada 28 minggu masa abortus sudah lewat.",c:"Partus presipitatus bukan komplikasi khas gemeli.",d:"Janin gemeli cenderung lebih kecil.",e:"Ukuran panggul tidak dipengaruhi jumlah janin."},
+refs:[OP(10,"Kehamilan Multifetus","301 (komplikasi)")]
+},
+{
+n:78, topic:"Obstetri · Anemia dalam kehamilan",
+stem:`G1P0A0 hamil 29 minggu ANC di puskesmas. Hb 10,5 g/dL. Kondisi apa yang sering menyebabkan keadaan tersebut?`,
+opts:[["a","Kelainan darah"],["b","Talasemia"],["c","Hemodilusi darah"],["d","Obesitas"],["e","Leukemia"]],
+key:"c", src:"c", status:"ok",
+note:`Penyebab patologis tersering adalah defisiensi besi, yang tidak ada di opsi. Hb 10,5 pada 29 minggu sudah memenuhi definisi anemia (&lt;11 g/dL), sehingga tetap periksa indeks eritrosit dan feritin.`,
+why:`<p>Obstetri Patologi menjelaskan bahwa penurunan Hb pada ibu hamil sehat yang tidak kekurangan besi atau folat disebabkan penambahan volume plasma yang relatif lebih besar dari penambahan eritrosit (hemodilusi), yang memuncak pada trimester II. Dari opsi yang ada, hemodilusi paling sering.</p>`,
+calc:`Batas anemia trimester III: Hb &lt;11 g/dL (Williams dan Obstetri Patologi). Hb 10,5 &lt; 11 → anemia ringan.`,
+others:{a:"Terlalu umum dan tidak spesifik.",b:"Talasemia adalah penyebab herediter yang lebih jarang.",d:"Obesitas tidak menyebabkan penurunan Hb.",e:"Leukemia jarang."},
+refs:[OP(12,"Anemia dan Kelainan Darah","342–343"),W(59,"Hematological Disorders","1048")]
+},
+{
+n:79, topic:"Obstetri · Anemia dalam kehamilan",
+stem:`(Lanjutan soal 78) Apa risiko yang mungkin terjadi pada kondisi di atas?`,
+opts:[["a","Janin besar"],["b","IUGR"],["c","Hipertensi gestasional"],["d","Preeklampsia"],["e","Kemajuan persalinan baik"]],
+key:"b", src:"b", status:"ok", note:"",
+why:`<p>Obstetri Patologi mencatat anemia defisiensi besi pada pertengahan kehamilan berkaitan dengan kecenderungan persalinan prematur dan pertumbuhan janin terhambat, karena anemia memengaruhi vaskularisasi plasenta. Williams juga mencatat peningkatan PJT, skor Apgar menit ke-5 rendah, dan kematian perinatal pada anemia sedang.</p>`,
+calc:"",
+others:{a:"Anemia tidak menyebabkan janin besar.",c:"Tidak berkaitan langsung dengan anemia.",d:"Justru Hb yang terlalu tinggi yang dikaitkan dengan preeklampsia (Obstetri Patologi).",e:"Bukan risiko."},
+refs:[OP(12,"Anemia dan Kelainan Darah","343"),W(59,"Hematological Disorders","1049")]
+},
+{
+n:80, topic:"Obstetri · Kelainan cairan amnion",
+stem:`G1P0A0 hamil 34 minggu ANC di RS. TFU 35 cm, bagian janin sulit dipalpasi, uterus teraba tegang. Diagnosis yang tepat?`,
+opts:[["a","Gemeli"],["b","Polihidramnion"],["c","Janin besar"],["d","IUFD"]],
+key:"b", src:"b", status:"ok", note:"",
+why:`<p>Buku Saku Kemenkes menyebut temuan klinis utama hidramnion adalah uterus besar dan tegang dengan kesulitan meraba bagian janin atau mendengar DJJ; diagnosis pasti dengan USG (AFI ≥25 cm atau kantung terdalam ≥8 cm).</p>`,
+calc:`Williams: antara 20 dan 34 minggu, TFU dalam cm berkorelasi erat dengan usia kehamilan dalam minggu. Pada 34 minggu, 35 cm hanya sedikit di atas angka usia; yang menentukan adalah uterus tegang dan bagian janin sulit diraba.`,
+others:{a:"Pada gemeli justru teraba banyak bagian janin dan terdengar dua DJJ.",c:"Pada janin besar bagian janin tetap teraba jelas.",d:"Pada IUFD uterus lebih kecil dari usia dan DJJ hilang."},
+refs:[BS("4.16","Hidramnion","136"),W(10,"Prenatal Care","182 (tinggi fundus)"),OP(7,"Kelainan Plasenta, Tali Pusat, Selaput Ketuban, dan Cairan Ketuban","237 (derajat hidramnion)")]
+},
+{
+n:81, topic:"Obstetri · Asuhan persalinan normal",
+stem:`G2P1A0 hamil 38 minggu. His lebih kuat dan sering, pasien mulai ingin mengejan, perdarahan sedikit mulai bertambah, ketuban pecah dan air ketuban mengalir. Perineum menonjol, anus mulai membuka. Tindakan yang harus dilakukan?`,
+opts:[["a","Induksi persalinan dengan oksitosin"],["b","Sarankan tidak mengejan dulu karena pembukaan belum lengkap"],["c","Segera pimpin persalinan"],["d","Pemeriksaan dalam untuk menilai kemajuan persalinan"],["e","Observasi penurunan kepala"]],
+key:"d", src:"d", status:"ok", note:"",
+why:`<p>Dorongan meneran, tekanan pada anus, perineum menonjol, dan vulva membuka adalah tanda gejala kala II. Langkah APN berikutnya (Buku Saku Kemenkes, langkah 8): lakukan pemeriksaan dalam untuk memastikan pembukaan sudah lengkap, periksa DJJ, baru kemudian pimpin meneran.</p>`,
+calc:"",
+others:{a:"His sudah kuat; tidak ada indikasi induksi.",b:"Belum diketahui pembukaan belum lengkap; harus diperiksa dulu.",c:"Memimpin meneran dilakukan setelah pembukaan lengkap dipastikan.",e:"Observasi saja tidak memastikan pembukaan lengkap."},
+refs:[BS("2.2","Asuhan Persalinan Normal","40 (langkah 7–11)")]
+},
+{
+n:82, topic:"Obstetri · Partograf",
+stem:`G1P0A0 26 tahun diperiksa pukul 16.00, pembukaan 5 cm. Tindakan berikutnya yang harus dilakukan?`,
+opts:[["a","Pemeriksaan dalam pada pukul 18.00"],["b","Menilai kondisi janin dengan mendengarkan DJJ pukul 17.30"],["c","Menilai his pada pukul 16.30"],["d","Menilai tekanan darah dan suhu ibu pada pukul 17.00"],["e","Pembukaan lengkap akan terjadi pada pukul 22.00"]],
+key:"c", src:"c", status:"ok", note:"",
+why:`<p>Pembukaan 5 cm berarti kala I fase aktif. Buku Saku Kemenkes (Tabel 2.2.1) untuk fase aktif: kontraksi dan DJJ tiap 30 menit, nadi tiap 30–60 menit, suhu tiap 2 jam, tekanan darah dan pemeriksaan dalam tiap 4 jam. Jadi penilaian his berikutnya pukul 16.30.</p>`,
+calc:`His: 16.00 + 30 menit = 16.30 (sesuai opsi c).<br>DJJ: 16.30, bukan 17.30.<br>Pemeriksaan dalam: 16.00 + 4 jam = 20.00, bukan 18.00.<br>Tekanan darah: 20.00; suhu: 18.00.<br>Pembukaan lengkap: dari 5 ke 10 cm dengan kecepatan minimal 1 cm/jam = 5 jam → sekitar 21.00, dan ini perkiraan, bukan kepastian.`,
+others:{a:"Pemeriksaan dalam tiap 4 jam, jadi berikutnya pukul 20.00.",b:"DJJ tiap 30 menit, jadi berikutnya pukul 16.30.",d:"Tekanan darah tiap 4 jam (20.00), suhu tiap 2 jam (18.00).",e:"Waktu pembukaan lengkap tidak bisa dipastikan; dengan 1 cm/jam sekitar 21.00."},
+refs:[BS("2.2","Asuhan Persalinan Normal","37 (Tabel 2.2.1)")]
+},
+{
+n:83, topic:"Obstetri · Panggul dan janin",
+stem:`G1P0A0 tinggi badan 153 cm, hamil 36 minggu. Pemeriksaan panggul: ukuran melintang pintu bawah panggul 10,5 cm, konjugata diagonalis 13,5 cm. USG: diameter biparietal 9,5 cm. Kemungkinan besar terjadi…`,
+opts:[["a","Persalinan dengan SC"],["b","Persalinan dengan forsep"],["c","Persalinan normal"],["d","Inersia uteri"],["e","Inkoordinasi uteri"]],
+key:"c", src:"c", status:"ok", note:"",
+why:`<p>Semua ukuran normal: konjugata obstetrik diperkirakan dari konjugata diagonalis dikurangi 1,5 cm; pintu bawah dianggap sempit bila jarak antartuber ≤8 cm; dan diameter biparietal janin aterm rata-rata 9,5–9,8 cm (Williams). Tanpa disproporsi, persalinan diharapkan berlangsung normal.</p>`,
+calc:`Konjugata vera ≈ 13,5 − 1,5 = 12 cm (≥10 cm normal; diagonalis 13,5 &gt; 11,5 cm).<br>Pintu bawah 10,5 cm &gt; 8 cm → normal.<br>BPD 9,5 cm = rata-rata janin aterm.`,
+others:{a:"Tidak ada disproporsi yang menjadi indikasi seksio.",b:"Forsep adalah tindakan kala II atas indikasi, bukan prediksi dari ukuran normal.",d:"Kelainan his tidak dapat diprediksi dari ukuran panggul.",e:"Alasan sama dengan inersia."},
+refs:[W(23,"Abnormal Labor","438–439 (inlet: diagonalis − 1,5 cm; outlet ≤8 cm; BPD 9,5–9,8 cm)"),OP(22,"Patologi Kala I dan II","732–734")]
+},
+{
+n:84, topic:"Neonatologi · Skor APGAR",
+stem:`Bayi laki-laki lahir dengan BB 2.500 g. Pada menit pertama: denyut jantung 80×/menit, menangis, gerakan sedikit, tonus kurang, kulit merah pada tubuh tetapi kebiruan pada ekstremitas. Berapa nilai APGAR?`,
+opts:[["a","6"],["b","5"],["c","4"],["d","3"]],
+key:"a", src:"a", status:"ok",
+note:`Stem tidak jelas memetakan "gerakan sedikit" dan "tonus kurang". Dengan pemetaan di bawah totalnya 6. Bila "menangis" juga dihitung sebagai refleks bernilai 2, total menjadi 7, yang tidak ada di opsi.`,
+why:`<p>Skor APGAR menilai lima tanda, masing-masing 0–2 (Williams, Tabel 32-3): warna, denyut jantung, refleks iritabilitas, tonus otot, dan pernapasan.</p>`,
+calc:`Warna: tubuh merah, ekstremitas biru (akrosianosis) = 1.<br>Denyut jantung 80×/menit (&lt;100) = 1.<br>Refleks: "gerakan sedikit" (meringis) = 1.<br>Tonus: "tonus kurang" (sedikit fleksi) = 1.<br>Pernapasan: menangis (baik) = 2.<br>Total = 1 + 1 + 1 + 1 + 2 = <b>6</b>.`,
+others:{b:"Hasil bila salah satu komponen bernilai 1 dihitung 0.",c:"Terlalu rendah untuk bayi yang menangis.",d:"Terlalu rendah untuk bayi yang menangis."},
+refs:[W(32,"The Newborn","590 (Tabel 32-3, skor Apgar)")]
+}
+];
+
+const CDC_WARTS = WEB("CDC","STI Treatment Guidelines 2021: Anogenital Warts (gambaran lesi, terapi, kehamilan).","https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm");
+const CDC_VVC = WEB("CDC","STI Treatment Guidelines 2021: Vulvovaginal Candidiasis (termasuk kehamilan).","https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm");
+const Q94DATA = {
+topic:"Obstetri · Abortus",
+opts:[["a","Abortus habitualis"],["b","Abortus iminens"],["c","Abortus komplit"],["d","Abortus inkomplit"],["e","Abortus infeksiosa"]],
+key:"b", src:"b",
+why:`<p>Perdarahan pada kehamilan muda dengan ostium tertutup, uterus sesuai usia kehamilan, tanpa demam, dan hasil konsepsi masih di dalam uterus pada USG adalah abortus iminens. Obstetri Patologi menyebutnya keguguran yang masih mengancam dengan harapan kehamilan dapat dipertahankan; tatalaksananya ekspektatif.</p>`,
+calc:"",
+others:{a:"Abortus habitualis adalah keguguran spontan tiga kali berturut-turut atau lebih.",c:"Pada abortus komplit kavum uteri sudah kosong dan uterus mengecil.",d:"Abortus inkomplit ditandai ostium terbuka dengan sisa jaringan.",e:"Abortus infeksiosa disertai demam dan duh berbau."},
+refs:[OP(1,"Abortus","9–10"),BS("4.2","Abortus","85 (Tabel 4.2.1)")]
+};
+const B4 = [
+{
+n:91, topic:"Obstetri · Kelainan cairan amnion",
+stem:`Ibu 28 tahun G2P1A0 memeriksakan kehamilan 33 minggu. USG: indeks cairan amnion (AFI) 23 cm, diameter kantong amnion terdalam 11 cm, tidak ada gemeli. Apa terapinya?`,
+opts:[["a","Amniosentesis"],["b","Terminasi kehamilan"],["c","Diet rendah garam"],["d","Indometasin 100 mg 2 kali sehari"],["e","Oksitosin profilaksis"]],
+key:"a", src:"d", status:"dikoreksi",
+note:`Indometasin dibatasi sampai 32 minggu karena risiko penutupan duktus arteriosus pada trimester III, dan "100 mg 2 kali sehari" melebihi pola dosis di Obstetri Patologi. Hidramnion ringan-sedang tanpa keluhan umumnya cukup dipantau; bila harus memilih terapi, amnioreduksi (amniosentesis terapeutik). Buku Saku Kemenkes memang mencantumkan indometasin sebagai salah satu pilihan. Keyakinan: sedang.`,
+why:`<p>AFI 23 cm belum memenuhi kriteria hidramnion berdasarkan AFI (≥25 cm), tetapi kantung terdalam 11 cm masuk hidramnion sedang (10–11,9 cm). Williams dan Obstetri Patologi menyebut amnioreduksi (amniosentesis volume besar) bila hidramnion berat menyebabkan persalinan preterm atau gangguan napas ibu, disertai pencarian penyebab (anomali janin, diabetes, infeksi).</p><p>Obstetri Patologi (bab persalinan preterm) menganjurkan indometasin hanya pada usia 22–32 minggu dan mencatat efeknya pada trimester III berupa penutupan duktus arteriosus prematur.</p>`,
+calc:`AFI 23 cm &lt; 25 cm → bukan hidramnion menurut AFI.<br>Kantung terdalam 11 cm → 10–11,9 cm = hidramnion sedang (Williams; Obstetri Patologi).<br>Pola dosis indometasin untuk tokolisis (Obstetri Patologi): 100 mg supositoria, diulang 1 jam kemudian, lalu 50 mg tiap 4–6 jam selama 48 jam; total ≤500 mg, lama ≤5 hari, usia 22–32 minggu.`,
+others:{b:"Tidak ada indikasi ibu atau janin untuk mengakhiri kehamilan pada 33 minggu.",c:"Diet rendah garam tidak mengurangi volume cairan amnion.",d:"Lihat catatan: usia sudah 33 minggu dan dosisnya tidak sesuai.",e:"Oksitosin tidak berperan dalam terapi hidramnion."},
+refs:[W(14,"Obstetrical Imaging","257–258 (Hydramnios)"),OP(7,"Kelainan Plasenta, Tali Pusat, Selaput Ketuban, dan Cairan Ketuban","237–238"),OP(18,"Persalinan Preterm","660–661 (indometasin)"),BS("4.16","Hidramnion","136")]
+},
+{
+n:92, topic:"Obstetri · Perdarahan kehamilan muda",
+stem:`G1P0A0 hamil 18 minggu datang ke RS dengan keluar bercak darah dari kemaluan sejak beberapa jam yang lalu. Kemungkinan diagnosisnya?`,
+opts:[["a","Plasenta previa"],["b","Solusio plasenta"],["c","Retensio plasenta"],["d","Abortus"],["e","Vasa previa"]],
+key:"d", src:"d", status:"ok", note:"",
+why:`<p>Perdarahan pada kehamilan kurang dari 20 minggu digolongkan sebagai abortus (dalam hal ini paling mungkin iminens). Plasenta previa dan solusio plasenta adalah penyebab perdarahan antepartum pada kehamilan lebih lanjut; Obstetri Patologi mendefinisikan solusio plasenta sebagai lepasnya plasenta yang berimplantasi normal di atas 22 minggu.</p>`,
+calc:"",
+others:{a:"Plasenta previa termasuk perdarahan antepartum pada usia kehamilan yang lebih lanjut.",b:"Solusio didefinisikan di atas 22 minggu.",c:"Retensio plasenta terjadi setelah bayi lahir.",e:"Vasa previa biasanya berdarah saat ketuban pecah pada kehamilan lanjut."},
+refs:[OP(1,"Abortus","9"),OP(8,"Perdarahan Antepartum","246 (definisi solusio plasenta)")]
+},
+{
+n:93, topic:"Obstetri · Perdarahan pascasalin",
+stem:`P2A0 datang dengan perdarahan; baru melahirkan 1 jam yang lalu. TD 100/60 mmHg, nadi 110×/menit, RR 24×/menit. Kontraksi uterus lembek, TFU setinggi pusat; pemeriksaan dalam teraba tali pusat di vagina, serviks terbuka, tidak ditemukan perlukaan jalan lahir. Diagnosis yang paling sesuai?`,
+opts:[["a","Perdarahan pascasalin karena inversio uteri"],["b","Perdarahan pascasalin karena ruptur serviks"],["c","Perdarahan pascasalin karena retensio plasenta"],["d","Perdarahan pascasalin karena laserasi jalan lahir"],["e","Perdarahan pascasalin karena abrupsio plasenta"]],
+key:"c", src:"c", status:"ok", note:"",
+why:`<p>Tali pusat masih teraba di vagina 1 jam setelah bayi lahir berarti plasenta belum lahir. Buku Saku Kemenkes mendefinisikan retensio plasenta sebagai plasenta yang belum lahir 30 menit setelah bayi lahir. Uterus lembek karena plasenta yang tertahan menghalangi kontraksi yang efektif.</p>`,
+calc:`Tatalaksana (Buku Saku Kemenkes): oksitosin 20–40 unit dalam 1.000 mL NaCl 0,9%/RL 60 tetes/menit + 10 unit IM; tarikan tali pusat terkendali; bila gagal, plasenta manual; antibiotik profilaksis ampisilin 2 g IV + metronidazol 500 mg IV dosis tunggal.`,
+others:{a:"Pada inversio fundus tidak teraba dan ada massa di vagina; di sini fundus setinggi pusat.",b:"Ruptur serviks berdarah dengan kontraksi baik dan plasenta sudah lahir.",d:"Tidak ditemukan perlukaan jalan lahir.",e:"Abrupsio terjadi sebelum bayi lahir, bukan penyebab perdarahan pascasalin."},
+refs:[BS("4.7","Perdarahan Pascasalin","104 (Tabel 4.7.2) dan 107 (tatalaksana retensio plasenta)")]
+},
+Object.assign({n:94, status:"ok", note:`Duplikat soal 108.`, stem:`G1P0A0 25 tahun hamil 8 minggu datang dengan perdarahan tanpa rasa mules. Suhu afebris, uterus sesuai usia kehamilan, OUE masih tertutup, tes kehamilan positif, USG tampak hasil konsepsi masih di dalam uterus. Diagnosis paling sesuai?`}, Q94DATA),
+{
+n:95, topic:"Obstetri · Perdarahan pascasalin",
+stem:`P2A0 dalam persalinan kala III; segera setelah plasenta lahir timbul nyeri hebat dan perdarahan pervaginam, belum syok. Pemeriksaan: bagian atas uterus masuk ke kavum uteri dan fundus sebelah dalam menonjol ke dalam kavum uteri. Penatalaksanaan yang sesuai?`,
+opts:[["a","Perasat Crede"],["b","Infus cairan elektrolit IV"],["c","Transfusi darah"],["d","Analgetik"],["e","Reposisi uterus"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>Fundus yang masuk ke kavum uteri segera setelah plasenta lahir adalah inversio uteri inkomplit. Williams menekankan pengenalan segera dan reposisi: fundus didorong ke atas searah sumbu vagina, sementara bantuan, jalur infus besar, dan darah disiapkan bersamaan. Selama belum syok dan cincin serviks belum mengencang, reposisi manual paling mudah berhasil.</p><p>Setelah reposisi berhasil, relaksan dihentikan, oksitosin diberikan, dan kompresi bimanual dilakukan (Obstetri Patologi).</p>`,
+calc:`Relaksan uterus bila diperlukan (Williams): terbutalin 250 µg SK, nitrogliserin 50–100 µg IV, atau MgSO<sub>4</sub> 4 g IV.`,
+others:{a:"Perasat Crede (menekan fundus) justru mendorong inversio; tekanan fundus berlebihan termasuk faktor risiko inversio menurut Williams.",b:"Infus diperlukan bersamaan, tetapi tidak memperbaiki inversio.",c:"Belum syok; transfusi disiapkan bila perlu.",d:"Analgesia atau anestesi membantu reposisi, tetapi tidak memperbaiki inversio."},
+refs:[W(42,"Obstetrical Hemorrhage","737–738 (Uterine Inversion)"),OP(25,"Patologi Kala III dan IV","802")]
+},
+{
+n:96, topic:"Obstetri · Perdarahan antepartum",
+stem:`G2P1A0 hamil 38 minggu datang ke RSIA dengan perdarahan banyak pervaginam yang berulang dan tidak disertai nyeri. Anemis (+), TD 100/60 mmHg, nadi 100×/menit, DJJ 100×/menit, tidak ada kontraksi. Tindakan yang paling sesuai?`,
+opts:[["a","Perbaikan hemodinamik kemudian induksi persalinan"],["b","Perbaikan hemodinamik dan SC"],["c","Perbaikan hemodinamik dan kehamilan dipertahankan"],["d","Perbaikan hemodinamik dan tunggu persalinan 2 minggu lagi"],["e","Perbaikan hemodinamik, kontrol ulang 1 minggu lagi"]],
+key:"b", src:"b", status:"ok", note:"",
+why:`<p>Perdarahan berulang tanpa nyeri pada trimester III adalah gambaran plasenta previa. Kehamilan sudah aterm, perdarahan banyak sampai anemis, dan DJJ 100×/menit menandakan janin tertekan. Setelah hemodinamik ibu diperbaiki, persalinan dilakukan dengan seksio sesarea. Obstetri Patologi menyebut perdarahan banyak, pembukaan kecil, dan previa yang berat sebagai alasan untuk seksio.</p>`,
+calc:`DJJ normal 120–160×/menit (Buku Saku Kemenkes, APN langkah 10); 100×/menit → bradikardia janin.`,
+others:{a:"Induksi pervaginam berbahaya pada plasenta previa dengan perdarahan banyak.",c:"Mempertahankan kehamilan hanya untuk usia preterm dengan perdarahan sedikit dan janin baik.",d:"Menunggu membahayakan ibu dan janin yang sudah tertekan.",e:"Alasan sama dengan d."},
+refs:[OP(8,"Perdarahan Antepartum","253–254 (penanganan plasenta previa)"),W(43,"Hemorrhagic Placental Disorders","755 (definisi plasenta previa)"),BS("2.2","Asuhan Persalinan Normal","40 (DJJ normal)")]
+},
+{
+n:97, topic:"Obstetri · Perdarahan antepartum",
+stem:`G3P1A1 hamil 38 minggu datang ke RSIA dengan nyeri perut. Tekanan darah tinggi sejak 1 tahun sampai sekarang, jarang berobat, ANC baru sekali. Belum pernah perdarahan sebelumnya. KU anemis, TD 100/60 mmHg, nadi 100×/menit, DJJ tidak terdengar. Pemeriksaan dalam: pembukaan 4 cm, kepala sudah masuk PAP, keluar darah sedikit pervaginam. Kemungkinan diagnosisnya?`,
+opts:[["a","Plasenta previa"],["b","Vasa previa"],["c","Solusio plasenta"],["d","Abortus insipiens"],["e","Varises vagina robek"]],
+key:"c", src:"c", status:"ok", note:"",
+why:`<p>Hipertensi kronis adalah faktor risiko utama solusio plasenta (Williams, Tabel 43-1; Obstetri Patologi). Nyeri perut, ibu anemis padahal darah yang keluar sedikit (perdarahan tersembunyi), tekanan darah 100/60 pada penderita hipertensi (tanda syok relatif), dan DJJ yang hilang adalah gambaran solusio plasenta berat.</p>`,
+calc:"",
+others:{a:"Plasenta previa tidak nyeri, darahnya tampak banyak, dan kepala biasanya belum masuk PAP.",b:"Vasa previa berdarah saat ketuban pecah; janin cepat memburuk tetapi ibu tidak anemis berat.",d:"Abortus insipiens adalah istilah untuk kehamilan &lt;20 minggu.",e:"Varises vagina pecah tidak nyeri dan tidak membuat janin meninggal."},
+refs:[W(43,"Hemorrhagic Placental Disorders","752 (Tabel 43-1 faktor risiko solusio)"),OP(8,"Perdarahan Antepartum","258 (etiologi solusio plasenta)")]
+},
+{
+n:98, topic:"Obstetri · Perdarahan antepartum",
+stem:`Multigravida 35 tahun, hamil 34 minggu, datang dengan perdarahan pervaginam tanpa nyeri yang terjadi saat beristirahat 2 jam yang lalu. TD 100/60 mmHg, nadi 100×/menit, kepala janin belum masuk PAP. USG: kondisi janin baik, pinggir plasenta kira-kira 3–4 cm dari pinggir pembukaan. Diagnosis yang paling tepat?`,
+opts:[["a","Plasenta previa totalis"],["b","Plasenta previa parsialis"],["c","Plasenta letak rendah"],["d","Plasenta previa marginalis"],["e","Plasenta previa (tanpa keterangan)"]],
+key:"c", src:"c", status:"ok",
+note:`Definisi Williams (NIH): plasenta letak rendah bila tepi plasenta berada dalam jarak 2 cm dari ostium internum; ≥2 cm dianggap letak normal. Menurut definisi itu jarak 3–4 cm sebenarnya bukan letak rendah. Namun frasa stem mengikuti definisi buku ajar Indonesia, dan opsi c tetap paling sesuai.`,
+why:`<p>Obstetri Patologi membagi plasenta previa menjadi totalis (menutup seluruh ostium), parsialis (menutup sebagian), dan marginalis (jaringan plasenta tepat di pinggir ostium); plasenta letak rendah adalah plasenta yang berimplantasi di segmen bawah rahim tetapi tidak sampai menutupi ostium. Tepi plasenta 3–4 cm dari pinggir pembukaan berarti tidak mencapai ostium, sehingga digolongkan plasenta letak rendah.</p>`,
+calc:"",
+others:{a:"Totalis menutup seluruh ostium.",b:"Parsialis menutup sebagian ostium.",d:"Marginalis: tepi plasenta tepat di pinggir ostium, bukan 3–4 cm darinya.",e:"Tidak spesifik dan tidak sesuai karena plasenta tidak mencapai ostium."},
+refs:[OP(8,"Perdarahan Antepartum","247–248 (klasifikasi)"),W(43,"Hemorrhagic Placental Disorders","755 (definisi low-lying placenta)")]
+},
+{
+n:99, topic:"Obstetri · Perdarahan pascasalin",
+stem:`P2A1 rujukan bidan, 2 jam pascapersalinan dengan perdarahan dari jalan lahir. Masih terpasang tampon vagina; plasenta lahir spontan lengkap; perdarahan belum berhenti. Tampak pucat, uterus berkontraksi baik, luka perineum sudah dijahit, terpasang infus dan oksigen. Kemungkinan penyebab perdarahan?`,
+opts:[["a","Atonia uteri"],["b","Inversio uteri"],["c","Ruptur uteri"],["d","Ruptur serviks"],["e","Ruptur perineum"]],
+key:"d", src:"d", status:"ok",
+note:`Bila tidak ditemukan robekan, pikirkan juga robekan vagina bagian atas dan gangguan pembekuan.`,
+why:`<p>Kontraksi uterus baik dan plasenta lahir lengkap menyingkirkan atonia dan sisa plasenta; perineum sudah dijahit. Perdarahan yang tetap berlangsung berasal dari jalan lahir bagian atas, yaitu robekan serviks. Obstetri Patologi menyebut tanda robekan jalan lahir: kontraksi uterus kuat, plasenta lahir lengkap, dan darah merah segar; bila perdarahan terjadi walau kontraksi baik, inspekulo wajib dilakukan.</p><p>Buku Saku Kemenkes: robekan serviks paling sering di bagian lateral porsio, dijepit dengan klem ovum lalu dijahit kontinu dari ujung atas robekan.</p>`,
+calc:"",
+others:{a:"Uterus berkontraksi baik.",b:"Pada inversio fundus tidak teraba dan ada massa di vagina.",c:"Ruptur uteri memberi nyeri hebat, kontraksi hilang, dan syok berat.",e:"Luka perineum sudah dijahit."},
+refs:[OP(25,"Patologi Kala III dan IV","796 dan 801"),BS("4.7","Perdarahan Pascasalin","107 (robekan serviks)")]
+},
+{
+n:100, topic:"Ginekologi · Infeksi vulva",
+stem:`Wanita 24 tahun belum menikah datang ke dokter dengan kemaluan terasa nyeri sejak 2 hari. Pemeriksaan ginekologi: pembesaran kelenjar di daerah Bartholin, kemerahan, tidak tampak pus. Kemungkinan diagnosisnya?`,
+opts:[["a","Bartolinitis"],["b","Herpes genitalis"],["c","Kondiloma akuminata"],["d","Endometritis akut"],["e","Kandidiasis"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Pembesaran kelenjar Bartholin yang nyeri dan kemerahan tanpa pus adalah bartolinitis (radang kelenjar Bartholin sebelum terbentuk abses). Beckmann menyebut infeksi kelenjar Bartholin dapat berlanjut menjadi abses atau kista, dan perlu dipikirkan kemungkinan gonore atau klamidia.</p>`,
+calc:"",
+others:{b:"Herpes memberi vesikel atau ulkus multipel yang nyeri.",c:"Kondiloma berupa lesi seperti kutil.",d:"Endometritis memberi nyeri perut bawah dan demam, bukan pembengkakan vulva.",e:"Kandidiasis memberi duh putih dan gatal."},
+refs:[BL(29,"Sexually Transmitted Infections","627 (infeksi kelenjar Bartholin)")]
+},
+{
+n:101, topic:"Ginekologi · Infeksi vulva",
+stem:`(Lanjutan soal 100) Terapi yang tepat?`,
+opts:[["a","Antibiotik"],["b","Ekstirpasi"],["c","Nistatin"],["d","Kompres larutan podofilin 10%"],["e","Kompres betadin"]],
+key:"a", src:"a", status:"ok", note:"",
+why:`<p>Bartolinitis tanpa abses diobati dengan antibiotik (mempertimbangkan gonore dan klamidia) ditambah rendam duduk hangat. Bila sudah terbentuk abses, dilakukan insisi dan drainase dengan kateter Word atau marsupialisasi (Beckmann).</p>`,
+calc:"",
+others:{b:"Ekstirpasi kelenjar untuk kista atau abses berulang, bukan radang akut pertama.",c:"Nistatin adalah antijamur.",d:"Podofilin adalah terapi kondiloma.",e:"Kompres antiseptik tidak mengatasi infeksi kelenjar."},
+refs:[BL(29,"Sexually Transmitted Infections","627")]
+},
+{
+n:102, topic:"Ginekologi · Infeksi menular seksual pada kehamilan",
+stem:`G1P0A0 24 tahun hamil 26 minggu datang ke dokter dengan benjolan seperti bunga kol di daerah vagina. Penanganan yang tepat?`,
+opts:[["a","Krim 5-fluorourasil 1–5%"],["b","Asam trikloroasetat 50%"],["c","Podofiloks 0,5%"],["d","Tingtur podofilin 15%"],["e","Hidrokortison 1%"]],
+key:"b", src:"b", status:"ok",
+note:`CDC memakai TCA 80–90%; konsentrasi 50% di opsi berbeda, tetapi TCA tetap satu-satunya pilihan yang aman pada kehamilan di antara opsi.`,
+why:`<p>Lesi seperti bunga kol adalah kondiloma akuminata, yang cenderung membesar selama kehamilan. Beckmann menyebut krioterapi, laser, dan asam trikloroasetat dapat dipakai pada kehamilan. CDC 2021 menyatakan podofiloks, podofilin, dan sinekatekin tidak boleh dipakai pada kehamilan.</p>`,
+calc:"",
+others:{a:"5-fluorourasil tidak termasuk terapi yang dianjurkan pada kehamilan.",c:"Podofiloks dikontraindikasikan pada kehamilan (CDC).",d:"Podofilin dikontraindikasikan pada kehamilan (CDC).",e:"Hidrokortison tidak mengobati kutil kelamin."},
+refs:[BL(24,"Infectious Diseases","532 (kondiloma pada kehamilan)"),CDC_WARTS,WEB("Prisma Health","Condylomas in Pregnancy (panduan klinis rumah sakit).","https://academics.prismahealth.org/academics/education/obgyn-clinical-practice-guidelines/outpatient-obstetrics/condylomas-in-pregnancy")]
+},
+{
+n:103, topic:"Ginekologi · Lesi genital",
+stem:`G1P0A0 23 tahun hamil 16 minggu datang dengan benjolan kecil-kecil di alat kelamin. Pemeriksaan: papula halus dan kecil, hiperpigmentasi, yang bergabung menjadi plak. Diagnosis yang sesuai?`,
+opts:[["a","Nodul skabies"],["b","Kondiloma"],["c","Moluskum kontagiosum"],["d","Folikulitis"],["e","Karsinoma sel skuamosa"]],
+key:"b", src:"d", status:"dikoreksi",
+note:`Folikulitis (kunci file) tampil sebagai papul atau pustul eritematosa yang berpusat pada folikel rambut, bukan papul halus hiperpigmentasi yang menyatu menjadi plak. CDC menganggap lesi berpigmen sebagai gambaran atipik yang perlu biopsi, dan Berek menyebut VIN 3 multifokal tampil sebagai lesi kecil hiperpigmentasi di labia. Jadi biopsi dianjurkan. Keyakinan: sedang.`,
+why:`<p>CDC menyebut kutil anogenital umumnya datar, papular, atau bertangkai. Bentuk papular berupa papul kecil berpermukaan halus yang dapat berpigmen dan menyatu; pada kehamilan kondiloma cenderung membesar (Beckmann). Dari opsi yang ada, kondiloma paling sesuai.</p>`,
+calc:"",
+others:{a:"Nodul skabies sangat gatal, terutama malam, dengan riwayat kontak.",c:"Moluskum berupa papul berkilat dengan cekungan di tengah.",d:"Lihat catatan status.",e:"Jarang pada usia ini; namun lesi berpigmen tetap perlu biopsi untuk menyingkirkan neoplasia intraepitel."},
+refs:[CDC_WARTS,BK(16,"Intraepithelial Disease of the Cervix, Vagina, and Vulva","657 (VIN multifokal berpigmen)"),BL(24,"Infectious Diseases","532")]
+},
+{
+n:104, topic:"Ginekologi · Infeksi genital",
+stem:`Perempuan 20 tahun datang dengan keluar cairan dari vagina, encer, kekuningan, dan agak berbau. Apusan vagina: parasit berflagel yang bergerak aktif. Apa diagnosisnya?`,
+opts:[["a","Kandidiasis"],["b","Servisitis gonore"],["c","Sifilis"],["d","Vaginosis bakterial"],["e","Trikomoniasis"]],
+key:"e", src:"e", status:"ok", note:"",
+why:`<p>Protozoa berflagel yang bergerak aktif pada sediaan basah adalah <i>Trichomonas vaginalis</i>. Duh encer kekuningan berbau sesuai trikomoniasis. Berek menganjurkan pemeriksaan IMS lain dan pengobatan pasangan seksual.</p>`,
+calc:"",
+others:{a:"Kandidiasis memperlihatkan ragi atau pseudohifa.",b:"Gonore memperlihatkan diplokokus Gram negatif intrasel.",c:"Sifilis primer berupa ulkus tidak nyeri, bukan duh dengan parasit.",d:"Vaginosis bakterial memperlihatkan <i>clue cells</i>, bukan parasit."},
+refs:[BK(15,"Genitourinary Infections and Sexually Transmitted Diseases","593")]
+},
+{
+n:105, topic:"Ginekologi · Infeksi genital",
+stem:`(Lanjutan soal 104) Terapi yang tepat untuk kasus di atas? (Opsi c dan d kosong di file.)`,
+opts:[["a","Asiklovir 2×400 mg"],["b","Metronidazol 2 g dosis tunggal"]],
+key:"b", src:"b", status:"tidak",
+note:`Opsi c dan d kosong di file. Jawaban b tetap benar, tetapi CDC 2021 kini lebih menganjurkan metronidazol 500 mg 2 kali sehari selama 7 hari untuk perempuan; dosis tunggal 2 g menjadi alternatif.`,
+why:`<p>Metronidazol adalah obat pilihan untuk trikomoniasis. Berek menyebut dosis tunggal 2 g dan regimen 500 mg dua kali sehari selama 7 hari sama-sama efektif. Rangkuman CDC 2021 (AHRQ) menganjurkan regimen 7 hari untuk perempuan, dengan 2 g dosis tunggal sebagai alternatif. Pasangan seksual juga diobati.</p>`,
+calc:`Regimen 7 hari: 500 mg × 2 kali × 7 hari = 7 g total.<br>Regimen tunggal: 2 g sekali minum.`,
+others:{a:"Asiklovir adalah antivirus untuk herpes, tidak bekerja pada <i>Trichomonas</i>."},
+refs:[BK(15,"Genitourinary Infections and Sexually Transmitted Diseases","593"),WEB("AHRQ","Trichomoniasis Clinician Guide (merujuk CDC 2021): perempuan metronidazol 500 mg 2×/hari 7 hari; alternatif 2 g dosis tunggal.","https://www.ahrq.gov/sites/default/files/wysiwyg/antibiotic-use/telemedicine/trichomoniasis-clinician-guide.pdf")]
+},
+{
+n:106, topic:"Ginekologi · Infeksi genital",
+stem:`Perempuan 29 tahun datang dengan keluar cairan dari vagina dan berbau. Tampak duh tubuh putih keabuan yang homogen; dengan KOH 10% muncul bau amis (<i>fishy odor</i>). Langkah yang sesuai untuk menegakkan diagnosis klinis?`,
+opts:[["a","Kultur cairan vagina"],["b","Pemeriksaan pseudohifa"],["c","Pemeriksaan <i>clue cell</i>"],["d","Pemeriksaan sel PMN"],["e","Pemeriksaan protozoa dengan preparat basah"]],
+key:"c", src:"c", status:"ok", note:"",
+why:`<p>Vaginosis bakterial didiagnosis klinis dengan kriteria Amsel, yaitu tiga dari empat: duh abu-abu homogen, pH &gt;4,5, tes amin (<i>whiff</i>) positif, dan <i>clue cells</i>. Pasien sudah memenuhi dua kriteria, sehingga langkah berikutnya mencari <i>clue cells</i> atau mengukur pH. Berek menggambarkan <i>clue cells</i> sebagai sel epitel vagina yang tertutup bakteri, sedangkan leukosit justru sedikit.</p>`,
+calc:"",
+others:{a:"Kultur bukan bagian kriteria Amsel.",b:"Pseudohifa untuk kandidiasis.",d:"Pada vaginosis bakterial leukosit justru sedikit.",e:"Preparat basah untuk protozoa ditujukan pada trikomoniasis."},
+refs:[BK(15,"Genitourinary Infections and Sexually Transmitted Diseases","591 (kriteria Amsel)")]
+},
+{
+n:107, topic:"Ginekologi · Infeksi genital pada kehamilan",
+stem:`G1P0A0 hamil 18 minggu dengan gatal dan rasa panas di kemaluan. Riwayat DM terkontrol. Duh vagina putih menggumpal seperti susu basi, tidak ada edema atau erosi pada labia. Pewarnaan Gram: pseudohifa, ragi, dan miselia. Terapi yang paling tepat?`,
+opts:[["a","Ketokonazol tablet 2×200 mg selama 3 hari"],["b","Flukonazol tablet 150 mg 2 dosis"],["c","Asam borat 600 mg"],["d","Mikonazol krim 2% 5 g intravagina selama 7 hari"],["e","Amfoterisin B 0,3 mg/kgBB/hari selama 7 hari"]],
+key:"d", src:"d", status:"ok", note:"",
+why:`<p>Kandidiasis vulvovaginal pada kehamilan diobati dengan azol topikal. CDC 2021 menyatakan hanya terapi azol topikal selama 7 hari yang dianjurkan pada ibu hamil, dan flukonazol oral tidak dipakai karena dikaitkan dengan abortus spontan dan kelainan kongenital. Berek (Tabel 15-2) mencantumkan mikonazol 2% krim 5 g intravagina selama 7 hari.</p>`,
+calc:"",
+others:{a:"Ketokonazol oral bersifat hepatotoksik dan tidak dipakai untuk VVC pada kehamilan.",b:"Flukonazol oral dihindari pada kehamilan (CDC).",c:"Asam borat dipakai untuk kandidiasis non-albicans yang rekuren, bukan lini pertama.",e:"Amfoterisin B intravena untuk infeksi jamur sistemik."},
+refs:[CDC_VVC,BK(15,"Genitourinary Infections and Sexually Transmitted Diseases","597 (Tabel 15-2)")]
+},
+Object.assign({n:108, status:"ok", note:`Duplikat soal 94.`, stem:`G1P0A0 25 tahun, usia kehamilan 8 minggu datang dengan perdarahan tanpa rasa mules. Suhu afebris, uterus sesuai usia kehamilan, OUE masih tertutup, tes kehamilan positif, USG tampak hasil konsepsi masih di dalam uterus. Diagnosis paling sesuai? (Duplikat soal 94.)`}, Q94DATA),
+{
+n:109, topic:"Obstetri · Abortus",
+stem:`G3P2A0 27 tahun hamil 8 minggu datang dengan perdarahan. Suhu afebris, hemodinamik stabil (isovolemik). Pemeriksaan dalam: tampak jaringan menonjol dari OUE. Penatalaksanaan yang sesuai?`,
+opts:[["a","Kuretase isap (suction)"],["b","Observasi dan tirah baring"],["c","USG serial"],["d","Progesteron IM"],["e","Cek kadar progesteron"]],
+key:"a", src:"a", status:"ok",
+note:`File menulis "kuretase section"; yang dimaksud kemungkinan kuretase isap (suction).`,
+why:`<p>Jaringan yang menonjol dari ostium berarti ostium terbuka dan hasil konsepsi sedang keluar (abortus insipiens atau inkomplit). Kehamilan tidak dapat dipertahankan, sehingga dilakukan evakuasi. Obstetri Patologi dan Buku Saku Kemenkes menyebut aspirasi vakum manual atau kuretase sebagai cara evakuasi efektif untuk kehamilan trimester pertama, disertai uterotonika dan antibiotik sesuai indikasi.</p>`,
+calc:"",
+others:{b:"Observasi hanya untuk abortus iminens.",c:"USG serial tidak menyelesaikan perdarahan dari hasil konsepsi yang sudah keluar.",d:"Progesteron hanya untuk abortus iminens dengan indikasi tertentu.",e:"Kadar progesteron tidak mengubah tatalaksana pada keadaan ini."},
+refs:[OP(1,"Abortus","11–13"),BS("4.2","Abortus","86–88 (abortus insipiens dan inkomplit, AVM)")]
+},
+{
+n:110, topic:"Obstetri · Perdarahan pascasalin",
+stem:`P1A1 19 tahun, partus spontan 2 jam yang lalu; plasenta lahir dengan manual, kesan komplit. Saat ini perdarahan pervaginam profus. KU tampak lemah, TD 90/60 mmHg, nadi 140×/menit, kesadaran kompos mentis, suhu 37°C, Hb 2 g%, fundus uteri setinggi pusat, kontraksi lemah. Diagnosis yang tepat?`,
+opts:[["a","Perdarahan pascasalin dini"],["b","Perdarahan pascasalin lanjut"],["c","Robekan jalan lahir"],["d","Partus spontan dengan syok"],["e","Anemia defisiensi besi"]],
+key:"a", src:"a", status:"ok",
+note:`Hb 2 g% sangat ekstrem dan kemungkinan salah ketik, tetapi tidak mengubah jawaban. Nama orang di stem asli dihapus.`,
+why:`<p>Perdarahan dalam 24 jam pertama setelah persalinan adalah perdarahan pascasalin primer (dini) menurut Buku Saku Kemenkes. Kontraksi lemah menunjuk atonia uteri sebagai penyebab; karena plasenta dilahirkan secara manual dengan kesan komplit, sisa plasenta juga harus disingkirkan.</p>`,
+calc:`Tabel 4.7.1 Buku Saku: sistolik sekitar 90 mmHg dengan nadi 140×/menit berada di kisaran kehilangan ±30–50% volume darah.`,
+others:{b:"Perdarahan pascasalin lanjut terjadi setelah 24 jam.",c:"Robekan jalan lahir berdarah dengan kontraksi uterus yang baik; di sini kontraksi lemah.",d:"Syok adalah akibat, bukan diagnosis penyebab.",e:"Anemia defisiensi besi bersifat kronis, bukan perdarahan akut."},
+refs:[BS("4.7","Perdarahan Pascasalin","101 (definisi primer dan sekunder) dan 104 (Tabel 4.7.1–4.7.2)")]
+}
+];
+
+const Q = [...B0, ...B1, ...B2, ...B3, ...B4].sort((a, b) => a.n - b.n);
+
+
+/* ===== Status & penyimpanan ===== */
+const STORE = "cbt-obsgyn-v1", PER = 5;
+const ST = {ok:"Kunci sesuai", dikoreksi:"Kunci dikoreksi", verifikasi:"Perlu verifikasi", tidak:"Soal tidak lengkap"};
+const FILTERS = [["semua","Semua"],["belum","Belum dijawab"],["salah","Jawaban saya salah"],["tandai","Kunci dikoreksi & perlu verifikasi"],["ulang","Sedang diulang"]];
+const byN = new Map(Q.map(q => [q.n, q]));
+let S = {ans:{}, mode:"langsung", filter:"semua", page:1, retry:[]};
+let view = [];
+const $ = id => document.getElementById(id);
+
+function clean(d){
+  const o = {ans:{}, mode:"langsung", filter:"semua", page:1, retry:[]};
+  if (!d || typeof d !== "object") return o;
+  if (d.ans && typeof d.ans === "object") for (const k in d.ans){
+    const a = d.ans[k], q = byN.get(+k);
+    if (q && a && q.opts.some(x => x[0] === a.c)) o.ans[k] = {c:a.c, g:!!a.g};
+  }
+  if (d.mode === "halaman") o.mode = "halaman";
+  if (FILTERS.some(f => f[0] === d.filter)) o.filter = d.filter;
+  if (Number.isInteger(d.page) && d.page > 0) o.page = d.page;
+  if (Array.isArray(d.retry)) o.retry = d.retry.filter(n => byN.has(n));
+  return o;
+}
+function save(){ try{ localStorage.setItem(STORE, JSON.stringify(S)); }catch(e){} }
+function loadLocal(){ try{ return JSON.parse(localStorage.getItem(STORE) || "null"); }catch(e){ return null; } }
+
+const graded = n => !!(S.ans[n] && S.ans[n].g);
+const wrong = q => q.key !== null && graded(q.n) && S.ans[q.n].c !== q.key;
+function match(q, f){
+  if (f === "belum") return !graded(q.n);
+  if (f === "salah") return wrong(q);
+  if (f === "tandai") return q.status !== "ok";
+  if (f === "ulang") return S.retry.includes(q.n);
+  return true;
+}
+function refresh(){
+  if (S.filter === "ulang" && !S.retry.length) S.filter = "semua";
+  view = Q.filter(q => match(q, S.filter)).map(q => q.n);
+  const pages = Math.max(1, Math.ceil(view.length / PER));
+  if (S.page > pages) S.page = pages;
+}
+const pageItems = () => view.slice((S.page - 1) * PER, S.page * PER);
+
+/* ===== Render ===== */
+function renderMap(){
+  $("map").innerHTML = Q.map(q => {
+    const a = S.ans[q.n]; let c = "";
+    if (a && a.g) c = q.key === null ? "na" : (a.c === q.key ? "ok" : "bad"); else if (a) c = "sel";
+    if (a && a.g && q.status !== "ok") c += " flag";
+    const t = a && a.g ? (q.key === null ? "tidak dinilai" : a.c === q.key ? "benar" : "salah") : a ? "dipilih" : "belum dijawab";
+    return `<li><button type="button" class="${c}" data-go="${q.n}" aria-label="Soal ${q.n}, ${t}">${q.n}</button></li>`;
+  }).join("");
+  $("mapcount").textContent = `(${Q.length} soal)`;
+}
+function renderStats(){
+  let b = 0, j = 0;
+  let all = 0;
+  for (const q of Q) if (graded(q.n)){ all++; if (q.key === null) continue; j++; if (S.ans[q.n].c === q.key) b++; }
+  $("sBenar").textContent = b; $("sJawab").textContent = j;
+  $("sPersen").textContent = (j ? Math.round(b / j * 100) : 0) + "%";
+  const p = Math.round(all / Q.length * 100);
+  $("bar").style.width = p + "%"; $("barWrap").setAttribute("aria-valuenow", p);
+  $("barWrap").setAttribute("aria-valuetext", `${all} dari ${Q.length} soal sudah diperiksa`);
+}
+function renderChips(){
+  const lab = '<span class="lab">Tampilkan</span>';
+  $("chips").innerHTML = lab + FILTERS.filter(f => f[0] !== "ulang" || S.retry.length).map(([k, t]) => {
+    const n = Q.filter(q => match(q, k)).length;
+    const tip = k === "tandai" ? ' title="Termasuk soal yang tidak lengkap"' : "";
+    return `<button type="button" class="chip" data-f="${k}" aria-pressed="${S.filter === k}"${tip}>${t}<small>${n}</small></button>`;
+  }).join("");
+}
+function renderMode(){
+  $("mLangsung").setAttribute("aria-pressed", S.mode === "langsung");
+  $("mHalaman").setAttribute("aria-pressed", S.mode === "halaman");
+  $("modeHint").textContent = S.mode === "langsung" ? "Jawaban langsung dinilai saat opsi diklik." : "Pilih jawaban untuk kelima soal, lalu tekan \"Periksa jawaban halaman ini\". Pilihan masih bisa diganti sebelum diperiksa.";
+}
+function qHTML(q){
+  const a = S.ans[q.n], g = !!(a && a.g);
+  const opts = q.opts.map(([l, t]) => {
+    let c = "opt", tag = "";
+    if (g){
+      c += " done";
+      if (q.key === null){ if (a.c === l){ c += " chosen"; tag = "Pilihanmu"; } }
+      else if (l === q.key){ c += " right"; tag = "Kunci"; }
+      else if (a.c === l){ c += " wrong"; tag = "Pilihanmu"; }
+      if (q.key !== null && l === q.key && a.c === l) tag = "Pilihanmu benar";
+    } else if (a && a.c === l) c += " pick";
+    const pressed = a && a.c === l ? "true" : "false";
+    return `<li><button type="button" class="${c}" data-n="${q.n}" data-l="${l}" aria-pressed="${pressed}"${g ? ' aria-disabled="true"' : ""}><span class="l">${l}</span><span>${t}</span><span class="tag">${tag}</span></button></li>`;
+  }).join("");
+  let after = "";
+  if (g){
+    if (q.key === null) after += `<p class="fb na">Soal ini tidak punya kunci yang bisa dipastikan dan tidak dihitung dalam skor. Lihat pembahasan.</p>`;
+    else { const ok = a.c === q.key;
+    after += `<p class="fb ${ok ? "ok" : "bad"}">${ok ? "Benar." : `Salah. Jawabanmu ${a.c.toUpperCase()}, kunci ${q.key.toUpperCase()}.`}</p>`; }
+    if (q.status !== "ok") after += `<span class="badge ${q.status}">${ST[q.status]}</span>`;
+    after += pbHTML(q);
+  }
+  return `<article class="q" id="q-${q.n}" tabindex="-1" aria-labelledby="h-${q.n}"><div class="no" id="h-${q.n}" aria-label="Soal nomor ${q.n}">${q.n}</div><div><p class="topic">${q.topic}</p><p class="stem">${q.stem}</p><ul class="opts">${opts}</ul><div class="after">${after}</div></div></article>`;
+}
+function optText(q, l){ const o = q.opts.find(x => x[0] === l); return o ? o[1] : "–"; }
+function pbHTML(q){
+  const same = q.src === q.key, nk = q.key === null;
+  const others = q.opts.filter(o => o[0] !== q.key).map(([l, t]) => `<li><b>${l.toUpperCase()}. ${t}</b> ${q.others[l] || ""}</li>`).join("");
+  const refs = q.refs.map(r => `<li><span class="k">${r.k}</span>${r.t}${r.u ? ` <a href="${r.u}" target="_blank" rel="noopener">Buka sumber ↗</a>` : ""}</li>`).join("");
+  return `<details class="pb"><summary>Pembahasan</summary><div class="pbody">
+  <div class="keyline"><span>Kunci final: <b>${nk ? "tidak dapat ditentukan" : q.key.toUpperCase() + ". " + optText(q, q.key)}</b></span><span>Kunci di file sumber: <b>${q.src.toUpperCase()}. ${optText(q, q.src)}</b>${nk ? "" : same ? " (sama)" : " (berbeda)"}</span><span>Status: <b>${ST[q.status]}</b></span></div>
+  ${q.note ? `<div class="stnote ${q.status}"><b>${q.status === "ok" ? "Catatan" : "Catatan status"}:</b> ${q.note}</div>` : ""}
+  <h4>${nk ? "Pembahasan soal" : "Mengapa jawaban ini benar"}</h4>${q.why}
+  ${q.calc ? `<h4>Hitungan dan dosis</h4><div class="calc">${q.calc}</div>` : ""}
+  <h4>${nk ? "Tinjauan setiap opsi" : "Mengapa opsi lain kurang tepat"}</h4><ul>${others}</ul>
+  <h4>Rujukan</h4><ul class="refs">${refs}</ul></div></details>`;
+}
+function renderQs(){
+  const items = pageItems();
+  $("qs").innerHTML = items.length ? items.map(n => qHTML(byN.get(n))).join("") :
+    `<p class="empty">${S.filter === "salah" ? "Belum ada jawaban yang salah." : S.filter === "belum" ? "Semua soal sudah dijawab." : "Tidak ada soal untuk filter ini."}</p>`;
+  renderCheck();
+}
+function renderOne(n){
+  const el = $("q-" + n); if (!el) return;
+  const open = el.querySelector("details[open]");
+  el.outerHTML = qHTML(byN.get(n));
+  if (open){ const d = $("q-" + n).querySelector("details"); if (d) d.open = true; }
+}
+function renderCheck(){
+  const items = pageItems();
+  const pending = items.filter(n => S.ans[n] && !S.ans[n].g).length;
+  const open = items.filter(n => !graded(n)).length;
+  const show = (S.mode === "halaman" && open > 0) || pending > 0;
+  $("check").classList.toggle("on", show);
+  if (!show) $("checkNote").textContent = "";
+}
+function renderPager(){
+  const pages = Math.max(1, Math.ceil(view.length / PER));
+  let h = `<button type="button" data-p="${S.page - 1}" ${S.page <= 1 ? "disabled" : ""}>‹ Sebelumnya</button>`;
+  for (let i = 1; i <= pages; i++) h += `<button type="button" data-p="${i}" aria-label="Halaman ${i}" ${i === S.page ? 'aria-current="page"' : ""}>${i}</button>`;
+  h += `<button type="button" data-p="${S.page + 1}" ${S.page >= pages ? "disabled" : ""}>Berikutnya ›</button>`;
+  $("pager").innerHTML = h;
+}
+function renderAll(){ renderMode(); renderChips(); renderMap(); renderStats(); renderQs(); renderPager(); }
+function light(){ renderMap(); renderStats(); renderChips(); renderCheck(); save(); }
+function say(t){ $("msg").textContent = t; }
+
+/* ===== Aksi ===== */
+function pick(n, l){
+  const a = S.ans[n];
+  if (a && a.g) return;
+  S.ans[n] = {c:l, g:S.mode === "langsung"};
+  renderOne(n); light();
+}
+function checkPage(){
+  const items = pageItems(), skip = [];
+  for (const n of items){
+    const a = S.ans[n];
+    if (a && !a.g) a.g = true; else if (!a) skip.push(n);
+  }
+  items.forEach(renderOne);
+  light();
+  $("checkNote").textContent = skip.length ? `Soal ${skip.join(", ")} belum dijawab dan belum dinilai.` : "";
+  if (skip.length) $("check").classList.add("on");
+}
+function go(p){
+  S.page = p; renderQs(); renderPager(); save();
+  $("qs").scrollIntoView({block:"start"});
+}
+function setFilter(f){ S.filter = f; S.page = 1; say(""); refresh(); renderChips(); renderQs(); renderPager(); save(); }
+function jump(n){
+  if (!view.includes(n)){ S.filter = "semua"; refresh(); }
+  S.page = Math.floor(view.indexOf(n) / PER) + 1;
+  renderChips(); renderQs(); renderPager(); save();
+  const el = $("q-" + n); if (el){ el.scrollIntoView({block:"start"}); el.focus({preventScroll:true}); }
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("button"); if (!t) return;
+  if (t.dataset.l) return pick(+t.dataset.n, t.dataset.l);
+  if (t.dataset.go) return jump(+t.dataset.go);
+  if (t.dataset.f) return setFilter(t.dataset.f);
+  if (t.dataset.mode){ S.mode = t.dataset.mode; renderMode(); renderCheck(); save(); return; }
+  if (t.dataset.p){ const p = +t.dataset.p; if (p >= 1) go(p); return; }
+  switch (t.id){
+    case "btnCheck": return checkPage();
+    case "btnReset": $("confirm").classList.add("on"); $("yesReset").focus(); return;
+    case "noReset": $("confirm").classList.remove("on"); $("btnReset").focus(); return;
+    case "yesReset":
+      S = clean(null); $("confirm").classList.remove("on"); refresh(); renderAll(); save(); say("Semua jawaban dihapus."); return;
+    case "btnUlang": {
+      const w = Q.filter(wrong).map(q => q.n);
+      if (!w.length){ say("Belum ada jawaban salah untuk diulang."); return; }
+      w.forEach(n => delete S.ans[n]);
+      S.retry = w; S.filter = "ulang"; S.page = 1; refresh(); renderAll(); save();
+      say(`${w.length} soal yang salah dikosongkan. Coba jawab lagi.`); return;
+    }
+  }
+});
+
+/* Ekspor untuk pratinjau Claude (diabaikan di browser biasa) */
+addEventListener("claude:export", e => e.detail.setRows("#qs", Q.map(q => {
+  const tx = h => { const d = document.createElement("div"); d.innerHTML = h; return d.textContent; };
+  const a = S.ans[q.n];
+  return {"Nomor":q.n, "Topik":q.topic, "Soal":tx(q.stem), "Pilihan":q.opts.map(o => o[0].toUpperCase() + ". " + tx(o[1])).join(" | "), "Kunci final":q.key ? q.key.toUpperCase() : "tidak dapat ditentukan", "Kunci file":q.src.toUpperCase(), "Status":ST[q.status], "Jawaban saya":a ? a.c.toUpperCase() + (a.g ? "" : " (belum diperiksa)") : ""};
+})));
+
+function start(d){
+  S = clean(d && d.ans ? d : loadLocal());
+  refresh(); renderAll();
+  try{ if (matchMedia("(max-width: 600px)").matches) $("mapbox").open = false; }catch(e){}
+  window.claude?.hot?.snapshot?.(() => S);
+}
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? null);
+}
+</script>
+</body>
+</html>
